@@ -1,0 +1,2626 @@
+[
+  {
+    "path": "EDA final Project/01_dataset_profiling.py",
+    "name": "01_dataset_profiling.py",
+    "ext": "py",
+    "sizeBytes": 1151,
+    "sha256": "dd9446c9b127cc19",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/02_statistical_profiling.py",
+    "name": "02_statistical_profiling.py",
+    "ext": "py",
+    "sizeBytes": 1174,
+    "sha256": "e56536f9860d780b",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/03_data_quality_assessment.py",
+    "name": "03_data_quality_assessment.py",
+    "ext": "py",
+    "sizeBytes": 33041,
+    "sha256": "fcbd6ff6b2e19263",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/04_final_audit.py",
+    "name": "04_final_audit.py",
+    "ext": "py",
+    "sizeBytes": 24067,
+    "sha256": "7c15d6c0ff47e897",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/05_data_curation.py",
+    "name": "05_data_curation.py",
+    "ext": "py",
+    "sizeBytes": 12213,
+    "sha256": "784af4740e13ccb2",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/06_exploratory_data_analysis.py",
+    "name": "06_exploratory_data_analysis.py",
+    "ext": "py",
+    "sizeBytes": 12232,
+    "sha256": "b4f883af9889c3ac",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/09_medicare_hospital_TY_BTech_DW_Project_Assignment.docx.pdf",
+    "name": "09_medicare_hospital_TY_BTech_DW_Project_Assignment.docx.pdf",
+    "ext": "pdf",
+    "sizeBytes": 316978,
+    "sha256": "5985bd1d71bfd218",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/CMS_2022.csv",
+    "name": "CMS_2022.csv",
+    "ext": "csv",
+    "sizeBytes": 37882801,
+    "sha256": "5159b4647c51c6d7",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/CMS_2023.csv",
+    "name": "CMS_2023.csv",
+    "ext": "csv",
+    "sizeBytes": 38116824,
+    "sha256": "7604d03c658fcd27",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/CMS_2024.csv",
+    "name": "CMS_2024.csv",
+    "ext": "csv",
+    "sizeBytes": 37976130,
+    "sha256": "2ab6da15be4cd47c",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/Part_D_Support/PART D \u2014 DISTRIBUTED DATA WAREHOUSE IMPLEMENTATION USING APACHE CITUS AND SPARK.pdf",
+    "name": "PART D \u2014 DISTRIBUTED DATA WAREHOUSE IMPLEMENTATION USING APACHE CITUS AND SPARK.pdf",
+    "ext": "pdf",
+    "sizeBytes": 269920,
+    "sha256": "f06779f438233d46",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_D_Support/docker-compose.yml",
+    "name": "docker-compose.yml",
+    "ext": "yml",
+    "sizeBytes": 753,
+    "sha256": "186999636c179f29",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_D_Support/medicare_spark_job.py",
+    "name": "medicare_spark_job.py",
+    "ext": "py",
+    "sizeBytes": 1297,
+    "sha256": "52b26c5af34270c6",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_F_OLAP_Dashboard/Batch_Medicare_Analytics_Dashboard.png",
+    "name": "Batch_Medicare_Analytics_Dashboard.png",
+    "ext": "png",
+    "sizeBytes": 165272,
+    "sha256": "16b8b1041055ab5e",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_F_OLAP_Dashboard/Batch_Medicare_OLAP_Cube.cub",
+    "name": "Batch_Medicare_OLAP_Cube.cub",
+    "ext": "cub",
+    "sizeBytes": 3235840,
+    "sha256": "768d61fecf8c1905",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_F_OLAP_Dashboard/Batch_Medicare_OLAP_Cube.cubcache",
+    "name": "Batch_Medicare_OLAP_Cube.cubcache",
+    "ext": "cubcache",
+    "sizeBytes": 1337958,
+    "sha256": "899ca64233fab375",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_F_OLAP_Dashboard/Batch_Medicare_OLAP_Cube.cubeproject",
+    "name": "Batch_Medicare_OLAP_Cube.cubeproject",
+    "ext": "cubeproject",
+    "sizeBytes": 7262,
+    "sha256": "27cff55b2d9d2398",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_F_OLAP_Dashboard/Batch_Medicare_OLAP_Cube.geocoding",
+    "name": "Batch_Medicare_OLAP_Cube.geocoding",
+    "ext": "geocoding",
+    "sizeBytes": 0,
+    "sha256": "e3b0c44298fc1c14",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_F_OLAP_Dashboard/Distributed_Medicare_OLAP_Cube.cub",
+    "name": "Distributed_Medicare_OLAP_Cube.cub",
+    "ext": "cub",
+    "sizeBytes": 3837952,
+    "sha256": "4ba6c07bc1235291",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_F_OLAP_Dashboard/Distributed_Medicare_OLAP_Cube.cubcache",
+    "name": "Distributed_Medicare_OLAP_Cube.cubcache",
+    "ext": "cubcache",
+    "sizeBytes": 1476446,
+    "sha256": "b2ac65c27c3ace48",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_F_OLAP_Dashboard/Distributed_Medicare_OLAP_Cube.cubeproject",
+    "name": "Distributed_Medicare_OLAP_Cube.cubeproject",
+    "ext": "cubeproject",
+    "sizeBytes": 7462,
+    "sha256": "20d463496fff5276",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_F_OLAP_Dashboard/Distributed_Medicare_OLAP_Cube.geocoding",
+    "name": "Distributed_Medicare_OLAP_Cube.geocoding",
+    "ext": "geocoding",
+    "sizeBytes": 0,
+    "sha256": "e3b0c44298fc1c14",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_F_OLAP_Dashboard/Distributed_Medicare_PowerBI_Dashboard.png",
+    "name": "Distributed_Medicare_PowerBI_Dashboard.png",
+    "ext": "png",
+    "sizeBytes": 164152,
+    "sha256": "16acb1bc6ebae9d1",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_F_OLAP_Dashboard/OlapCube_Charts/Distributed_DRG_wise_Discharge_and_Submitted_C_arges_Analysis.png",
+    "name": "Distributed_DRG_wise_Discharge_and_Submitted_C_arges_Analysis.png",
+    "ext": "png",
+    "sizeBytes": 226367,
+    "sha256": "a007db0ded219b3b",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_F_OLAP_Dashboard/OlapCube_Charts/Distributed_Stat_wise_Medicare_Payment_and_Discharge_Analysis.png",
+    "name": "Distributed_Stat_wise_Medicare_Payment_and_Discharge_Analysis.png",
+    "ext": "png",
+    "sizeBytes": 102779,
+    "sha256": "c893ecedbad0ef93",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_F_OLAP_Dashboard/OlapCube_Charts/Maximum_Recorded_Average_Med_care_Payment_by_State.png",
+    "name": "Maximum_Recorded_Average_Med_care_Payment_by_State.png",
+    "ext": "png",
+    "sizeBytes": 74703,
+    "sha256": "bddd31e7a4e01248",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/Part_F_OLAP_Dashboard/OlapCube_Charts/Total_Discharges_by_Provider.png",
+    "name": "Total_Discharges_by_Provider.png",
+    "ext": "png",
+    "sizeBytes": 146651,
+    "sha256": "2c29d63e88cb86ad",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/Part_F_OLAP_Dashboard/OlapCube_Charts/Total_Discharges_by_Reporting_Year.png",
+    "name": "Total_Discharges_by_Reporting_Year.png",
+    "ext": "png",
+    "sizeBytes": 74427,
+    "sha256": "18ccee63a340d862",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/Part_F_OLAP_Dashboard/PART_F _Batch_OLAP_AND_DASHBOARD.pdf",
+    "name": "PART_F _Batch_OLAP_AND_DASHBOARD.pdf",
+    "ext": "pdf",
+    "sizeBytes": 293725,
+    "sha256": "efd8564371e18a16",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_F_OLAP_Dashboard/Part_F_Batch_Medicare_Analytics.pbix",
+    "name": "Part_F_Batch_Medicare_Analytics.pbix",
+    "ext": "pbix",
+    "sizeBytes": 7287659,
+    "sha256": "dedee8d40d1e3a97",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_F_OLAP_Dashboard/Part_F_Distributed_Medicare_PowerBI_Dashboard.pbix",
+    "name": "Part_F_Distributed_Medicare_PowerBI_Dashboard.pbix",
+    "ext": "pbix",
+    "sizeBytes": 7423662,
+    "sha256": "e9b6e15cdb450724",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_F_OLAP_Dashboard/Part_F_OLAP_SQL_Evidence/05_Pivot_State_Year.png",
+    "name": "05_Pivot_State_Year.png",
+    "ext": "png",
+    "sizeBytes": 6609,
+    "sha256": "3b68eb525f373225",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/Part_G_Batch_Regression/Part_G_Regression_Analysis_Report.pdf",
+    "name": "Part_G_Regression_Analysis_Report.pdf",
+    "ext": "pdf",
+    "sizeBytes": 273317,
+    "sha256": "aa7c35d8ef55388f",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_G_Batch_Regression/part_g_diagnostics.py",
+    "name": "part_g_diagnostics.py",
+    "ext": "py",
+    "sizeBytes": 2189,
+    "sha256": "2fda5e1a3ebf896d",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_G_Batch_Regression/part_g_regression.py",
+    "name": "part_g_regression.py",
+    "ext": "py",
+    "sizeBytes": 7287,
+    "sha256": "fd30fa4e6d365763",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_G_Batch_Regression/regression_dataset.csv",
+    "name": "regression_dataset.csv",
+    "ext": "csv",
+    "sizeBytes": 4377635,
+    "sha256": "0663c40942862dd3",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_G_Batch_Regression/results/actual_vs_predicted.png",
+    "name": "actual_vs_predicted.png",
+    "ext": "png",
+    "sizeBytes": 64008,
+    "sha256": "ce54ae1a13dbfd5a",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_G_Batch_Regression/results/numeric_vif.csv",
+    "name": "numeric_vif.csv",
+    "ext": "csv",
+    "sizeBytes": 85,
+    "sha256": "67f4df46fd3c87fc",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_G_Batch_Regression/results/regression_coefficients.csv",
+    "name": "regression_coefficients.csv",
+    "ext": "csv",
+    "sizeBytes": 828,
+    "sha256": "62f8b0b28fda828d",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_G_Batch_Regression/results/regression_metrics.csv",
+    "name": "regression_metrics.csv",
+    "ext": "csv",
+    "sizeBytes": 231,
+    "sha256": "155ae1fa77a7df66",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_G_Batch_Regression/results/regression_predictions.csv",
+    "name": "regression_predictions.csv",
+    "ext": "csv",
+    "sizeBytes": 1559282,
+    "sha256": "c0ed8f3c953931b7",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_G_Batch_Regression/results/residual_diagnostics.csv",
+    "name": "residual_diagnostics.csv",
+    "ext": "csv",
+    "sizeBytes": 187,
+    "sha256": "35955fe39a0c368f",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_G_Batch_Regression/results/residual_plot.png",
+    "name": "residual_plot.png",
+    "ext": "png",
+    "sizeBytes": 98642,
+    "sha256": "0e39e6678cf3c214",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_G_Batch_Regression/results/simple_regression.png",
+    "name": "simple_regression.png",
+    "ext": "png",
+    "sizeBytes": 59760,
+    "sha256": "fe378d9addba2fe6",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_G_Distributed_Regression/PART_G_DISTRIBUTED_REGRESSION_ANALYSIS.pdf",
+    "name": "PART_G_DISTRIBUTED_REGRESSION_ANALYSIS.pdf",
+    "ext": "pdf",
+    "sizeBytes": 308912,
+    "sha256": "fe05ee294742796a",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_G_Distributed_Regression/distributed_regression.py",
+    "name": "distributed_regression.py",
+    "ext": "py",
+    "sizeBytes": 10603,
+    "sha256": "2ec78e364bfbba58",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_G_Distributed_Regression/outputs/multiple_actual_vs_predicted.png",
+    "name": "multiple_actual_vs_predicted.png",
+    "ext": "png",
+    "sizeBytes": 128292,
+    "sha256": "a810734c4cb730bf",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_G_Distributed_Regression/outputs/multiple_regression_coefficients.csv",
+    "name": "multiple_regression_coefficients.csv",
+    "ext": "csv",
+    "sizeBytes": 27129,
+    "sha256": "d0db53cbd52dee3f",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_G_Distributed_Regression/outputs/multiple_residual_plot.png",
+    "name": "multiple_residual_plot.png",
+    "ext": "png",
+    "sizeBytes": 120463,
+    "sha256": "3d90a58861a31160",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_G_Distributed_Regression/outputs/regression_model_comparison.csv",
+    "name": "regression_model_comparison.csv",
+    "ext": "csv",
+    "sizeBytes": 229,
+    "sha256": "9539f4710d6e83af",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_G_Distributed_Regression/outputs/regression_predictions.csv",
+    "name": "regression_predictions.csv",
+    "ext": "csv",
+    "sizeBytes": 1809065,
+    "sha256": "42fd59655c235d0c",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_G_Distributed_Regression/outputs/regression_rmse_comparison.png",
+    "name": "regression_rmse_comparison.png",
+    "ext": "png",
+    "sizeBytes": 43054,
+    "sha256": "e1f49d64410ee8c4",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_G_Distributed_Regression/outputs/regression_summary.txt",
+    "name": "regression_summary.txt",
+    "ext": "txt",
+    "sizeBytes": 616,
+    "sha256": "e58f55a701c7d25d",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_G_Distributed_Regression/outputs/simple_actual_vs_predicted.png",
+    "name": "simple_actual_vs_predicted.png",
+    "ext": "png",
+    "sizeBytes": 85469,
+    "sha256": "182b55011723f261",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_G_Distributed_Regression/outputs/simple_regression_coefficients.csv",
+    "name": "simple_regression_coefficients.csv",
+    "ext": "csv",
+    "sizeBytes": 88,
+    "sha256": "245ea2698b80a266",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_G_Distributed_Regression/outputs/simple_residual_plot.png",
+    "name": "simple_residual_plot.png",
+    "ext": "png",
+    "sizeBytes": 107797,
+    "sha256": "7fd153ec231f0fae",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_H_Batch_Association_Rules/PART_H_ ASSOCIATION_RULE_MINING_REPORT.pdf",
+    "name": "PART_H_ ASSOCIATION_RULE_MINING_REPORT.pdf",
+    "ext": "pdf",
+    "sizeBytes": 255565,
+    "sha256": "5c7ca99958b4bd19",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_H_Batch_Association_Rules/batch_association_visualizations.py",
+    "name": "batch_association_visualizations.py",
+    "ext": "py",
+    "sizeBytes": 4769,
+    "sha256": "58648b693b65009c",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_H_Batch_Association_Rules/results/apriori_association_rules.csv",
+    "name": "apriori_association_rules.csv",
+    "ext": "csv",
+    "sizeBytes": 67041,
+    "sha256": "da6a26088b415037",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_H_Batch_Association_Rules/results/apriori_frequent_itemsets.csv",
+    "name": "apriori_frequent_itemsets.csv",
+    "ext": "csv",
+    "sizeBytes": 46775,
+    "sha256": "e3a5c7a592e206f9",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_H_Batch_Association_Rules/results/fpgrowth_association_rules.csv",
+    "name": "fpgrowth_association_rules.csv",
+    "ext": "csv",
+    "sizeBytes": 67041,
+    "sha256": "a6cff9fd23fb04bc",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_H_Batch_Association_Rules/results/fpgrowth_frequent_itemsets.csv",
+    "name": "fpgrowth_frequent_itemsets.csv",
+    "ext": "csv",
+    "sizeBytes": 46775,
+    "sha256": "2b554259c00cf04e",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_H_Batch_Association_Rules/results/support_confidence_lift.png",
+    "name": "support_confidence_lift.png",
+    "ext": "png",
+    "sizeBytes": 140616,
+    "sha256": "95cb1a3235c6515c",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_H_Batch_Association_Rules/results/top_apriori_rules.csv",
+    "name": "top_apriori_rules.csv",
+    "ext": "csv",
+    "sizeBytes": 6448,
+    "sha256": "bb50275b1e43fe86",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_H_Batch_Association_Rules/results/top_association_rules.png",
+    "name": "top_association_rules.png",
+    "ext": "png",
+    "sizeBytes": 290157,
+    "sha256": "f075aac2b70f017b",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_H_Batch_Association_Rules/results/top_frequent_itemsets.png",
+    "name": "top_frequent_itemsets.png",
+    "ext": "png",
+    "sizeBytes": 162151,
+    "sha256": "672dedeec6acf6e6",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_H_Batch_Association_Rules/results/top_rules_by_lift.png",
+    "name": "top_rules_by_lift.png",
+    "ext": "png",
+    "sizeBytes": 287355,
+    "sha256": "dc19a1e570c22251",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_H_Batch_Association_Rules/results/transaction_matrix.csv",
+    "name": "transaction_matrix.csv",
+    "ext": "csv",
+    "sizeBytes": 38600658,
+    "sha256": "41cda0670863c7d0",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_H_Distributed_Association_Rules/Part_H_Distributed_Association_Rules_Report.pdf",
+    "name": "Part_H_Distributed_Association_Rules_Report.pdf",
+    "ext": "pdf",
+    "sizeBytes": 256349,
+    "sha256": "76da06fadfde452d",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_H_Distributed_Association_Rules/distributed_association_rules.py",
+    "name": "distributed_association_rules.py",
+    "ext": "py",
+    "sizeBytes": 8555,
+    "sha256": "63a6c42d6c6b8ce8",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_H_Distributed_Association_Rules/outputs/association_rules.csv",
+    "name": "association_rules.csv",
+    "ext": "csv",
+    "sizeBytes": 13853,
+    "sha256": "c561fd931c10c59a",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_H_Distributed_Association_Rules/outputs/association_summary.txt",
+    "name": "association_summary.txt",
+    "ext": "txt",
+    "sizeBytes": 641,
+    "sha256": "e79c85f26f63512b",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_H_Distributed_Association_Rules/outputs/frequent_itemsets.csv",
+    "name": "frequent_itemsets.csv",
+    "ext": "csv",
+    "sizeBytes": 8824,
+    "sha256": "0297e6705fbdef62",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_H_Distributed_Association_Rules/outputs/support_confidence_lift.png",
+    "name": "support_confidence_lift.png",
+    "ext": "png",
+    "sizeBytes": 125224,
+    "sha256": "e32bcd10bb8be6a9",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_H_Distributed_Association_Rules/outputs/top_20_association_rules.csv",
+    "name": "top_20_association_rules.csv",
+    "ext": "csv",
+    "sizeBytes": 2983,
+    "sha256": "16e26c7eb6adf4ec",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_H_Distributed_Association_Rules/outputs/top_frequent_itemsets.png",
+    "name": "top_frequent_itemsets.png",
+    "ext": "png",
+    "sizeBytes": 135765,
+    "sha256": "72d88b74224b8dfd",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_H_Distributed_Association_Rules/outputs/top_rules_by_lift.png",
+    "name": "top_rules_by_lift.png",
+    "ext": "png",
+    "sizeBytes": 177891,
+    "sha256": "db66be86edd16c92",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_I_Batch_Decision_Tree/Part_I_Batch_Decision_Tree_Analysis_Report.pdf",
+    "name": "Part_I_Batch_Decision_Tree_Analysis_Report.pdf",
+    "ext": "pdf",
+    "sizeBytes": 287674,
+    "sha256": "0063f983e1988b82",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_I_Batch_Decision_Tree/part_i_batch_decision_tree.py",
+    "name": "part_i_batch_decision_tree.py",
+    "ext": "py",
+    "sizeBytes": 21283,
+    "sha256": "0d76dcda9982ac47",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_I_Batch_Decision_Tree/results/actual_vs_predicted_bands.png",
+    "name": "actual_vs_predicted_bands.png",
+    "ext": "png",
+    "sizeBytes": 52832,
+    "sha256": "38dd0650d68239e8",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_I_Batch_Decision_Tree/results/classification_report.csv",
+    "name": "classification_report.csv",
+    "ext": "csv",
+    "sizeBytes": 397,
+    "sha256": "fc49d0545aa03b9b",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_I_Batch_Decision_Tree/results/confusion_matrix.png",
+    "name": "confusion_matrix.png",
+    "ext": "png",
+    "sizeBytes": 62718,
+    "sha256": "24daf220938dc751",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_I_Batch_Decision_Tree/results/decision_tree_metrics.csv",
+    "name": "decision_tree_metrics.csv",
+    "ext": "csv",
+    "sizeBytes": 239,
+    "sha256": "d7fcc6ac325e3032",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_I_Batch_Decision_Tree/results/decision_tree_predictions.csv",
+    "name": "decision_tree_predictions.csv",
+    "ext": "csv",
+    "sizeBytes": 960915,
+    "sha256": "554f9cbcd728737b",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_I_Batch_Decision_Tree/results/decision_tree_summary.txt",
+    "name": "decision_tree_summary.txt",
+    "ext": "txt",
+    "sizeBytes": 2727,
+    "sha256": "4ecbf8ad630e638b",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_I_Batch_Decision_Tree/results/decision_tree_visualization.png",
+    "name": "decision_tree_visualization.png",
+    "ext": "png",
+    "sizeBytes": 353276,
+    "sha256": "d619884531488131",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_I_Batch_Decision_Tree/results/feature_importance.csv",
+    "name": "feature_importance.csv",
+    "ext": "csv",
+    "sizeBytes": 26498,
+    "sha256": "b3af4d8cdc0b268e",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_I_Batch_Decision_Tree/results/feature_importance.png",
+    "name": "feature_importance.png",
+    "ext": "png",
+    "sizeBytes": 177248,
+    "sha256": "049677810bc6628f",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_I_Batch_Decision_Tree/results/hyperparameter_search_results.csv",
+    "name": "hyperparameter_search_results.csv",
+    "ext": "csv",
+    "sizeBytes": 7771,
+    "sha256": "f36d37c94fdccce9",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_I_Batch_Decision_Tree/results/model_comparison.csv",
+    "name": "model_comparison.csv",
+    "ext": "csv",
+    "sizeBytes": 192,
+    "sha256": "77f1964d5b9bf9c9",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_I_Batch_Decision_Tree/results/model_comparison.png",
+    "name": "model_comparison.png",
+    "ext": "png",
+    "sizeBytes": 51791,
+    "sha256": "5f59a4ced211796f",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_I_Batch_Decision_Tree/results/roc_auc_scores.csv",
+    "name": "roc_auc_scores.csv",
+    "ext": "csv",
+    "sizeBytes": 162,
+    "sha256": "a82b56f8f214a7d7",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_I_Batch_Decision_Tree/results/roc_curve_multiclass.png",
+    "name": "roc_curve_multiclass.png",
+    "ext": "png",
+    "sizeBytes": 163302,
+    "sha256": "2de3dd9e8b4a0db0",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_I_Distributed_Decision_Tree/PART_I_DISTRIBUTED_DECISION_TREE_CLASSIFICATION.pdf",
+    "name": "PART_I_DISTRIBUTED_DECISION_TREE_CLASSIFICATION.pdf",
+    "ext": "pdf",
+    "sizeBytes": 296332,
+    "sha256": "281739abbc022107",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_I_Distributed_Decision_Tree/distributed_decision_tree.py",
+    "name": "distributed_decision_tree.py",
+    "ext": "py",
+    "sizeBytes": 16498,
+    "sha256": "df279d520053b443",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_I_Distributed_Decision_Tree/distributed_decision_tree_roc.py",
+    "name": "distributed_decision_tree_roc.py",
+    "ext": "py",
+    "sizeBytes": 9708,
+    "sha256": "de546dfde812459d",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_I_Distributed_Decision_Tree/distributed_decision_tree_tuning.py",
+    "name": "distributed_decision_tree_tuning.py",
+    "ext": "py",
+    "sizeBytes": 6319,
+    "sha256": "5a33a40d9b188a15",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_I_Distributed_Decision_Tree/final_tuned_outputs/actual_vs_predicted_bands.png",
+    "name": "actual_vs_predicted_bands.png",
+    "ext": "png",
+    "sizeBytes": 49615,
+    "sha256": "67a8df2918ec7928",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_I_Distributed_Decision_Tree/final_tuned_outputs/confusion_matrix.png",
+    "name": "confusion_matrix.png",
+    "ext": "png",
+    "sizeBytes": 64529,
+    "sha256": "213952bc04e47a25",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_I_Distributed_Decision_Tree/final_tuned_outputs/decision_tree_metrics.csv",
+    "name": "decision_tree_metrics.csv",
+    "ext": "csv",
+    "sizeBytes": 232,
+    "sha256": "427e153f6a5370d9",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_I_Distributed_Decision_Tree/final_tuned_outputs/decision_tree_predictions.csv",
+    "name": "decision_tree_predictions.csv",
+    "ext": "csv",
+    "sizeBytes": 472304,
+    "sha256": "bbfff05da377146b",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_I_Distributed_Decision_Tree/final_tuned_outputs/decision_tree_summary.txt",
+    "name": "decision_tree_summary.txt",
+    "ext": "txt",
+    "sizeBytes": 2247,
+    "sha256": "42ed6e6dc409fb3f",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_I_Distributed_Decision_Tree/final_tuned_outputs/decision_tree_visualization.png",
+    "name": "decision_tree_visualization.png",
+    "ext": "png",
+    "sizeBytes": 450034,
+    "sha256": "d89463be5ed06ed7",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_I_Distributed_Decision_Tree/final_tuned_outputs/feature_importance.csv",
+    "name": "feature_importance.csv",
+    "ext": "csv",
+    "sizeBytes": 24699,
+    "sha256": "31e0f71d6dfcb1c3",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_I_Distributed_Decision_Tree/final_tuned_outputs/feature_importance.png",
+    "name": "feature_importance.png",
+    "ext": "png",
+    "sizeBytes": 140192,
+    "sha256": "b67a1a0059c048a8",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_I_Distributed_Decision_Tree/final_tuned_outputs/model_comparison.csv",
+    "name": "model_comparison.csv",
+    "ext": "csv",
+    "sizeBytes": 171,
+    "sha256": "8a39225a524d0cc0",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_I_Distributed_Decision_Tree/final_tuned_outputs/model_comparison.png",
+    "name": "model_comparison.png",
+    "ext": "png",
+    "sizeBytes": 59409,
+    "sha256": "d19025e091d2d25b",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_I_Distributed_Decision_Tree/final_tuned_outputs/roc_analysis_summary.txt",
+    "name": "roc_analysis_summary.txt",
+    "ext": "txt",
+    "sizeBytes": 825,
+    "sha256": "20c7e7a9bb3ca7b0",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_I_Distributed_Decision_Tree/final_tuned_outputs/roc_auc_scores.csv",
+    "name": "roc_auc_scores.csv",
+    "ext": "csv",
+    "sizeBytes": 162,
+    "sha256": "64e7944a8352f8d5",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_I_Distributed_Decision_Tree/final_tuned_outputs/roc_curve_multiclass.png",
+    "name": "roc_curve_multiclass.png",
+    "ext": "png",
+    "sizeBytes": 173390,
+    "sha256": "7cb28c05870bbceb",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_I_Distributed_Decision_Tree/tuning_outputs/hyperparameter_search_results.csv",
+    "name": "hyperparameter_search_results.csv",
+    "ext": "csv",
+    "sizeBytes": 7761,
+    "sha256": "40a68a056e3b3c6c",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_I_Distributed_Decision_Tree/tuning_outputs/tuned_predictions.csv",
+    "name": "tuned_predictions.csv",
+    "ext": "csv",
+    "sizeBytes": 368162,
+    "sha256": "dc8d1951a706c567",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_I_Distributed_Decision_Tree/tuning_outputs/tuning_summary.txt",
+    "name": "tuning_summary.txt",
+    "ext": "txt",
+    "sizeBytes": 893,
+    "sha256": "c375e346c26197a0",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_J_Batch_Architecture_Evaluation/Part_J_Batch_Architecture_Evaluation_Report.pdf",
+    "name": "Part_J_Batch_Architecture_Evaluation_Report.pdf",
+    "ext": "pdf",
+    "sizeBytes": 293734,
+    "sha256": "3d8ab107d194bed7",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_J_Batch_Architecture_Evaluation/batch_architecture_evaluation.py",
+    "name": "batch_architecture_evaluation.py",
+    "ext": "py",
+    "sizeBytes": 10537,
+    "sha256": "562335b0fc97124a",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_J_Batch_Architecture_Evaluation/charts/query_execution_variability.png",
+    "name": "query_execution_variability.png",
+    "ext": "png",
+    "sizeBytes": 92051,
+    "sha256": "b11c9d179e08c6e2",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_J_Batch_Architecture_Evaluation/charts/query_performance_comparison.png",
+    "name": "query_performance_comparison.png",
+    "ext": "png",
+    "sizeBytes": 57060,
+    "sha256": "ce38db628a959935",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_J_Batch_Architecture_Evaluation/charts/storage_analysis.png",
+    "name": "storage_analysis.png",
+    "ext": "png",
+    "sizeBytes": 61065,
+    "sha256": "3aa398d17f75b79b",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_J_Batch_Architecture_Evaluation/outputs/architecture_evaluation_summary.txt",
+    "name": "architecture_evaluation_summary.txt",
+    "ext": "txt",
+    "sizeBytes": 1151,
+    "sha256": "9de149a1f42013f5",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_J_Batch_Architecture_Evaluation/outputs/batch_query_benchmark.csv",
+    "name": "batch_query_benchmark.csv",
+    "ext": "csv",
+    "sizeBytes": 190,
+    "sha256": "8d24e8fcefdca745",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_J_Batch_Architecture_Evaluation/outputs/batch_query_types_benchmark.csv",
+    "name": "batch_query_types_benchmark.csv",
+    "ext": "csv",
+    "sizeBytes": 406,
+    "sha256": "bb22180fa89d97cc",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_J_Batch_Architecture_Evaluation/outputs/batch_table_storage.csv",
+    "name": "batch_table_storage.csv",
+    "ext": "csv",
+    "sizeBytes": 183,
+    "sha256": "76835aec20c5b645",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_J_Batch_Architecture_Evaluation/outputs/query_performance_summary.csv",
+    "name": "query_performance_summary.csv",
+    "ext": "csv",
+    "sizeBytes": 180,
+    "sha256": "c172b65bd904d882",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_J_Batch_Architecture_Evaluation/sql/batch_benchmark_queries.sql",
+    "name": "batch_benchmark_queries.sql",
+    "ext": "sql",
+    "sizeBytes": 742,
+    "sha256": "126528aacd2b0523",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/Part_J_Distributed_Architecture_Evaluation/Part_J_Distributed_Architecture_Evaluation_Report.pdf",
+    "name": "Part_J_Distributed_Architecture_Evaluation_Report.pdf",
+    "ext": "pdf",
+    "sizeBytes": 291824,
+    "sha256": "6dad815759533ecc",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_J_Distributed_Architecture_Evaluation/charts/query_execution_variability.png",
+    "name": "query_execution_variability.png",
+    "ext": "png",
+    "sizeBytes": 125568,
+    "sha256": "f0ba43bd02089c5b",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_J_Distributed_Architecture_Evaluation/charts/query_performance_comparison.png",
+    "name": "query_performance_comparison.png",
+    "ext": "png",
+    "sizeBytes": 52571,
+    "sha256": "5d758e032021b5f8",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_J_Distributed_Architecture_Evaluation/charts/shard_distribution.png",
+    "name": "shard_distribution.png",
+    "ext": "png",
+    "sizeBytes": 62453,
+    "sha256": "0022b53a0a6986cb",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_J_Distributed_Architecture_Evaluation/distributed_architecture_charts.py",
+    "name": "distributed_architecture_charts.py",
+    "ext": "py",
+    "sizeBytes": 6721,
+    "sha256": "2b6222c5e77d99ea",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_J_Distributed_Architecture_Evaluation/outputs/architecture_evaluation_summary.txt",
+    "name": "architecture_evaluation_summary.txt",
+    "ext": "txt",
+    "sizeBytes": 1312,
+    "sha256": "39b6285cc1407abf",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_J_Distributed_Architecture_Evaluation/outputs/distributed_query_benchmark.csv",
+    "name": "distributed_query_benchmark.csv",
+    "ext": "csv",
+    "sizeBytes": 92,
+    "sha256": "7f436e4e1c8aa397",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_J_Distributed_Architecture_Evaluation/outputs/distributed_query_types_benchmark.csv",
+    "name": "distributed_query_types_benchmark.csv",
+    "ext": "csv",
+    "sizeBytes": 378,
+    "sha256": "97e889ab119e084a",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_J_Distributed_Architecture_Evaluation/outputs/distributed_table_storage.csv",
+    "name": "distributed_table_storage.csv",
+    "ext": "csv",
+    "sizeBytes": 166,
+    "sha256": "a5d49d298e0c55dc",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_J_Distributed_Architecture_Evaluation/outputs/query_performance_summary.csv",
+    "name": "query_performance_summary.csv",
+    "ext": "csv",
+    "sizeBytes": 207,
+    "sha256": "b2c45aa50293589f",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/Part_J_Distributed_Architecture_Evaluation/outputs/shard_distribution.csv",
+    "name": "shard_distribution.csv",
+    "ext": "csv",
+    "sizeBytes": 68,
+    "sha256": "828dfcaaded1bad5",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA final Project/dimensional_model/01_create_dimension_tables.sql",
+    "name": "01_create_dimension_tables.sql",
+    "ext": "sql",
+    "sizeBytes": 3727,
+    "sha256": "4d50291bd8ce33dc",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/dimensional_model/02_create_fact_table.sql",
+    "name": "02_create_fact_table.sql",
+    "ext": "sql",
+    "sizeBytes": 2952,
+    "sha256": "242c5d24c1416691",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/etl/01_create_staging_table.sql",
+    "name": "01_create_staging_table.sql",
+    "ext": "sql",
+    "sizeBytes": 1837,
+    "sha256": "3f87f64eee8d7f74",
+    "module": "batch"
+  },
+  {
+    "path": "EDA final Project/medicare_dimensions_compatible.sql",
+    "name": "medicare_dimensions_compatible.sql",
+    "ext": "sql",
+    "sizeBytes": 11421953,
+    "sha256": "b6d77b76f236a62d",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/medicare_dw_data_compatible.sql",
+    "name": "medicare_dw_data_compatible.sql",
+    "ext": "sql",
+    "sizeBytes": 0,
+    "sha256": "e3b0c44298fc1c14",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/medimetrics_100k.csv",
+    "name": "medimetrics_100k.csv",
+    "ext": "csv",
+    "sizeBytes": 26532495,
+    "sha256": "2c3871e5a7264326",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/data_quality/categorical_validation.csv",
+    "name": "categorical_validation.csv",
+    "ext": "csv",
+    "sizeBytes": 1929,
+    "sha256": "005ef022e0c3666d",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/data_quality/data_quality_report.xlsx",
+    "name": "data_quality_report.xlsx",
+    "ext": "xlsx",
+    "sizeBytes": 17372,
+    "sha256": "c00914ebf5a6e2b5",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/data_quality/data_quality_summary.csv",
+    "name": "data_quality_summary.csv",
+    "ext": "csv",
+    "sizeBytes": 2388,
+    "sha256": "823bc571b043dff3",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/data_quality/duplicate_analysis.csv",
+    "name": "duplicate_analysis.csv",
+    "ext": "csv",
+    "sizeBytes": 1637,
+    "sha256": "d460c127bf63c9a4",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/data_quality/final_audit/curated/curation_log.txt",
+    "name": "curation_log.txt",
+    "ext": "txt",
+    "sizeBytes": 969,
+    "sha256": "f37ba7798549322a",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/data_quality/final_audit/curated/curation_summary.csv",
+    "name": "curation_summary.csv",
+    "ext": "csv",
+    "sizeBytes": 405,
+    "sha256": "6ccd29e7e3049d50",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/data_quality/final_audit/curated/drg_mapping_status.csv",
+    "name": "drg_mapping_status.csv",
+    "ext": "csv",
+    "sizeBytes": 107,
+    "sha256": "648e9790bc9c2fdc",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/data_quality/final_audit/curated/financial_inversions.csv",
+    "name": "financial_inversions.csv",
+    "ext": "csv",
+    "sizeBytes": 65934,
+    "sha256": "d6d9f3c29988719d",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/data_quality/final_audit/curated/identifier_validation_report.csv",
+    "name": "identifier_validation_report.csv",
+    "ext": "csv",
+    "sizeBytes": 100,
+    "sha256": "2d356c5fe953e349",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/data_quality/final_audit/curated/medimetrics_curated.csv",
+    "name": "medimetrics_curated.csv",
+    "ext": "csv",
+    "sizeBytes": 37743857,
+    "sha256": "746631b64b73374a",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/data_quality/final_audit/curated/missing_value_report.csv",
+    "name": "missing_value_report.csv",
+    "ext": "csv",
+    "sizeBytes": 43602,
+    "sha256": "c3f960a7b5bb07eb",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/data_quality/final_audit/curated/outlier_flags.csv",
+    "name": "outlier_flags.csv",
+    "ext": "csv",
+    "sizeBytes": 6439499,
+    "sha256": "cf66489c5453677a",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/data_quality/final_audit/curated/outlier_thresholds.csv",
+    "name": "outlier_thresholds.csv",
+    "ext": "csv",
+    "sizeBytes": 621,
+    "sha256": "bf94b964e9a72d9e",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/data_quality/final_audit/curated/state_region_mapping.csv",
+    "name": "state_region_mapping.csv",
+    "ext": "csv",
+    "sizeBytes": 571,
+    "sha256": "0a3a83b446a73335",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/data_quality/final_audit/duplicate_analysis.csv",
+    "name": "duplicate_analysis.csv",
+    "ext": "csv",
+    "sizeBytes": 520,
+    "sha256": "2008f632dcb6ca8f",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/data_quality/final_audit/exact_duplicate_rows.csv",
+    "name": "exact_duplicate_rows.csv",
+    "ext": "csv",
+    "sizeBytes": 284,
+    "sha256": "48e167e52f73f761",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/data_quality/final_audit/final_audit_summary.csv",
+    "name": "final_audit_summary.csv",
+    "ext": "csv",
+    "sizeBytes": 552,
+    "sha256": "3528fd9a28ad3325",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/data_quality/final_audit/financial_relationships.csv",
+    "name": "financial_relationships.csv",
+    "ext": "csv",
+    "sizeBytes": 50738,
+    "sha256": "d875251f8071e254",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/data_quality/final_audit/financial_relationships_20261118_192452_457536.csv",
+    "name": "financial_relationships_20261118_192452_457536.csv",
+    "ext": "csv",
+    "sizeBytes": 46762,
+    "sha256": "a7c83a1383fe0e7e",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/data_quality/final_audit/financial_relationships_sample.csv",
+    "name": "financial_relationships_sample.csv",
+    "ext": "csv",
+    "sizeBytes": 2967,
+    "sha256": "4ff8643b04d6a11a",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/data_quality/final_audit/financial_validation_summary.csv",
+    "name": "financial_validation_summary.csv",
+    "ext": "csv",
+    "sizeBytes": 205,
+    "sha256": "218124af35178a2d",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/data_quality/final_audit/grain_duplicate_groups.csv",
+    "name": "grain_duplicate_groups.csv",
+    "ext": "csv",
+    "sizeBytes": 55,
+    "sha256": "c267d814061e1dff",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/data_quality/final_audit/grain_duplicate_rows.csv",
+    "name": "grain_duplicate_rows.csv",
+    "ext": "csv",
+    "sizeBytes": 284,
+    "sha256": "48e167e52f73f761",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/data_quality/final_audit/identifier_differences.csv",
+    "name": "identifier_differences.csv",
+    "ext": "csv",
+    "sizeBytes": 367,
+    "sha256": "a827189da69ba161",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/data_quality/final_audit/identifier_differences_20261118_192452_169345.csv",
+    "name": "identifier_differences_20261118_192452_169345.csv",
+    "ext": "csv",
+    "sizeBytes": 354,
+    "sha256": "68f8dd89ddcf0ccd",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/data_quality/final_audit/identifier_validation.csv",
+    "name": "identifier_validation.csv",
+    "ext": "csv",
+    "sizeBytes": 281,
+    "sha256": "72980af6ccbed105",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/data_quality/final_audit/outlier_analysis.csv",
+    "name": "outlier_analysis.csv",
+    "ext": "csv",
+    "sizeBytes": 981,
+    "sha256": "9c9e817b8228ff9d",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/data_quality/final_audit/outlier_records.csv",
+    "name": "outlier_records.csv",
+    "ext": "csv",
+    "sizeBytes": 13047779,
+    "sha256": "5802a561707c6cc1",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/data_quality/missing_value_analysis.csv",
+    "name": "missing_value_analysis.csv",
+    "ext": "csv",
+    "sizeBytes": 2271,
+    "sha256": "3a3692ad9c00f2ec",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/data_quality/numerical_validation.csv",
+    "name": "numerical_validation.csv",
+    "ext": "csv",
+    "sizeBytes": 1019,
+    "sha256": "43dc476a10d7a6a5",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/data_quality/outlier_analysis.csv",
+    "name": "outlier_analysis.csv",
+    "ext": "csv",
+    "sizeBytes": 2243,
+    "sha256": "1172a01bd9fc0de8",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/eda/categorical_cross_tabs.csv",
+    "name": "categorical_cross_tabs.csv",
+    "ext": "csv",
+    "sizeBytes": 164,
+    "sha256": "ad299c4e221f5904",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/eda/categorical_frequency.csv",
+    "name": "categorical_frequency.csv",
+    "ext": "csv",
+    "sizeBytes": 158527,
+    "sha256": "236a695f9c0877cd",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/eda/charts/box_Avg_Mdcr_Pymt_Amt.png",
+    "name": "box_Avg_Mdcr_Pymt_Amt.png",
+    "ext": "png",
+    "sizeBytes": 56571,
+    "sha256": "d0f076aeba9ad9c7",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/eda/charts/box_Avg_Submtd_Cvrd_Chrg.png",
+    "name": "box_Avg_Submtd_Cvrd_Chrg.png",
+    "ext": "png",
+    "sizeBytes": 55676,
+    "sha256": "8c91a74f7e56fa71",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/eda/charts/box_Avg_Tot_Pymt_Amt.png",
+    "name": "box_Avg_Tot_Pymt_Amt.png",
+    "ext": "png",
+    "sizeBytes": 55452,
+    "sha256": "fc08642f62989730",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/eda/charts/box_ChargeToPaymentRatio.png",
+    "name": "box_ChargeToPaymentRatio.png",
+    "ext": "png",
+    "sizeBytes": 59214,
+    "sha256": "39628b6158d4d9d2",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/eda/charts/box_Tot_Dschrgs.png",
+    "name": "box_Tot_Dschrgs.png",
+    "ext": "png",
+    "sizeBytes": 49552,
+    "sha256": "b0234d0ea95a1d95",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/eda/charts/hist_Avg_Mdcr_Pymt_Amt.png",
+    "name": "hist_Avg_Mdcr_Pymt_Amt.png",
+    "ext": "png",
+    "sizeBytes": 91402,
+    "sha256": "ab08d35bb7cc0add",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/eda/charts/hist_Avg_Submtd_Cvrd_Chrg.png",
+    "name": "hist_Avg_Submtd_Cvrd_Chrg.png",
+    "ext": "png",
+    "sizeBytes": 87005,
+    "sha256": "cd79a1cf02f3211a",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/eda/charts/hist_Avg_Tot_Pymt_Amt.png",
+    "name": "hist_Avg_Tot_Pymt_Amt.png",
+    "ext": "png",
+    "sizeBytes": 90034,
+    "sha256": "66afc35ebfd1d646",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/eda/charts/hist_ChargeToPaymentRatio.png",
+    "name": "hist_ChargeToPaymentRatio.png",
+    "ext": "png",
+    "sizeBytes": 105727,
+    "sha256": "4eab1a90030c4c1a",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/eda/charts/hist_Tot_Dschrgs.png",
+    "name": "hist_Tot_Dschrgs.png",
+    "ext": "png",
+    "sizeBytes": 77450,
+    "sha256": "1a8911aa24caae0e",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/eda/eda_findings.txt",
+    "name": "eda_findings.txt",
+    "ext": "txt",
+    "sizeBytes": 1145,
+    "sha256": "f6766d96c7bd2ad2",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/eda/numerical_summary.csv",
+    "name": "numerical_summary.csv",
+    "ext": "csv",
+    "sizeBytes": 1124,
+    "sha256": "55d3ac6147dbe703",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/eda/performance_analysis.csv",
+    "name": "performance_analysis.csv",
+    "ext": "csv",
+    "sizeBytes": 243,
+    "sha256": "259c06c869a3ae7a",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/eda/provider_analysis.csv",
+    "name": "provider_analysis.csv",
+    "ext": "csv",
+    "sizeBytes": 536,
+    "sha256": "4f5dc9af1680b022",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/eda/region_analysis.csv",
+    "name": "region_analysis.csv",
+    "ext": "csv",
+    "sizeBytes": 96,
+    "sha256": "b0014eb71006ed60",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/eda/state_analysis.csv",
+    "name": "state_analysis.csv",
+    "ext": "csv",
+    "sizeBytes": 558,
+    "sha256": "78dc0e6bebe5e8bb",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/eda/unique_provider_analysis.csv",
+    "name": "unique_provider_analysis.csv",
+    "ext": "csv",
+    "sizeBytes": 180,
+    "sha256": "dd1ee1cf282e44d2",
+    "module": "shared"
+  },
+  {
+    "path": "EDA final Project/reports/eda/yearly_trends.csv",
+    "name": "yearly_trends.csv",
+    "ext": "csv",
+    "sizeBytes": 304,
+    "sha256": "4a41c0c0f23b9e46",
+    "module": "shared"
+  },
+  {
+    "path": "EDA PROJECT/01_dataset_profiling.py",
+    "name": "01_dataset_profiling.py",
+    "ext": "py",
+    "sizeBytes": 1151,
+    "sha256": "dd9446c9b127cc19",
+    "module": "shared"
+  },
+  {
+    "path": "EDA PROJECT/02_statistical_profiling.py",
+    "name": "02_statistical_profiling.py",
+    "ext": "py",
+    "sizeBytes": 1174,
+    "sha256": "e56536f9860d780b",
+    "module": "shared"
+  },
+  {
+    "path": "EDA PROJECT/03_data_quality_assessment.py",
+    "name": "03_data_quality_assessment.py",
+    "ext": "py",
+    "sizeBytes": 33041,
+    "sha256": "fcbd6ff6b2e19263",
+    "module": "shared"
+  },
+  {
+    "path": "EDA PROJECT/04_final_audit.py",
+    "name": "04_final_audit.py",
+    "ext": "py",
+    "sizeBytes": 24067,
+    "sha256": "7c15d6c0ff47e897",
+    "module": "shared"
+  },
+  {
+    "path": "EDA PROJECT/05_data_curation.py",
+    "name": "05_data_curation.py",
+    "ext": "py",
+    "sizeBytes": 12213,
+    "sha256": "784af4740e13ccb2",
+    "module": "shared"
+  },
+  {
+    "path": "EDA PROJECT/06_exploratory_data_analysis.py",
+    "name": "06_exploratory_data_analysis.py",
+    "ext": "py",
+    "sizeBytes": 12232,
+    "sha256": "b4f883af9889c3ac",
+    "module": "shared"
+  },
+  {
+    "path": "EDA PROJECT/09_medicare_hospital_TY_BTech_DW_Project_Assignment.docx.pdf",
+    "name": "09_medicare_hospital_TY_BTech_DW_Project_Assignment.docx.pdf",
+    "ext": "pdf",
+    "sizeBytes": 316978,
+    "sha256": "5985bd1d71bfd218",
+    "module": "shared"
+  },
+  {
+    "path": "EDA PROJECT/CMS_2022.csv",
+    "name": "CMS_2022.csv",
+    "ext": "csv",
+    "sizeBytes": 37882801,
+    "sha256": "5159b4647c51c6d7",
+    "module": "shared"
+  },
+  {
+    "path": "EDA PROJECT/CMS_2023.csv",
+    "name": "CMS_2023.csv",
+    "ext": "csv",
+    "sizeBytes": 38116824,
+    "sha256": "7604d03c658fcd27",
+    "module": "shared"
+  },
+  {
+    "path": "EDA PROJECT/CMS_2024.csv",
+    "name": "CMS_2024.csv",
+    "ext": "csv",
+    "sizeBytes": 37976130,
+    "sha256": "2ab6da15be4cd47c",
+    "module": "shared"
+  },
+  {
+    "path": "EDA PROJECT/EDA Project Reports/Batch Datawarehouse all parts combine Report.docx",
+    "name": "Batch Datawarehouse all parts combine Report.docx",
+    "ext": "docx",
+    "sizeBytes": 2200965,
+    "sha256": "cc94fd61781d995b",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/EDA Project Reports/Distributed Datawarehouse all parts Combine Report.docx",
+    "name": "Distributed Datawarehouse all parts Combine Report.docx",
+    "ext": "docx",
+    "sizeBytes": 2328580,
+    "sha256": "905a37c071407047",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA PROJECT/EDA Project Reports/EDA All Parts Combine Report.pdf",
+    "name": "EDA All Parts Combine Report.pdf",
+    "ext": "pdf",
+    "sizeBytes": 5108515,
+    "sha256": "bc9c1c86f8759576",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/EDA Project Reports/Part A and B Combine Report.docx",
+    "name": "Part A and B Combine Report.docx",
+    "ext": "docx",
+    "sizeBytes": 169235,
+    "sha256": "5eba122b021a31d3",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/EDA Project Reports/Realtime Datawarehouse All Parts Combine Report.docx",
+    "name": "Realtime Datawarehouse All Parts Combine Report.docx",
+    "ext": "docx",
+    "sizeBytes": 2686567,
+    "sha256": "3a3db8022b556f7b",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part E -  Real-Time Data Warehouse/PART E - REAL-TIME DATA WAREHOUSE IMPLEMENTATION.pdf",
+    "name": "PART E - REAL-TIME DATA WAREHOUSE IMPLEMENTATION.pdf",
+    "ext": "pdf",
+    "sizeBytes": 33350,
+    "sha256": "eb1e4cf6324fcdeb",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part E -  Real-Time Data Warehouse/Real Time Data Warehouse Snaps/Part_F_OLAP_Rollup.png.png",
+    "name": "Part_F_OLAP_Rollup.png.png",
+    "ext": "png",
+    "sizeBytes": 160061,
+    "sha256": "92dbb85d65f27cbc",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part E -  Real-Time Data Warehouse/Real Time Data Warehouse Snaps/Screenshot 2026-11-19 163033.png",
+    "name": "Screenshot 2026-11-19 163033.png",
+    "ext": "png",
+    "sizeBytes": 190768,
+    "sha256": "0ba4b619b7a0c299",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part E -  Real-Time Data Warehouse/Real Time Data Warehouse Snaps/Screenshot 2026-11-19 163038.png",
+    "name": "Screenshot 2026-11-19 163038.png",
+    "ext": "png",
+    "sizeBytes": 222496,
+    "sha256": "0dd203c5134f36bb",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part E -  Real-Time Data Warehouse/Real Time Data Warehouse Snaps/Screenshot 2026-11-19 163046.png",
+    "name": "Screenshot 2026-11-19 163046.png",
+    "ext": "png",
+    "sizeBytes": 209237,
+    "sha256": "6f920ab9eb331077",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part E -  Real-Time Data Warehouse/clickhouse/spark-user.xml",
+    "name": "spark-user.xml",
+    "ext": "xml",
+    "sizeBytes": 433,
+    "sha256": "d61d529612514ee4",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part E -  Real-Time Data Warehouse/kafka/medicare_producer.py",
+    "name": "medicare_producer.py",
+    "ext": "py",
+    "sizeBytes": 3530,
+    "sha256": "0145a5b1f5d68232",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part E -  Real-Time Data Warehouse/spark/clickhouse_password.txt",
+    "name": "clickhouse_password.txt",
+    "ext": "txt",
+    "sizeBytes": 32,
+    "sha256": "4195539b1e05b294",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part E -  Real-Time Data Warehouse/spark/medicare_streaming.py",
+    "name": "medicare_streaming.py",
+    "ext": "py",
+    "sizeBytes": 6737,
+    "sha256": "c683786c0c372efe",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part F - OLAP and Dashboard/EDA Project.pbix",
+    "name": "EDA Project.pbix",
+    "ext": "pbix",
+    "sizeBytes": 31131,
+    "sha256": "54339fe39ce373fc",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part F - OLAP and Dashboard/PART F - OLAP AND ANALYTICAL DASHBOARD REPORT WITH SCREENSHOTS.pdf",
+    "name": "PART F - OLAP AND ANALYTICAL DASHBOARD REPORT WITH SCREENSHOTS.pdf",
+    "ext": "pdf",
+    "sizeBytes": 1115421,
+    "sha256": "8ac97076d8b41d0a",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part F - OLAP and Dashboard/PartF_10_Analytical_Findings.txt",
+    "name": "PartF_10_Analytical_Findings.txt",
+    "ext": "txt",
+    "sizeBytes": 9176,
+    "sha256": "fc803f2f8f883c3e",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part F - OLAP and Dashboard/PartF_Grouping_Sets.sql",
+    "name": "PartF_Grouping_Sets.sql",
+    "ext": "sql",
+    "sizeBytes": 5791,
+    "sha256": "b74a55937fc15c56",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part F - OLAP and Dashboard/PartF_OLAP_Operations.sql",
+    "name": "PartF_OLAP_Operations.sql",
+    "ext": "sql",
+    "sizeBytes": 2584,
+    "sha256": "b243f22c3bb210f1",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part G - Regression Analysis/PartG_Improved_Results/Actual_vs_Predicted.png",
+    "name": "Actual_vs_Predicted.png",
+    "ext": "png",
+    "sizeBytes": 317996,
+    "sha256": "57301a88725f460f",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part G - Regression Analysis/PartG_Improved_Results/Model_Comparison.png",
+    "name": "Model_Comparison.png",
+    "ext": "png",
+    "sizeBytes": 69138,
+    "sha256": "24d12e1b0ec09588",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part G - Regression Analysis/PartG_Improved_Results/Multiple_Regression_Coefficients.csv",
+    "name": "Multiple_Regression_Coefficients.csv",
+    "ext": "csv",
+    "sizeBytes": 25735,
+    "sha256": "207252a2846c7ab3",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part G - Regression Analysis/PartG_Improved_Results/Regression_Metrics.csv",
+    "name": "Regression_Metrics.csv",
+    "ext": "csv",
+    "sizeBytes": 232,
+    "sha256": "b85640c29969e7ea",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part G - Regression Analysis/PartG_Improved_Results/Regression_Predictions.csv",
+    "name": "Regression_Predictions.csv",
+    "ext": "csv",
+    "sizeBytes": 1834612,
+    "sha256": "f5e2601929cec0b0",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part G - Regression Analysis/PartG_Improved_Results/Residual_Plot.png",
+    "name": "Residual_Plot.png",
+    "ext": "png",
+    "sizeBytes": 338990,
+    "sha256": "1fbd5402e5e55dc0",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part G - Regression Analysis/PartG_Improved_Results/Simple_Regression_Coefficients.csv",
+    "name": "Simple_Regression_Coefficients.csv",
+    "ext": "csv",
+    "sizeBytes": 59,
+    "sha256": "b5da686e33f62503",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part G - Regression Analysis/PartG_Model_Comparison_Chart.png",
+    "name": "PartG_Model_Comparison_Chart.png",
+    "ext": "png",
+    "sizeBytes": 71911,
+    "sha256": "efd1faf3665d541c",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part G - Regression Analysis/PartG_Regression.py",
+    "name": "PartG_Regression.py",
+    "ext": "py",
+    "sizeBytes": 5892,
+    "sha256": "f71b7fc692a88d78",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part G - Regression Analysis/PartG_Regression_Data.csv",
+    "name": "PartG_Regression_Data.csv",
+    "ext": "csv",
+    "sizeBytes": 5015789,
+    "sha256": "94d4e6e098aa3320",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part G - Regression Analysis/PartG_Regression_Final_Report.pdf",
+    "name": "PartG_Regression_Final_Report.pdf",
+    "ext": "pdf",
+    "sizeBytes": 469348,
+    "sha256": "a6335fb98021aadc",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part G - Regression Analysis/PartG_Regression_Validation.txt",
+    "name": "PartG_Regression_Validation.txt",
+    "ext": "txt",
+    "sizeBytes": 872,
+    "sha256": "b7a2600a9b918f49",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part G - Regression Analysis/PartG_Results/Actual_vs_Predicted.png",
+    "name": "Actual_vs_Predicted.png",
+    "ext": "png",
+    "sizeBytes": 302013,
+    "sha256": "7498b02e7e79b49d",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part G - Regression Analysis/PartG_Results/Model_Comparison.png",
+    "name": "Model_Comparison.png",
+    "ext": "png",
+    "sizeBytes": 69254,
+    "sha256": "f8ce62c44317ee9b",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part G - Regression Analysis/PartG_Results/Multiple_Regression_Coefficients.csv",
+    "name": "Multiple_Regression_Coefficients.csv",
+    "ext": "csv",
+    "sizeBytes": 25850,
+    "sha256": "5de9b90187f387fa",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part G - Regression Analysis/PartG_Results/Regression_Metrics.csv",
+    "name": "Regression_Metrics.csv",
+    "ext": "csv",
+    "sizeBytes": 225,
+    "sha256": "8c2a0712bc2f8a3b",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part G - Regression Analysis/PartG_Results/Regression_Predictions.csv",
+    "name": "Regression_Predictions.csv",
+    "ext": "csv",
+    "sizeBytes": 1834371,
+    "sha256": "a41c8222f9e3ff32",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part G - Regression Analysis/PartG_Results/Residual_Plot.png",
+    "name": "Residual_Plot.png",
+    "ext": "png",
+    "sizeBytes": 369457,
+    "sha256": "646193937e0783d6",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part G - Regression Analysis/PartG_Results/Simple_Regression_Coefficients.csv",
+    "name": "Simple_Regression_Coefficients.csv",
+    "ext": "csv",
+    "sizeBytes": 59,
+    "sha256": "b5da686e33f62503",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Association_Rules.py",
+    "name": "PartH_Association_Rules.py",
+    "ext": "py",
+    "sizeBytes": 6933,
+    "sha256": "1730358e9167af20",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv",
+    "name": "Association_Rules.csv",
+    "ext": "csv",
+    "sizeBytes": 11417,
+    "sha256": "c62be9c43df6192a",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Frequent_Itemsets.csv",
+    "name": "Frequent_Itemsets.csv",
+    "ext": "csv",
+    "sizeBytes": 8078,
+    "sha256": "d0e296da509854e8",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/PartH_Summary.txt",
+    "name": "PartH_Summary.txt",
+    "ext": "txt",
+    "sizeBytes": 275,
+    "sha256": "6932b4e7324a3071",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Support_vs_Confidence.png",
+    "name": "Support_vs_Confidence.png",
+    "ext": "png",
+    "sizeBytes": 139810,
+    "sha256": "a1e3ae2562dc0b4e",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Top_10_Association_Rules.csv",
+    "name": "Top_10_Association_Rules.csv",
+    "ext": "csv",
+    "sizeBytes": 2492,
+    "sha256": "b1c747e33f983590",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Top_Association_Rules_by_Lift.png",
+    "name": "Top_Association_Rules_by_Lift.png",
+    "ext": "png",
+    "sizeBytes": 255401,
+    "sha256": "1eb2938d6b9c4801",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Top_Frequent_Itemsets.png",
+    "name": "Top_Frequent_Itemsets.png",
+    "ext": "png",
+    "sizeBytes": 139021,
+    "sha256": "04bb7aaea55cf923",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Transactions.csv",
+    "name": "PartH_Transactions.csv",
+    "ext": "csv",
+    "sizeBytes": 3480860,
+    "sha256": "f00523b033f1887d",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining_Report.pdf",
+    "name": "Part_H_Association_Rule_Mining_Report.pdf",
+    "ext": "pdf",
+    "sizeBytes": 425065,
+    "sha256": "ae90a4ade4a1d5a2",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part I - Decision Tree/Part_I_Decision_Tree/Decision_Tree_Feature_Importance.csv",
+    "name": "Decision_Tree_Feature_Importance.csv",
+    "ext": "csv",
+    "sizeBytes": 757,
+    "sha256": "050a3d1317bb6d37",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part I - Decision Tree/Part_I_Decision_Tree/Decision_Tree_Metrics.json",
+    "name": "Decision_Tree_Metrics.json",
+    "ext": "json",
+    "sizeBytes": 459,
+    "sha256": "77a1eb01755efc97",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part I - Decision Tree/Part_I_Decision_Tree/Decision_Tree_Model.joblib",
+    "name": "Decision_Tree_Model.joblib",
+    "ext": "joblib",
+    "sizeBytes": 32265,
+    "sha256": "51e1573766eb612f",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part I - Decision Tree/Part_I_Decision_Tree/Decision_Tree_Three_Paths.csv",
+    "name": "Decision_Tree_Three_Paths.csv",
+    "ext": "csv",
+    "sizeBytes": 1580,
+    "sha256": "dbb80b7782aaea1d",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part I - Decision Tree/Part_I_Decision_Tree/Hyperparameter_Comparison.csv",
+    "name": "Hyperparameter_Comparison.csv",
+    "ext": "csv",
+    "sizeBytes": 461,
+    "sha256": "803cd3410d14d71a",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part I - Decision Tree/Part_I_Decision_Tree/decision_tree_analysis.py",
+    "name": "decision_tree_analysis.py",
+    "ext": "py",
+    "sizeBytes": 13483,
+    "sha256": "5616ec14bd5fd823",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part I - Decision Tree/Part_I_Decision_Tree/visualizations/Confusion_Matrix.png",
+    "name": "Confusion_Matrix.png",
+    "ext": "png",
+    "sizeBytes": 94691,
+    "sha256": "6bab6d5b550079eb",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part I - Decision Tree/Part_I_Decision_Tree/visualizations/Decision_Tree_Structure.png",
+    "name": "Decision_Tree_Structure.png",
+    "ext": "png",
+    "sizeBytes": 760279,
+    "sha256": "abc933fcf8656a2d",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part I - Decision Tree/Part_I_Decision_Tree/visualizations/Feature_Importance.png",
+    "name": "Feature_Importance.png",
+    "ext": "png",
+    "sizeBytes": 220599,
+    "sha256": "7dfa0c5ed319e58c",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part I - Decision Tree/Part_I_Decision_Tree/visualizations/ROC_Curve.png",
+    "name": "ROC_Curve.png",
+    "ext": "png",
+    "sizeBytes": 151191,
+    "sha256": "150a858a4a7054f6",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part I - Decision Tree/Part_I_Decision_Tree_Analysis_Report.pdf",
+    "name": "Part_I_Decision_Tree_Analysis_Report.pdf",
+    "ext": "pdf",
+    "sizeBytes": 861164,
+    "sha256": "7060d76be81d2c85",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_D_Support/PART D \u2014 DISTRIBUTED DATA WAREHOUSE IMPLEMENTATION USING APACHE CITUS AND SPARK.pdf",
+    "name": "PART D \u2014 DISTRIBUTED DATA WAREHOUSE IMPLEMENTATION USING APACHE CITUS AND SPARK.pdf",
+    "ext": "pdf",
+    "sizeBytes": 269920,
+    "sha256": "f06779f438233d46",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA PROJECT/Part_D_Support/docker-compose.yml",
+    "name": "docker-compose.yml",
+    "ext": "yml",
+    "sizeBytes": 753,
+    "sha256": "186999636c179f29",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA PROJECT/Part_D_Support/medicare_spark_job.py",
+    "name": "medicare_spark_job.py",
+    "ext": "py",
+    "sizeBytes": 1297,
+    "sha256": "52b26c5af34270c6",
+    "module": "distributed"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/Live_Streaming_Pipeline_Report.pdf",
+    "name": "Live_Streaming_Pipeline_Report.pdf",
+    "ext": "pdf",
+    "sizeBytes": 33858,
+    "sha256": "25d188f5d5266979",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/backups/citus_master_backup.tar.gz",
+    "name": "citus_master_backup.tar.gz",
+    "ext": "gz",
+    "sizeBytes": 5984872,
+    "sha256": "d64699157eec8336",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/backups/citus_worker1_backup.tar.gz",
+    "name": "citus_worker1_backup.tar.gz",
+    "ext": "gz",
+    "sizeBytes": 6009930,
+    "sha256": "4fdd89dfa6ffe5fb",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/backups/citus_worker2_backup.tar.gz",
+    "name": "citus_worker2_backup.tar.gz",
+    "ext": "gz",
+    "sizeBytes": 8982823,
+    "sha256": "9e516dce38ecfb05",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/data_quality/categorical_validation.csv",
+    "name": "categorical_validation.csv",
+    "ext": "csv",
+    "sizeBytes": 1929,
+    "sha256": "005ef022e0c3666d",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/data_quality/data_quality_report.xlsx",
+    "name": "data_quality_report.xlsx",
+    "ext": "xlsx",
+    "sizeBytes": 17372,
+    "sha256": "c00914ebf5a6e2b5",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/data_quality/data_quality_summary.csv",
+    "name": "data_quality_summary.csv",
+    "ext": "csv",
+    "sizeBytes": 2388,
+    "sha256": "823bc571b043dff3",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/data_quality/duplicate_analysis.csv",
+    "name": "duplicate_analysis.csv",
+    "ext": "csv",
+    "sizeBytes": 1637,
+    "sha256": "d460c127bf63c9a4",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/data_quality/final_audit/curated/curation_log.txt",
+    "name": "curation_log.txt",
+    "ext": "txt",
+    "sizeBytes": 969,
+    "sha256": "f37ba7798549322a",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/data_quality/final_audit/curated/curation_summary.csv",
+    "name": "curation_summary.csv",
+    "ext": "csv",
+    "sizeBytes": 405,
+    "sha256": "6ccd29e7e3049d50",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/data_quality/final_audit/curated/drg_mapping_status.csv",
+    "name": "drg_mapping_status.csv",
+    "ext": "csv",
+    "sizeBytes": 107,
+    "sha256": "648e9790bc9c2fdc",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/data_quality/final_audit/curated/financial_inversions.csv",
+    "name": "financial_inversions.csv",
+    "ext": "csv",
+    "sizeBytes": 65934,
+    "sha256": "d6d9f3c29988719d",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/data_quality/final_audit/curated/identifier_validation_report.csv",
+    "name": "identifier_validation_report.csv",
+    "ext": "csv",
+    "sizeBytes": 100,
+    "sha256": "2d356c5fe953e349",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/data_quality/final_audit/curated/medimetrics_curated.csv",
+    "name": "medimetrics_curated.csv",
+    "ext": "csv",
+    "sizeBytes": 37743857,
+    "sha256": "746631b64b73374a",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/data_quality/final_audit/curated/missing_value_report.csv",
+    "name": "missing_value_report.csv",
+    "ext": "csv",
+    "sizeBytes": 43602,
+    "sha256": "c3f960a7b5bb07eb",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/data_quality/final_audit/curated/outlier_flags.csv",
+    "name": "outlier_flags.csv",
+    "ext": "csv",
+    "sizeBytes": 6439499,
+    "sha256": "cf66489c5453677a",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/data_quality/final_audit/curated/outlier_thresholds.csv",
+    "name": "outlier_thresholds.csv",
+    "ext": "csv",
+    "sizeBytes": 621,
+    "sha256": "bf94b964e9a72d9e",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/data_quality/final_audit/curated/state_region_mapping.csv",
+    "name": "state_region_mapping.csv",
+    "ext": "csv",
+    "sizeBytes": 571,
+    "sha256": "0a3a83b446a73335",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/data_quality/final_audit/duplicate_analysis.csv",
+    "name": "duplicate_analysis.csv",
+    "ext": "csv",
+    "sizeBytes": 520,
+    "sha256": "2008f632dcb6ca8f",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/data_quality/final_audit/exact_duplicate_rows.csv",
+    "name": "exact_duplicate_rows.csv",
+    "ext": "csv",
+    "sizeBytes": 284,
+    "sha256": "48e167e52f73f761",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/data_quality/final_audit/final_audit_summary.csv",
+    "name": "final_audit_summary.csv",
+    "ext": "csv",
+    "sizeBytes": 552,
+    "sha256": "3528fd9a28ad3325",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/data_quality/final_audit/financial_relationships.csv",
+    "name": "financial_relationships.csv",
+    "ext": "csv",
+    "sizeBytes": 50738,
+    "sha256": "d875251f8071e254",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/data_quality/final_audit/financial_relationships_20261118_192452_457536.csv",
+    "name": "financial_relationships_20261118_192452_457536.csv",
+    "ext": "csv",
+    "sizeBytes": 46762,
+    "sha256": "a7c83a1383fe0e7e",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/data_quality/final_audit/financial_relationships_sample.csv",
+    "name": "financial_relationships_sample.csv",
+    "ext": "csv",
+    "sizeBytes": 2967,
+    "sha256": "4ff8643b04d6a11a",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/data_quality/final_audit/financial_validation_summary.csv",
+    "name": "financial_validation_summary.csv",
+    "ext": "csv",
+    "sizeBytes": 205,
+    "sha256": "218124af35178a2d",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/data_quality/final_audit/grain_duplicate_groups.csv",
+    "name": "grain_duplicate_groups.csv",
+    "ext": "csv",
+    "sizeBytes": 55,
+    "sha256": "c267d814061e1dff",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/data_quality/final_audit/grain_duplicate_rows.csv",
+    "name": "grain_duplicate_rows.csv",
+    "ext": "csv",
+    "sizeBytes": 284,
+    "sha256": "48e167e52f73f761",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/data_quality/final_audit/identifier_differences.csv",
+    "name": "identifier_differences.csv",
+    "ext": "csv",
+    "sizeBytes": 367,
+    "sha256": "a827189da69ba161",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/data_quality/final_audit/identifier_differences_20261118_192452_169345.csv",
+    "name": "identifier_differences_20261118_192452_169345.csv",
+    "ext": "csv",
+    "sizeBytes": 354,
+    "sha256": "68f8dd89ddcf0ccd",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/data_quality/final_audit/identifier_validation.csv",
+    "name": "identifier_validation.csv",
+    "ext": "csv",
+    "sizeBytes": 281,
+    "sha256": "72980af6ccbed105",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/data_quality/final_audit/outlier_analysis.csv",
+    "name": "outlier_analysis.csv",
+    "ext": "csv",
+    "sizeBytes": 981,
+    "sha256": "9c9e817b8228ff9d",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/data_quality/final_audit/outlier_records.csv",
+    "name": "outlier_records.csv",
+    "ext": "csv",
+    "sizeBytes": 13047779,
+    "sha256": "5802a561707c6cc1",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/data_quality/missing_value_analysis.csv",
+    "name": "missing_value_analysis.csv",
+    "ext": "csv",
+    "sizeBytes": 2271,
+    "sha256": "3a3692ad9c00f2ec",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/data_quality/numerical_validation.csv",
+    "name": "numerical_validation.csv",
+    "ext": "csv",
+    "sizeBytes": 1019,
+    "sha256": "43dc476a10d7a6a5",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/data_quality/outlier_analysis.csv",
+    "name": "outlier_analysis.csv",
+    "ext": "csv",
+    "sizeBytes": 2243,
+    "sha256": "1172a01bd9fc0de8",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/eda/categorical_cross_tabs.csv",
+    "name": "categorical_cross_tabs.csv",
+    "ext": "csv",
+    "sizeBytes": 164,
+    "sha256": "ad299c4e221f5904",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/eda/categorical_frequency.csv",
+    "name": "categorical_frequency.csv",
+    "ext": "csv",
+    "sizeBytes": 158527,
+    "sha256": "236a695f9c0877cd",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/eda/charts/box_Avg_Mdcr_Pymt_Amt.png",
+    "name": "box_Avg_Mdcr_Pymt_Amt.png",
+    "ext": "png",
+    "sizeBytes": 56571,
+    "sha256": "d0f076aeba9ad9c7",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/eda/charts/box_Avg_Submtd_Cvrd_Chrg.png",
+    "name": "box_Avg_Submtd_Cvrd_Chrg.png",
+    "ext": "png",
+    "sizeBytes": 55676,
+    "sha256": "8c91a74f7e56fa71",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/eda/charts/box_Avg_Tot_Pymt_Amt.png",
+    "name": "box_Avg_Tot_Pymt_Amt.png",
+    "ext": "png",
+    "sizeBytes": 55452,
+    "sha256": "fc08642f62989730",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/eda/charts/box_ChargeToPaymentRatio.png",
+    "name": "box_ChargeToPaymentRatio.png",
+    "ext": "png",
+    "sizeBytes": 59214,
+    "sha256": "39628b6158d4d9d2",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/eda/charts/box_Tot_Dschrgs.png",
+    "name": "box_Tot_Dschrgs.png",
+    "ext": "png",
+    "sizeBytes": 49552,
+    "sha256": "b0234d0ea95a1d95",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/eda/charts/hist_Avg_Mdcr_Pymt_Amt.png",
+    "name": "hist_Avg_Mdcr_Pymt_Amt.png",
+    "ext": "png",
+    "sizeBytes": 91402,
+    "sha256": "ab08d35bb7cc0add",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/eda/charts/hist_Avg_Submtd_Cvrd_Chrg.png",
+    "name": "hist_Avg_Submtd_Cvrd_Chrg.png",
+    "ext": "png",
+    "sizeBytes": 87005,
+    "sha256": "cd79a1cf02f3211a",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/eda/charts/hist_Avg_Tot_Pymt_Amt.png",
+    "name": "hist_Avg_Tot_Pymt_Amt.png",
+    "ext": "png",
+    "sizeBytes": 90034,
+    "sha256": "66afc35ebfd1d646",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/eda/charts/hist_ChargeToPaymentRatio.png",
+    "name": "hist_ChargeToPaymentRatio.png",
+    "ext": "png",
+    "sizeBytes": 105727,
+    "sha256": "4eab1a90030c4c1a",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/eda/charts/hist_Tot_Dschrgs.png",
+    "name": "hist_Tot_Dschrgs.png",
+    "ext": "png",
+    "sizeBytes": 77450,
+    "sha256": "1a8911aa24caae0e",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/eda/eda_findings.txt",
+    "name": "eda_findings.txt",
+    "ext": "txt",
+    "sizeBytes": 1145,
+    "sha256": "f6766d96c7bd2ad2",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/eda/numerical_summary.csv",
+    "name": "numerical_summary.csv",
+    "ext": "csv",
+    "sizeBytes": 1124,
+    "sha256": "55d3ac6147dbe703",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/eda/performance_analysis.csv",
+    "name": "performance_analysis.csv",
+    "ext": "csv",
+    "sizeBytes": 243,
+    "sha256": "259c06c869a3ae7a",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/eda/provider_analysis.csv",
+    "name": "provider_analysis.csv",
+    "ext": "csv",
+    "sizeBytes": 536,
+    "sha256": "4f5dc9af1680b022",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/eda/region_analysis.csv",
+    "name": "region_analysis.csv",
+    "ext": "csv",
+    "sizeBytes": 96,
+    "sha256": "b0014eb71006ed60",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/eda/state_analysis.csv",
+    "name": "state_analysis.csv",
+    "ext": "csv",
+    "sizeBytes": 558,
+    "sha256": "78dc0e6bebe5e8bb",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/eda/unique_provider_analysis.csv",
+    "name": "unique_provider_analysis.csv",
+    "ext": "csv",
+    "sizeBytes": 180,
+    "sha256": "dd1ee1cf282e44d2",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/eda/yearly_trends.csv",
+    "name": "yearly_trends.csv",
+    "ext": "csv",
+    "sizeBytes": 304,
+    "sha256": "4a41c0c0f23b9e46",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/live_streaming/Live_Streaming_Pipeline_Report.md",
+    "name": "Live_Streaming_Pipeline_Report.md",
+    "ext": "md",
+    "sizeBytes": 3793,
+    "sha256": "f1f3281d8ad6069e",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/live_streaming/evidence/Screenshot 2026-11-22 144647.png",
+    "name": "Screenshot 2026-11-22 144647.png",
+    "ext": "png",
+    "sizeBytes": 315333,
+    "sha256": "f90a907433ab3cd0",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/live_streaming/evidence/Screenshot 2026-11-22 144659.png",
+    "name": "Screenshot 2026-11-22 144659.png",
+    "ext": "png",
+    "sizeBytes": 300574,
+    "sha256": "87c04b29f9e387ed",
+    "module": "realtime"
+  },
+  {
+    "path": "EDA PROJECT/dimensional_model/01_create_dimension_tables.sql",
+    "name": "01_create_dimension_tables.sql",
+    "ext": "sql",
+    "sizeBytes": 3727,
+    "sha256": "4d50291bd8ce33dc",
+    "module": "batch"
+  },
+  {
+    "path": "EDA PROJECT/dimensional_model/02_create_fact_table.sql",
+    "name": "02_create_fact_table.sql",
+    "ext": "sql",
+    "sizeBytes": 2952,
+    "sha256": "242c5d24c1416691",
+    "module": "batch"
+  },
+  {
+    "path": "EDA PROJECT/etl/01_create_staging_table.sql",
+    "name": "01_create_staging_table.sql",
+    "ext": "sql",
+    "sizeBytes": 1837,
+    "sha256": "3f87f64eee8d7f74",
+    "module": "batch"
+  },
+  {
+    "path": "EDA PROJECT/medicare_dimensions_compatible.sql",
+    "name": "medicare_dimensions_compatible.sql",
+    "ext": "sql",
+    "sizeBytes": 11421953,
+    "sha256": "b6d77b76f236a62d",
+    "module": "shared"
+  },
+  {
+    "path": "EDA PROJECT/medicare_dw_data_compatible.sql",
+    "name": "medicare_dw_data_compatible.sql",
+    "ext": "sql",
+    "sizeBytes": 0,
+    "sha256": "e3b0c44298fc1c14",
+    "module": "shared"
+  },
+  {
+    "path": "EDA PROJECT/medimetrics_100k.csv",
+    "name": "medimetrics_100k.csv",
+    "ext": "csv",
+    "sizeBytes": 26532495,
+    "sha256": "2c3871e5a7264326",
+    "module": "shared"
+  }
+]

@@ -1,0 +1,44 @@
+PART J - BATCH ARCHITECTURE EVALUATION
+=======================================================
+
+Database: medicare_hospital_dw
+Server: localhost:5432
+Architecture: Single-node PostgreSQL Batch Warehouse
+Fact Records: 100000
+Database Storage: 78.279 MB
+
+QUERY BENCHMARK RESULTS
+-------------------------------------------------------
+
+COUNT
+Average: 12.0640 ms
+Minimum: 11.0330 ms
+Maximum: 15.7680 ms
+Std Dev: 2.0734 ms
+
+AGGREGATION
+Average: 35.0038 ms
+Minimum: 32.9120 ms
+Maximum: 42.1550 ms
+Std Dev: 4.0045 ms
+
+JOIN
+Average: 99.8022 ms
+Minimum: 90.1540 ms
+Maximum: 116.4640 ms
+Std Dev: 10.8675 ms
+
+METHODOLOGY
+-------------------------------------------------------
+Five measured executions per query.
+One warm-up execution per query.
+Execution time from EXPLAIN ANALYZE JSON.
+Planning time excluded from execution metric.
+Benchmarks use one local PostgreSQL server.
+
+LIMITATIONS
+-------------------------------------------------------
+Results depend on hardware, indexes, cache,
+database configuration, and system workload.
+Different SQL queries cannot establish
+architecture speedup without matched tests.

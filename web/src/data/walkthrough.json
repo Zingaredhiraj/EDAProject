@@ -1,0 +1,56 @@
+[
+  {
+    "step": 1,
+    "title": "The Medicare 100K Dataset",
+    "route": "/data",
+    "summary": "100,000 inpatient records across 2,924 hospitals and 3,432,535 discharges (2022\u20132024), curated into a 5-table Star Schema."
+  },
+  {
+    "step": 2,
+    "title": "Batch Data Warehouse (PostgreSQL)",
+    "route": "/batch",
+    "summary": "Single-node PostgreSQL baseline (78.28 MB) with Apriori & FP-Growth rules, tuned Decision Tree (78.55% acc), and EXPLAIN ANALYZE benchmarks."
+  },
+  {
+    "step": 3,
+    "title": "Distributed Data Warehouse (Citus + Spark)",
+    "route": "/distributed",
+    "summary": "1 Coordinator + 2 Worker nodes with 32 hash shards; DRG-enabled MLR reaches R\u00b2 = 0.8485 and JOIN latency drops to 4.39 ms."
+  },
+  {
+    "step": 4,
+    "title": "Real-Time Data Warehouse (Kafka \u2192 Spark \u2192 ClickHouse)",
+    "route": "/realtime",
+    "summary": "Live streaming ingestion into ClickHouse plus strict 2022\u20132023 \u2192 2024 temporal validation."
+  },
+  {
+    "step": 5,
+    "title": "10 Analytical Findings (OLAP)",
+    "route": "/insights",
+    "summary": "South leads volume (41% of discharges); West leads average payment ($22,323); CAR T-cell DRG 18 averages $428,575."
+  },
+  {
+    "step": 6,
+    "title": "Regression & The DRG Effect",
+    "route": "/compare",
+    "summary": "Why Batch MLR R\u00b2 (0.0344 without DRG) jumps to 0.8485 when DRG codes are included."
+  },
+  {
+    "step": 7,
+    "title": "Seen vs. Unseen DRG Spotlight",
+    "route": "/insights",
+    "summary": "Temporal 2024 holdout exposes a 5.25x error spike ($3,704 \u2192 $19,462 MAE) on 31 newly introduced DRG categories."
+  },
+  {
+    "step": 8,
+    "title": "Decision Tree Evolution",
+    "route": "/compare",
+    "summary": "Hyperparameter tuning lifts accuracy from 57.01% \u2192 79.52% (0.9186 AUC), while temporal shift drops holdout accuracy to 64.15%."
+  },
+  {
+    "step": 9,
+    "title": "Full File Audit & Reports",
+    "route": "/reports",
+    "summary": "100% of source files, PNG charts, Power BI dashboards, and PDF/DOCX reports indexed and downloadable offline."
+  }
+]

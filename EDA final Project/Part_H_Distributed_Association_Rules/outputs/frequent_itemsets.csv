@@ -1,0 +1,123 @@
+support,itemsets,length
+0.51114,provider_volume_band=VeryHigh,1
+0.5,payment_band=Medium,1
+0.5,charge_band=Medium,1
+0.48168,discharge_volume_band=Medium,1
+0.33109,charge_band=Medium AND payment_band=Medium,2
+0.27326,discharge_volume_band=Low,1
+0.2574,charge_band=Medium AND provider_volume_band=VeryHigh,2
+0.25079,provider_volume_band=High,1
+0.25,payment_band=High,1
+0.25,payment_band=Low,1
+0.25,charge_band=High,1
+0.25,charge_band=Low,1
+0.24898,payment_band=Medium AND provider_volume_band=VeryHigh,2
+0.24506,discharge_volume_band=High,1
+0.23681,charge_band=Medium AND discharge_volume_band=Medium,2
+0.23669,discharge_volume_band=Medium AND provider_volume_band=VeryHigh,2
+0.23076,discharge_volume_band=Medium AND payment_band=Medium,2
+0.17628,charge_band=High AND payment_band=High,2
+0.17295,charge_band=Medium AND payment_band=Medium AND provider_volume_band=VeryHigh,3
+0.16098,payment_band=High AND provider_volume_band=VeryHigh,2
+0.15491,discharge_volume_band=High AND provider_volume_band=VeryHigh,2
+0.15465,charge_band=High AND provider_volume_band=VeryHigh,2
+0.15211,charge_band=Medium AND discharge_volume_band=Medium AND payment_band=Medium,3
+0.14554,charge_band=Low AND payment_band=Low,2
+0.14048,provider_volume_band=Medium,1
+0.13849,discharge_volume_band=High AND payment_band=Medium,2
+0.13168,charge_band=Medium AND discharge_volume_band=High,2
+0.13151,charge_band=Medium AND discharge_volume_band=Low,2
+0.13075,discharge_volume_band=Low AND payment_band=Medium,2
+0.12595,charge_band=Medium AND provider_volume_band=High,2
+0.12593,discharge_volume_band=Medium AND payment_band=Low,2
+0.12499,discharge_volume_band=Medium AND payment_band=High,2
+0.12418,payment_band=Medium AND provider_volume_band=High,2
+0.12307,discharge_volume_band=Medium AND provider_volume_band=High,2
+0.12289,charge_band=High AND discharge_volume_band=Medium,2
+0.12198,charge_band=Low AND discharge_volume_band=Medium,2
+0.11954,discharge_volume_band=Low AND provider_volume_band=VeryHigh,2
+0.11768,charge_band=High AND payment_band=High AND provider_volume_band=VeryHigh,3
+0.11698,charge_band=Medium AND discharge_volume_band=Medium AND provider_volume_band=VeryHigh,3
+0.11031,discharge_volume_band=Medium AND payment_band=Medium AND provider_volume_band=VeryHigh,3
+0.10151,charge_band=Medium AND payment_band=Low,2
+0.10118,payment_band=Low AND provider_volume_band=VeryHigh,2
+0.09909,charge_band=Low AND provider_volume_band=VeryHigh,2
+0.09814,charge_band=Low AND payment_band=Medium,2
+0.09457,charge_band=Medium AND discharge_volume_band=High AND payment_band=Medium,3
+0.08835,charge_band=High AND discharge_volume_band=Medium AND payment_band=High,3
+0.08441,charge_band=Medium AND discharge_volume_band=Low AND payment_band=Medium,3
+0.08149,charge_band=Medium AND discharge_volume_band=High AND provider_volume_band=VeryHigh,3
+0.08137,discharge_volume_band=High AND payment_band=Medium AND provider_volume_band=VeryHigh,3
+0.08094,charge_band=Medium AND payment_band=Medium AND provider_volume_band=High,3
+0.0803,discharge_volume_band=Medium AND payment_band=High AND provider_volume_band=VeryHigh,3
+0.07668,charge_band=Medium AND discharge_volume_band=Medium AND payment_band=Medium AND provider_volume_band=VeryHigh,4
+0.07557,charge_band=High AND discharge_volume_band=Medium AND provider_volume_band=VeryHigh,3
+0.07387,discharge_volume_band=Low AND payment_band=High,2
+0.07377,discharge_volume_band=Medium AND provider_volume_band=Medium,2
+0.07356,charge_band=Low AND discharge_volume_band=Medium AND payment_band=Low,3
+0.07322,charge_band=High AND discharge_volume_band=Low,2
+0.07259,payment_band=Low AND provider_volume_band=High,2
+0.07217,payment_band=Medium AND provider_volume_band=Medium,2
+0.07188,discharge_volume_band=Low AND provider_volume_band=High,2
+0.07166,charge_band=Medium AND provider_volume_band=Medium,2
+0.07088,provider_volume_band=Low,1
+0.07077,charge_band=High AND payment_band=Medium,2
+0.06864,discharge_volume_band=Low AND payment_band=Low,2
+0.06853,charge_band=Low AND discharge_volume_band=Low,2
+0.0674,charge_band=Medium AND payment_band=High,2
+0.0659,charge_band=Low AND provider_volume_band=High,2
+0.06076,charge_band=Medium AND discharge_volume_band=Medium AND provider_volume_band=High,3
+0.05949,charge_band=Low AND discharge_volume_band=High,2
+0.05903,charge_band=High AND discharge_volume_band=Medium AND payment_band=High AND provider_volume_band=VeryHigh,4
+0.05894,charge_band=High AND provider_volume_band=High,2
+0.05893,charge_band=Medium AND discharge_volume_band=Low AND provider_volume_band=VeryHigh,3
+0.05768,discharge_volume_band=Medium AND payment_band=Medium AND provider_volume_band=High,3
+0.0573,discharge_volume_band=Low AND payment_band=Medium AND provider_volume_band=VeryHigh,3
+0.05704,charge_band=Medium AND discharge_volume_band=High AND payment_band=Medium AND provider_volume_band=VeryHigh,4
+0.05585,charge_band=Low AND payment_band=Low AND provider_volume_band=VeryHigh,3
+0.05584,discharge_volume_band=High AND provider_volume_band=High,2
+0.05543,discharge_volume_band=High AND payment_band=Low,2
+0.05402,payment_band=High AND provider_volume_band=High,2
+0.05389,charge_band=High AND discharge_volume_band=High,2
+0.05186,charge_band=High AND discharge_volume_band=Low AND payment_band=High,3
+0.05114,discharge_volume_band=High AND payment_band=High,2
+0.05095,charge_band=Medium AND discharge_volume_band=Medium AND payment_band=Low,3
+0.04659,payment_band=Low AND provider_volume_band=Medium,2
+0.04634,charge_band=Medium AND payment_band=Medium AND provider_volume_band=Medium,3
+0.04608,discharge_volume_band=Medium AND payment_band=Low AND provider_volume_band=VeryHigh,3
+0.04553,charge_band=Low AND discharge_volume_band=Medium AND payment_band=Medium,3
+0.04444,charge_band=Medium AND payment_band=Low AND provider_volume_band=VeryHigh,3
+0.04425,charge_band=Low AND provider_volume_band=Medium,2
+0.04414,charge_band=Low AND discharge_volume_band=Medium AND provider_volume_band=VeryHigh,3
+0.04335,discharge_volume_band=Low AND provider_volume_band=Medium,2
+0.04154,discharge_volume_band=Low AND payment_band=High AND provider_volume_band=VeryHigh,3
+0.04119,charge_band=Low AND payment_band=Low AND provider_volume_band=High,3
+0.0408,charge_band=Low AND discharge_volume_band=Low AND payment_band=Low,3
+0.04001,charge_band=Medium AND payment_band=High AND provider_volume_band=VeryHigh,3
+0.03995,charge_band=Low AND payment_band=Medium AND provider_volume_band=VeryHigh,3
+0.03955,charge_band=High AND discharge_volume_band=Low AND provider_volume_band=VeryHigh,3
+0.03953,charge_band=High AND discharge_volume_band=High AND provider_volume_band=VeryHigh,3
+0.03923,charge_band=Medium AND discharge_volume_band=Low AND payment_band=Medium AND provider_volume_band=VeryHigh,4
+0.03914,discharge_volume_band=High AND payment_band=High AND provider_volume_band=VeryHigh,3
+0.03886,payment_band=Medium AND provider_volume_band=Low,2
+0.03791,charge_band=High AND payment_band=High AND provider_volume_band=High,3
+0.0377,discharge_volume_band=Medium AND payment_band=Low AND provider_volume_band=High,3
+0.03746,charge_band=Medium AND discharge_volume_band=Medium AND payment_band=Medium AND provider_volume_band=High,4
+0.03697,charge_band=Medium AND discharge_volume_band=Medium AND provider_volume_band=Medium,3
+0.03608,charge_band=High AND payment_band=Medium AND provider_volume_band=VeryHigh,3
+0.03607,charge_band=High AND discharge_volume_band=High AND payment_band=High,3
+0.03557,discharge_volume_band=Medium AND payment_band=Medium AND provider_volume_band=Medium,3
+0.03536,discharge_volume_band=Medium AND provider_volume_band=Low,2
+0.03464,charge_band=Medium AND discharge_volume_band=Low AND provider_volume_band=High,3
+0.0344,discharge_volume_band=High AND payment_band=Low AND provider_volume_band=VeryHigh,3
+0.03402,discharge_volume_band=Low AND payment_band=Medium AND provider_volume_band=High,3
+0.034,charge_band=Medium AND provider_volume_band=Low,2
+0.03389,charge_band=Low AND discharge_volume_band=High AND provider_volume_band=VeryHigh,3
+0.03375,charge_band=Medium AND discharge_volume_band=Medium AND payment_band=High,3
+0.03312,charge_band=High AND discharge_volume_band=Medium AND payment_band=Medium,3
+0.03286,charge_band=Low AND discharge_volume_band=Medium AND provider_volume_band=High,3
+0.03248,discharge_volume_band=High AND payment_band=Medium AND provider_volume_band=High,3
+0.03118,charge_band=Low AND discharge_volume_band=High AND payment_band=Low,3
+0.03055,charge_band=Medium AND discharge_volume_band=High AND provider_volume_band=High,3
+0.03038,charge_band=Medium AND payment_band=Low AND provider_volume_band=High,3
+0.03019,charge_band=High AND discharge_volume_band=Low AND payment_band=High AND provider_volume_band=VeryHigh,4

@@ -1,0 +1,27 @@
+
+PART H - DISTRIBUTED ASSOCIATION RULE MINING
+============================================
+
+Database: medicare_distributed_dw
+Architecture: Citus PostgreSQL Distributed DW
+
+Total transactions: 100000
+Transaction attributes: 4
+Unique transaction items: 14
+
+Algorithm: Apriori
+Minimum support: 0.03
+Minimum confidence: 0.5
+Minimum lift: Greater than 1.0
+
+Frequent itemsets: 122
+Strong association rules: 91
+
+Output files:
+1. frequent_itemsets.csv
+2. association_rules.csv
+3. top_20_association_rules.csv
+4. top_frequent_itemsets.png
+5. support_confidence_lift.png
+6. top_rules_by_lift.png
+7. association_summary.txt

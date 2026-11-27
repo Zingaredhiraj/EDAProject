@@ -1,0 +1,3 @@
+Model,Testing_Accuracy,Weighted_Precision,Weighted_F1
+Baseline Decision Tree,0.5701,0.7433254053292603,0.47740851363754844
+Tuned Decision Tree,0.78555,0.7877928988447176,0.7849955435867135

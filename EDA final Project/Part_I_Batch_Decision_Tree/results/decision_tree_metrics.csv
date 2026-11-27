@@ -1,0 +1,2 @@
+Model,Training_Accuracy,Testing_Accuracy,Balanced_Accuracy,Weighted_Precision,Weighted_Recall,Weighted_F1,Macro_F1
+Final Tuned Batch Decision Tree,0.8245625,0.78555,0.7747,0.7877928988447176,0.78555,0.7849955435867135,0.7819676891113311

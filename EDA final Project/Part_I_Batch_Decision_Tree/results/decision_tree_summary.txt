@@ -1,0 +1,121 @@
+
+PART I - BATCH DECISION TREE CLASSIFICATION
+============================================
+
+ARCHITECTURE
+------------
+Batch Processing
+
+DATASET
+-------
+C:\Users\kshir\OneDrive\Desktop\EDA final Project\reports\data_quality\final_audit\curated\medimetrics_curated.csv
+
+Total Valid Records: 100000
+Training Records: 80000
+Testing Records: 20000
+
+TARGET
+------
+PaymentBand
+
+FEATURES
+--------
+Tot_Dschrgs, ReportingYear, Rndrng_Prvdr_RUCA, DRG_Cd, Rndrng_Prvdr_State_Abrvtn, ProviderVolumeBand, StateRegionGroup, Rndrng_Prvdr_RUCA_Desc
+
+CLASS DISTRIBUTION
+------------------
+PaymentBand
+Medium    50000
+High      25000
+Low       25000
+
+BASELINE MODEL
+--------------
+Accuracy: 0.5701
+Weighted Precision: 0.7433
+Weighted F1: 0.4774
+
+HYPERPARAMETER TUNING
+---------------------
+Search Method: RandomizedSearchCV
+Iterations: 20
+Cross-Validation Folds: 3
+Optimization Metric: Weighted F1
+
+Best Cross-Validation Weighted F1:
+0.7794
+
+Best Parameters:
+{'classifier__min_samples_split': 100, 'classifier__min_samples_leaf': 3, 'classifier__max_depth': None, 'classifier__criterion': 'entropy', 'classifier__class_weight': None}
+
+FINAL TUNED MODEL
+-----------------
+Training Accuracy:
+0.8246
+
+Testing Accuracy:
+0.7855
+
+Balanced Accuracy:
+0.7747
+
+Weighted Precision:
+0.7878
+
+Weighted Recall:
+0.7855
+
+Weighted F1:
+0.7850
+
+Macro F1:
+0.7820
+
+CLASSIFICATION REPORT
+---------------------
+              precision    recall  f1-score   support
+
+        High       0.83      0.71      0.76      5000
+         Low       0.78      0.80      0.79      5000
+      Medium       0.77      0.82      0.79     10000
+
+    accuracy                           0.79     20000
+   macro avg       0.79      0.77      0.78     20000
+weighted avg       0.79      0.79      0.78     20000
+
+
+ROC AUC
+-------
+    Payment_Band  ROC_AUC
+            High 0.933204
+             Low 0.940315
+          Medium 0.866326
+   Macro Average 0.913282
+Weighted Average 0.901543
+
+VALIDATION NOTES
+----------------
+The model was selected using cross-validation
+on the training data.
+
+The final model was evaluated on a separate
+stratified random record-level test set.
+
+Payment-derived and charge-derived fields
+were excluded from the predictor set.
+
+Results do not establish performance on
+unseen hospitals or future reporting years.
+
+OUTPUT CHARTS
+-------------
+1. confusion_matrix.png
+2. feature_importance.png
+3. decision_tree_visualization.png
+4. actual_vs_predicted_bands.png
+5. model_comparison.png
+6. roc_curve_multiclass.png
+
+============================================
+PART I - BATCH CLASSIFICATION COMPLETED
+============================================

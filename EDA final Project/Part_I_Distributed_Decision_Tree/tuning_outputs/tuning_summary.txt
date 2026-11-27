@@ -1,0 +1,34 @@
+
+DISTRIBUTED DECISION TREE - HYPERPARAMETER TUNING
+=================================================
+
+Records: 100000
+Training: 80000
+Testing: 20000
+
+Best Parameters:
+{'classifier__min_samples_split': 100, 'classifier__min_samples_leaf': 5, 'classifier__max_depth': None, 'classifier__criterion': 'entropy', 'classifier__class_weight': None}
+
+Cross-Validation Accuracy:
+0.7801
+
+Final Testing Accuracy:
+0.7952
+
+Balanced Accuracy:
+0.7893
+
+Macro F1:
+0.7932
+
+Classification Report:
+              precision    recall  f1-score   support
+
+        High       0.84      0.75      0.79      5000
+         Low       0.77      0.81      0.79      5000
+      Medium       0.79      0.81      0.80     10000
+
+    accuracy                           0.80     20000
+   macro avg       0.80      0.79      0.79     20000
+weighted avg       0.80      0.80      0.80     20000
+

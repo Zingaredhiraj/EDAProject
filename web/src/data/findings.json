@@ -1,0 +1,484 @@
+[
+  {
+    "id": "finding-1",
+    "title": "Finding 1 \u2014 Regional Discharge Distribution",
+    "businessQuestion": "Which geographical region accounts for the highest Medicare discharge volume?",
+    "interpretation": "The South has the highest discharge volume, accounting for approximately 41% of all discharges.",
+    "recommendation": "Examine hospital capacity and resource allocation in the South region.",
+    "table": {
+      "headers": [
+        "Region",
+        "Total Discharges"
+      ],
+      "rows": [
+        [
+          "South",
+          "1,406,871"
+        ],
+        [
+          "Midwest",
+          "730,104"
+        ],
+        [
+          "Northeast",
+          "715,659"
+        ],
+        [
+          "West",
+          "579,901"
+        ],
+        [
+          "Total",
+          "3,432,535"
+        ]
+      ]
+    },
+    "source": "EDA PROJECT/Part F - OLAP and Dashboard/PartF_10_Analytical_Findings.txt"
+  },
+  {
+    "id": "finding-2",
+    "title": "Finding 2 \u2014 Provider Distribution Across Regions",
+    "businessQuestion": "Which region has the highest number of distinct healthcare providers?",
+    "interpretation": "The South has the highest provider count. The Northeast has the lowest provider count despite having more discharges than the West.",
+    "recommendation": "Compare provider capacity and workload across regions.",
+    "table": {
+      "headers": [
+        "Region",
+        "Providers",
+        "Total Discharges"
+      ],
+      "rows": [
+        [
+          "South",
+          "1,207",
+          "1,406,871"
+        ],
+        [
+          "Midwest",
+          "688",
+          "730,104"
+        ],
+        [
+          "West",
+          "582",
+          "579,901"
+        ],
+        [
+          "Northeast",
+          "447",
+          "715,659"
+        ]
+      ]
+    },
+    "source": "EDA PROJECT/Part F - OLAP and Dashboard/PartF_10_Analytical_Findings.txt"
+  },
+  {
+    "id": "finding-3",
+    "title": "Finding 3 \u2014 Top 10 States by Discharge Volume",
+    "businessQuestion": "Which states account for the highest Medicare discharge volumes?",
+    "interpretation": "Florida has the highest discharge volume, followed by California and New York.",
+    "recommendation": "Focus utilization and hospital capacity analysis on high-volume states.",
+    "table": {
+      "headers": [
+        "Rank",
+        "State",
+        "Total Discharges"
+      ],
+      "rows": [
+        [
+          "1",
+          "Florida",
+          "317,216"
+        ],
+        [
+          "2",
+          "California",
+          "303,827"
+        ],
+        [
+          "3",
+          "New York",
+          "240,659"
+        ],
+        [
+          "4",
+          "Texas",
+          "232,269"
+        ],
+        [
+          "5",
+          "Illinois",
+          "154,493"
+        ],
+        [
+          "6",
+          "Pennsylvania",
+          "153,895"
+        ],
+        [
+          "7",
+          "Ohio",
+          "125,170"
+        ],
+        [
+          "8",
+          "Massachusetts",
+          "121,195"
+        ],
+        [
+          "9",
+          "New Jersey",
+          "115,919"
+        ],
+        [
+          "10",
+          "North Carolina",
+          "112,099"
+        ]
+      ]
+    },
+    "source": "EDA PROJECT/Part F - OLAP and Dashboard/PartF_10_Analytical_Findings.txt"
+  },
+  {
+    "id": "finding-4",
+    "title": "Finding 4 \u2014 Average Payment by Region",
+    "businessQuestion": "Which geographical region has the highest average hospital payment?",
+    "interpretation": "The West has the highest average total and Medicare payments. The South has the lowest average total payment.",
+    "recommendation": "Investigate regional payment differences and service mix.",
+    "table": {
+      "headers": [
+        "Region",
+        "Average Total Payment",
+        "Average Medicare Payment"
+      ],
+      "rows": [
+        [
+          "West",
+          "$22,322.78",
+          "$18,983.80"
+        ],
+        [
+          "Northeast",
+          "$20,726.56",
+          "$17,086.61"
+        ],
+        [
+          "Midwest",
+          "$17,263.21",
+          "$14,090.84"
+        ],
+        [
+          "South",
+          "$17,110.58",
+          "$14,154.22"
+        ]
+      ]
+    },
+    "source": "EDA PROJECT/Part F - OLAP and Dashboard/PartF_10_Analytical_Findings.txt"
+  },
+  {
+    "id": "finding-5",
+    "title": "Finding 5 \u2014 Top 10 Hospitals by Total Discharges",
+    "businessQuestion": "Which hospitals handle the highest Medicare discharge volumes?",
+    "interpretation": "AdventHealth Orlando has the highest discharge volume in the dataset.",
+    "recommendation": "Study the capacity and service distribution of high-volume hospitals.",
+    "table": {
+      "headers": [
+        "Rank",
+        "Hospital",
+        "State",
+        "Discharges"
+      ],
+      "rows": [
+        [
+          "1",
+          "AdventHealth Orlando",
+          "FL",
+          "27,850"
+        ],
+        [
+          "2",
+          "NYU Langone Hospitals",
+          "NY",
+          "23,186"
+        ],
+        [
+          "3",
+          "New York-Presbyterian Hospital",
+          "NY",
+          "21,987"
+        ],
+        [
+          "4",
+          "Methodist Hospital",
+          "TX",
+          "13,673"
+        ],
+        [
+          "5",
+          "Lehigh Valley Hospital",
+          "PA",
+          "12,662"
+        ],
+        [
+          "6",
+          "Sarasota Memorial Hospital",
+          "FL",
+          "12,077"
+        ],
+        [
+          "7",
+          "Cedars-Sinai Medical Center",
+          "CA",
+          "11,901"
+        ],
+        [
+          "8",
+          "Massachusetts General Hospital",
+          "MA",
+          "11,430"
+        ],
+        [
+          "9",
+          "ChristianaCare",
+          "DE",
+          "10,284"
+        ],
+        [
+          "10",
+          "Mayo Clinic Hospital Rochester",
+          "MN",
+          "10,191"
+        ]
+      ]
+    },
+    "source": "EDA PROJECT/Part F - OLAP and Dashboard/PartF_10_Analytical_Findings.txt"
+  },
+  {
+    "id": "finding-6",
+    "title": "Finding 6 \u2014 Highest-Payment DRG Services",
+    "businessQuestion": "Which hospital services have the highest average total payments?",
+    "interpretation": "CAR T-cell and other immunotherapies have the highest average total payment.",
+    "recommendation": "Examine high-payment DRG services to understand treatment complexity and resource requirements.",
+    "table": {
+      "headers": [
+        "DRG",
+        "Service",
+        "Average Total Payment"
+      ],
+      "rows": [
+        [
+          "18",
+          "CAR T-cell and other immunotherapies",
+          "$428,575.16"
+        ],
+        [
+          "1",
+          "Heart transplant or heart assist system",
+          "$333,266.14"
+        ],
+        [
+          "3",
+          "ECMO or complex tracheostomy",
+          "$215,750.26"
+        ],
+        [
+          "7",
+          "Lung transplant",
+          "$172,971.52"
+        ],
+        [
+          "5",
+          "Liver or intestinal transplant",
+          "$160,274.19"
+        ],
+        [
+          "14",
+          "Allogeneic bone marrow transplant",
+          "$152,898.94"
+        ],
+        [
+          "4",
+          "Complex tracheostomy",
+          "$134,156.53"
+        ],
+        [
+          "212",
+          "Aortic and mitral valve procedures",
+          "$119,568.18"
+        ],
+        [
+          "456",
+          "Complex spinal fusion",
+          "$119,139.88"
+        ],
+        [
+          "8",
+          "Simultaneous pancreas and kidney transplant",
+          "$113,747.00"
+        ]
+      ]
+    },
+    "source": "EDA PROJECT/Part F - OLAP and Dashboard/PartF_10_Analytical_Findings.txt"
+  },
+  {
+    "id": "finding-7",
+    "title": "Finding 7 \u2014 High-Payment Record Analysis",
+    "businessQuestion": "How do high-payment records compare with normal-payment records?",
+    "interpretation": "High-payment records represent 20% of all records. Their average payment is approximately 3.84 times the normal-payment average.",
+    "recommendation": "Investigate high-payment records for unusual payment patterns and potential outliers. A high payment alone does not indicate fraud or error.",
+    "table": {
+      "headers": [
+        "Category",
+        "Records",
+        "Total Discharges",
+        "Average Total Payment"
+      ],
+      "rows": [
+        [
+          "High Payment",
+          "20,000",
+          "594,257",
+          "$46,005.91"
+        ],
+        [
+          "Normal Payment",
+          "80,000",
+          "2,838,278",
+          "$11,963.50"
+        ],
+        [
+          "Total",
+          "100,000",
+          "3,432,535",
+          "\u2014"
+        ]
+      ]
+    },
+    "source": "EDA PROJECT/Part F - OLAP and Dashboard/PartF_10_Analytical_Findings.txt"
+  },
+  {
+    "id": "finding-8",
+    "title": "Finding 8 \u2014 Charge-to-Payment Ratio by Region",
+    "businessQuestion": "Which region has the highest ratio of submitted charges to total payments?",
+    "interpretation": "The West has the highest average charge-to-payment ratio, while the Midwest has the lowest.",
+    "recommendation": "Investigate regional differences in hospital charge-setting and payment patterns. This ratio is not a profit margin or actual hospital cost measure.",
+    "table": {
+      "headers": [
+        "Region",
+        "Ratio",
+        "Average Submitted Charge",
+        "Average Total Payment"
+      ],
+      "rows": [
+        [
+          "West",
+          "5.932",
+          "$127,084.18",
+          "$22,322.78"
+        ],
+        [
+          "South",
+          "5.352",
+          "$87,102.06",
+          "$17,110.58"
+        ],
+        [
+          "Northeast",
+          "4.681",
+          "$94,936.16",
+          "$20,726.56"
+        ],
+        [
+          "Midwest",
+          "4.177",
+          "$70,702.98",
+          "$17,263.21"
+        ]
+      ]
+    },
+    "source": "EDA PROJECT/Part F - OLAP and Dashboard/PartF_10_Analytical_Findings.txt"
+  },
+  {
+    "id": "finding-9",
+    "title": "Finding 9 \u2014 Discharge Volume Band Analysis",
+    "businessQuestion": "Which discharge volume category contributes the highest Medicare discharge volume?",
+    "interpretation": "High-volume records account for approximately 59.1% of all discharges. Medium-volume records have the largest record count, while low-volume records have the highest average payment.",
+    "recommendation": "Prioritize capacity analysis for high-volume providers and investigate payment differences across volume categories.",
+    "table": {
+      "headers": [
+        "Volume Band",
+        "Records",
+        "Total Discharges",
+        "Average Total Payment"
+      ],
+      "rows": [
+        [
+          "High",
+          "24,506",
+          "2,029,029",
+          "$17,700.35"
+        ],
+        [
+          "Medium",
+          "48,168",
+          "1,066,683",
+          "$19,026.48"
+        ],
+        [
+          "Low",
+          "27,326",
+          "336,823",
+          "$19,284.42"
+        ],
+        [
+          "Total",
+          "100,000",
+          "3,432,535",
+          "\u2014"
+        ]
+      ]
+    },
+    "source": "EDA PROJECT/Part F - OLAP and Dashboard/PartF_10_Analytical_Findings.txt"
+  },
+  {
+    "id": "finding-10",
+    "title": "Finding 10 \u2014 Year-wise Discharge and Payment Analysis",
+    "businessQuestion": "How did Medicare discharge volumes and average payments change between 2022 and 2024?",
+    "interpretation": "Discharges decreased in 2023 and increased again in 2024. Average total and Medicare payments increased throughout the three reporting years.",
+    "recommendation": "Continue monitoring annual discharge and payment trends to understand changes in Medicare utilization and reimbursement.",
+    "table": {
+      "headers": [
+        "Year",
+        "Records",
+        "Total Discharges",
+        "Average Total Payment",
+        "Average Medicare Payment"
+      ],
+      "rows": [
+        [
+          "2022",
+          "33,334",
+          "1,160,403",
+          "$18,474.23",
+          "$15,429.03"
+        ],
+        [
+          "2023",
+          "33,333",
+          "1,126,989",
+          "$18,752.63",
+          "$15,553.44"
+        ],
+        [
+          "2024",
+          "33,333",
+          "1,145,143",
+          "$19,089.09",
+          "$15,721.22"
+        ]
+      ]
+    },
+    "source": "EDA PROJECT/Part F - OLAP and Dashboard/PartF_10_Analytical_Findings.txt"
+  }
+]

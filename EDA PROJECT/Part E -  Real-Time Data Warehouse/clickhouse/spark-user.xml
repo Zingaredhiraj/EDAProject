@@ -1,0 +1,13 @@
+<clickhouse>
+    <users>
+        <spark_writer>
+            <password_sha256_hex>4195539b1e05b2947d23dbbef6cb7d319089a1ecf74d52dcaa01d8ea1685442e</password_sha256_hex>
+            <networks>
+                <ip>172.19.0.0/16</ip>
+            </networks>
+            <profile>default</profile>
+            <quota>default</quota>
+            <access_management>0</access_management>
+        </spark_writer>
+    </users>
+</clickhouse>

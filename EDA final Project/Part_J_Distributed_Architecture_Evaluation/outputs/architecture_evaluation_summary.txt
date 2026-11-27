@@ -1,0 +1,54 @@
+
+PART J - DISTRIBUTED ARCHITECTURE EVALUATION
+============================================
+
+Platform:
+Citus PostgreSQL Distributed Data Warehouse
+
+Cluster:
+1 Coordinator
+2 Active Worker Nodes
+
+Medicare Records:
+100000
+
+Distributed Tables:
+dw.fact_medicare - 32 shards
+dw.spark_provider_year_summary - 32 shards
+
+Reference Tables:
+dw.dim_drg
+dw.dim_geography
+dw.dim_provider
+dw.dim_year
+
+Shard Distribution:
+Worker 1 - 16 fact shards and 16 summary shards
+Worker 2 - 16 fact shards and 16 summary shards
+
+QUERY PERFORMANCE
+-----------------
+ Query_Type  Average_ms  Minimum_ms  Maximum_ms  Std_Dev_ms  Runs
+AGGREGATION      4.7736       2.933       7.340    1.629890     5
+      COUNT      1.4098       1.065       1.776    0.282740     5
+       JOIN      4.3926       2.961       5.907    1.210422     5
+
+BENCHMARK METHOD
+----------------
+Five executions of each query type.
+
+Execution time was extracted from
+PostgreSQL EXPLAIN ANALYZE output.
+
+The benchmark measures database-side
+execution time for the tested queries.
+
+It does not include Docker command
+startup overhead or establish a
+single-node performance comparison.
+
+GENERATED CHARTS
+----------------
+1. query_performance_comparison.png
+2. shard_distribution.png
+3. query_execution_variability.png

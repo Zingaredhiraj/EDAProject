@@ -1,0 +1,24 @@
+MEDICARE DATA CURATION LOG
+Execution time: 2026-11-18 20:25:05.498929
+Input rows: 100000
+Original columns preserved: 16
+Quartile band thresholds:
+DischargeVolumeBand: Q1=14.0, Q3=35.0
+PaymentBand: Q1=8749.959401725, Q3=20690.07575775
+ChargeBand: Q1=35557.566667, Q3=105382.6105675
+HighPaymentFlag 80th percentile: 24015.77777760001
+Provider-year quintiles: 20%=57.0, 40%=157.0, 60%=326.0, 80%=678.0
+State mapping dictionary entries: 51
+Source states found: 51
+Unmapped source states: []
+Outlier results:
+Tot_Dschrgs: 1.5xIQR=9207, 3xIQR=4666, violations=0
+Avg_Submtd_Cvrd_Chrg: 1.5xIQR=7869, 3xIQR=3348, violations=0
+Avg_Tot_Pymt_Amt: 1.5xIQR=8922, 3xIQR=3554, violations=0
+Avg_Mdcr_Pymt_Amt: 1.5xIQR=9265, 3xIQR=3667, violations=0
+Financial inversion rows: 174
+Missing RUCA rows retained: 155
+Unique DRG codes: 536
+DRGGroup: pending authoritative CMS reference; no categories fabricated.
+Original source values: preserved.
+Final column count: 32

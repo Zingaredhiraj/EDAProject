@@ -1,0 +1,4 @@
+Model,Testing Accuracy,Weighted F1
+Original Decision Tree,0.5672,0.472877
+Balanced Decision Tree,0.48725,0.488184
+Final Tuned Decision Tree,0.79515,0.7950670831164703

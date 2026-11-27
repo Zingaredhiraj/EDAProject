@@ -1,0 +1,14 @@
+MEDICARE INPATIENT HOSPITAL DATA - EDA FINDINGS
+============================================================
+Total records analyzed: 100000
+Total columns available: 32
+Unique providers (CCN): 2924
+Numerical measures analyzed: Tot_Dschrgs, Avg_Submtd_Cvrd_Chrg, Avg_Tot_Pymt_Amt, Avg_Mdcr_Pymt_Amt, ChargeToPaymentRatio
+Categorical fields analyzed: ReportingYear, Rndrng_Prvdr_State_Abrvtn, Rndrng_Prvdr_State_FIPS, Rndrng_Prvdr_Zip5, Rndrng_Prvdr_RUCA, StateRegionGroup, DRG_Cd, DRG_Desc, DischargeVolumeBand, PaymentBand, ChargeBand, ProviderVolumeBand, HighPaymentFlag
+Reporting years present: [2022, 2023, 2024]
+Temporal analysis is performed at reporting-year level. Monthly and quarterly trends are not calculated because no corresponding date fields are available.
+Top 3 states by total discharges: ['FL', 'CA', 'NY']
+Regions ranked by total discharges: ['South', 'Midwest', 'Northeast']
+Top 3 unique providers by total discharges: ['100007', '330214', '330101']
+Provider-year rankings and unique-provider rankings are reported separately.
+Categorical cross-tab percentages represent percentages of all records in the dataset.

@@ -1,0 +1,17 @@
+﻿Metric,Result
+Working dataset,medimetrics_100k.csv
+Total working records,100000
+Total source records,438048
+Uniquely matched records,100000
+Unmatched records,0
+Ambiguous source matches,0
+Identifier difference records,0
+Financial inversion records,174
+Exact duplicate groups,0
+Exact duplicate participating rows,0
+Exact duplicate excess rows,0
+Business grain duplicate groups,0
+Business grain participating rows,0
+Business grain excess rows,0
+Total outlier observations across measures,35263
+Unique records flagged as outliers,21098

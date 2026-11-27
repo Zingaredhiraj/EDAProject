@@ -1,0 +1,5 @@
+Metric,Count
+CCN_non_null,100000
+ZIP5_non_null,100000
+CCN_length_6,100000
+ZIP5_length_5,100000

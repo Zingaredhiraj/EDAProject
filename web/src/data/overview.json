@@ -1,0 +1,281 @@
+{
+  "dataset": {
+    "totalRecords": 100000,
+    "totalColumns": 32,
+    "uniqueProviders": 2924,
+    "totalDischarges": 3432535,
+    "years": [
+      2022,
+      2023,
+      2024
+    ],
+    "topStates": [
+      "FL",
+      "CA",
+      "NY"
+    ],
+    "topRegions": [
+      "South",
+      "Midwest",
+      "Northeast",
+      "West"
+    ],
+    "source": "EDA final Project/reports/eda/eda_findings.txt"
+  },
+  "starSchema": {
+    "factTable": {
+      "name": "dw.fact_medicare",
+      "rows": 100000,
+      "measures": [
+        "Tot_Dschrgs",
+        "Avg_Submtd_Cvrd_Chrg",
+        "Avg_Tot_Pymt_Amt",
+        "Avg_Mdcr_Pymt_Amt",
+        "ChargeToPaymentRatio"
+      ],
+      "flags": [
+        "PaymentBand",
+        "ChargeBand",
+        "DischargeVolumeBand",
+        "HighPaymentFlag"
+      ]
+    },
+    "dimensions": [
+      {
+        "name": "dw.dim_provider",
+        "key": "provider_key",
+        "attributes": [
+          "Rndrng_Prvdr_CCN",
+          "Rndrng_Prvdr_Org_Name",
+          "ProviderVolumeBand"
+        ]
+      },
+      {
+        "name": "dw.dim_drg",
+        "key": "drg_key",
+        "attributes": [
+          "DRG_Cd",
+          "DRG_Desc"
+        ]
+      },
+      {
+        "name": "dw.dim_geography",
+        "key": "geo_key",
+        "attributes": [
+          "Rndrng_Prvdr_State_Abrvtn",
+          "StateRegionGroup",
+          "Rndrng_Prvdr_RUCA"
+        ]
+      },
+      {
+        "name": "dw.dim_year",
+        "key": "year_key",
+        "attributes": [
+          "ReportingYear (2022\u20132024)"
+        ]
+      }
+    ]
+  },
+  "reports": [
+    {
+      "name": "09_medicare_hospital_TY_BTech_DW_Project_Assignment.docx.pdf",
+      "ext": "pdf",
+      "module": "shared",
+      "sizeBytes": 316978,
+      "url": "assets/reports/shared_09_medicare_hospital_TY_BTech_DW_Project_Assignment.docx.pdf",
+      "source": "EDA final Project/09_medicare_hospital_TY_BTech_DW_Project_Assignment.docx.pdf"
+    },
+    {
+      "name": "PART D \u2014 DISTRIBUTED DATA WAREHOUSE IMPLEMENTATION USING APACHE CITUS AND SPARK.pdf",
+      "ext": "pdf",
+      "module": "distributed",
+      "sizeBytes": 269920,
+      "url": "assets/reports/distributed_PART_D_DISTRIBUTED_DATA_WAREHOUSE_IMPLEMENTATION_USING_APACHE_CITUS_AND_SPARK.pdf",
+      "source": "EDA final Project/Part_D_Support/PART D \u2014 DISTRIBUTED DATA WAREHOUSE IMPLEMENTATION USING APACHE CITUS AND SPARK.pdf"
+    },
+    {
+      "name": "PART_F _Batch_OLAP_AND_DASHBOARD.pdf",
+      "ext": "pdf",
+      "module": "batch",
+      "sizeBytes": 293725,
+      "url": "assets/reports/batch_PART_F__Batch_OLAP_AND_DASHBOARD.pdf",
+      "source": "EDA final Project/Part_F_OLAP_Dashboard/PART_F _Batch_OLAP_AND_DASHBOARD.pdf"
+    },
+    {
+      "name": "Part_F_Batch_Medicare_Analytics.pbix",
+      "ext": "pbix",
+      "module": "batch",
+      "sizeBytes": 7287659,
+      "url": "assets/reports/batch_Part_F_Batch_Medicare_Analytics.pbix",
+      "source": "EDA final Project/Part_F_OLAP_Dashboard/Part_F_Batch_Medicare_Analytics.pbix"
+    },
+    {
+      "name": "Part_F_Distributed_Medicare_PowerBI_Dashboard.pbix",
+      "ext": "pbix",
+      "module": "distributed",
+      "sizeBytes": 7423662,
+      "url": "assets/reports/distributed_Part_F_Distributed_Medicare_PowerBI_Dashboard.pbix",
+      "source": "EDA final Project/Part_F_OLAP_Dashboard/Part_F_Distributed_Medicare_PowerBI_Dashboard.pbix"
+    },
+    {
+      "name": "Part_G_Regression_Analysis_Report.pdf",
+      "ext": "pdf",
+      "module": "batch",
+      "sizeBytes": 273317,
+      "url": "assets/reports/batch_Part_G_Regression_Analysis_Report.pdf",
+      "source": "EDA final Project/Part_G_Batch_Regression/Part_G_Regression_Analysis_Report.pdf"
+    },
+    {
+      "name": "PART_G_DISTRIBUTED_REGRESSION_ANALYSIS.pdf",
+      "ext": "pdf",
+      "module": "distributed",
+      "sizeBytes": 308912,
+      "url": "assets/reports/distributed_PART_G_DISTRIBUTED_REGRESSION_ANALYSIS.pdf",
+      "source": "EDA final Project/Part_G_Distributed_Regression/PART_G_DISTRIBUTED_REGRESSION_ANALYSIS.pdf"
+    },
+    {
+      "name": "PART_H_ ASSOCIATION_RULE_MINING_REPORT.pdf",
+      "ext": "pdf",
+      "module": "batch",
+      "sizeBytes": 255565,
+      "url": "assets/reports/batch_PART_H__ASSOCIATION_RULE_MINING_REPORT.pdf",
+      "source": "EDA final Project/Part_H_Batch_Association_Rules/PART_H_ ASSOCIATION_RULE_MINING_REPORT.pdf"
+    },
+    {
+      "name": "Part_H_Distributed_Association_Rules_Report.pdf",
+      "ext": "pdf",
+      "module": "distributed",
+      "sizeBytes": 256349,
+      "url": "assets/reports/distributed_Part_H_Distributed_Association_Rules_Report.pdf",
+      "source": "EDA final Project/Part_H_Distributed_Association_Rules/Part_H_Distributed_Association_Rules_Report.pdf"
+    },
+    {
+      "name": "Part_I_Batch_Decision_Tree_Analysis_Report.pdf",
+      "ext": "pdf",
+      "module": "batch",
+      "sizeBytes": 287674,
+      "url": "assets/reports/batch_Part_I_Batch_Decision_Tree_Analysis_Report.pdf",
+      "source": "EDA final Project/Part_I_Batch_Decision_Tree/Part_I_Batch_Decision_Tree_Analysis_Report.pdf"
+    },
+    {
+      "name": "PART_I_DISTRIBUTED_DECISION_TREE_CLASSIFICATION.pdf",
+      "ext": "pdf",
+      "module": "distributed",
+      "sizeBytes": 296332,
+      "url": "assets/reports/distributed_PART_I_DISTRIBUTED_DECISION_TREE_CLASSIFICATION.pdf",
+      "source": "EDA final Project/Part_I_Distributed_Decision_Tree/PART_I_DISTRIBUTED_DECISION_TREE_CLASSIFICATION.pdf"
+    },
+    {
+      "name": "Part_J_Batch_Architecture_Evaluation_Report.pdf",
+      "ext": "pdf",
+      "module": "batch",
+      "sizeBytes": 293734,
+      "url": "assets/reports/batch_Part_J_Batch_Architecture_Evaluation_Report.pdf",
+      "source": "EDA final Project/Part_J_Batch_Architecture_Evaluation/Part_J_Batch_Architecture_Evaluation_Report.pdf"
+    },
+    {
+      "name": "Part_J_Distributed_Architecture_Evaluation_Report.pdf",
+      "ext": "pdf",
+      "module": "distributed",
+      "sizeBytes": 291824,
+      "url": "assets/reports/distributed_Part_J_Distributed_Architecture_Evaluation_Report.pdf",
+      "source": "EDA final Project/Part_J_Distributed_Architecture_Evaluation/Part_J_Distributed_Architecture_Evaluation_Report.pdf"
+    },
+    {
+      "name": "Batch Datawarehouse all parts combine Report.docx",
+      "ext": "docx",
+      "module": "realtime",
+      "sizeBytes": 2200965,
+      "url": "assets/reports/realtime_Batch_Datawarehouse_all_parts_combine_Report.docx",
+      "source": "EDA PROJECT/EDA Project Reports/Batch Datawarehouse all parts combine Report.docx"
+    },
+    {
+      "name": "Distributed Datawarehouse all parts Combine Report.docx",
+      "ext": "docx",
+      "module": "distributed",
+      "sizeBytes": 2328580,
+      "url": "assets/reports/distributed_Distributed_Datawarehouse_all_parts_Combine_Report.docx",
+      "source": "EDA PROJECT/EDA Project Reports/Distributed Datawarehouse all parts Combine Report.docx"
+    },
+    {
+      "name": "EDA All Parts Combine Report.pdf",
+      "ext": "pdf",
+      "module": "realtime",
+      "sizeBytes": 5108515,
+      "url": "assets/reports/realtime_EDA_All_Parts_Combine_Report.pdf",
+      "source": "EDA PROJECT/EDA Project Reports/EDA All Parts Combine Report.pdf"
+    },
+    {
+      "name": "Part A and B Combine Report.docx",
+      "ext": "docx",
+      "module": "realtime",
+      "sizeBytes": 169235,
+      "url": "assets/reports/realtime_Part_A_and_B_Combine_Report.docx",
+      "source": "EDA PROJECT/EDA Project Reports/Part A and B Combine Report.docx"
+    },
+    {
+      "name": "Realtime Datawarehouse All Parts Combine Report.docx",
+      "ext": "docx",
+      "module": "realtime",
+      "sizeBytes": 2686567,
+      "url": "assets/reports/realtime_Realtime_Datawarehouse_All_Parts_Combine_Report.docx",
+      "source": "EDA PROJECT/EDA Project Reports/Realtime Datawarehouse All Parts Combine Report.docx"
+    },
+    {
+      "name": "PART E - REAL-TIME DATA WAREHOUSE IMPLEMENTATION.pdf",
+      "ext": "pdf",
+      "module": "realtime",
+      "sizeBytes": 33350,
+      "url": "assets/reports/realtime_PART_E_-_REAL-TIME_DATA_WAREHOUSE_IMPLEMENTATION.pdf",
+      "source": "EDA PROJECT/Part E -  Real-Time Data Warehouse/PART E - REAL-TIME DATA WAREHOUSE IMPLEMENTATION.pdf"
+    },
+    {
+      "name": "EDA Project.pbix",
+      "ext": "pbix",
+      "module": "realtime",
+      "sizeBytes": 31131,
+      "url": "assets/reports/realtime_EDA_Project.pbix",
+      "source": "EDA PROJECT/Part F - OLAP and Dashboard/EDA Project.pbix"
+    },
+    {
+      "name": "PART F - OLAP AND ANALYTICAL DASHBOARD REPORT WITH SCREENSHOTS.pdf",
+      "ext": "pdf",
+      "module": "realtime",
+      "sizeBytes": 1115421,
+      "url": "assets/reports/realtime_PART_F_-_OLAP_AND_ANALYTICAL_DASHBOARD_REPORT_WITH_SCREENSHOTS.pdf",
+      "source": "EDA PROJECT/Part F - OLAP and Dashboard/PART F - OLAP AND ANALYTICAL DASHBOARD REPORT WITH SCREENSHOTS.pdf"
+    },
+    {
+      "name": "PartG_Regression_Final_Report.pdf",
+      "ext": "pdf",
+      "module": "realtime",
+      "sizeBytes": 469348,
+      "url": "assets/reports/realtime_PartG_Regression_Final_Report.pdf",
+      "source": "EDA PROJECT/Part G - Regression Analysis/PartG_Regression_Final_Report.pdf"
+    },
+    {
+      "name": "Part_H_Association_Rule_Mining_Report.pdf",
+      "ext": "pdf",
+      "module": "realtime",
+      "sizeBytes": 425065,
+      "url": "assets/reports/realtime_Part_H_Association_Rule_Mining_Report.pdf",
+      "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining_Report.pdf"
+    },
+    {
+      "name": "Part_I_Decision_Tree_Analysis_Report.pdf",
+      "ext": "pdf",
+      "module": "realtime",
+      "sizeBytes": 861164,
+      "url": "assets/reports/realtime_Part_I_Decision_Tree_Analysis_Report.pdf",
+      "source": "EDA PROJECT/Part I - Decision Tree/Part_I_Decision_Tree_Analysis_Report.pdf"
+    },
+    {
+      "name": "Live_Streaming_Pipeline_Report.pdf",
+      "ext": "pdf",
+      "module": "realtime",
+      "sizeBytes": 33858,
+      "url": "assets/reports/realtime_Live_Streaming_Pipeline_Report.pdf",
+      "source": "EDA PROJECT/Part_J_Architecture_Evaluation/Live_Streaming_Pipeline_Report.pdf"
+    }
+  ]
+}

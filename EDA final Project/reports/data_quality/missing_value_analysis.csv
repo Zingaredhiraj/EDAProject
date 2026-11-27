@@ -1,0 +1,17 @@
+Column_Name,Data_Type,Total_Count,Missing_Count,Missing_Percentage,Field_Importance,Analytical_Impact
+Rndrng_Prvdr_CCN,int64,100000,0,0.0,High,Primary hospital entity identifier; missing values would prevent dimensional entity linkage.
+Rndrng_Prvdr_Org_Name,str,100000,0,0.0,High,Hospital organization name; missing values would impair reporting and dashboard display.
+Rndrng_Prvdr_City,str,100000,0,0.0,Medium,Provider municipality; missing values would prevent city-level geographic rollups.
+Rndrng_Prvdr_St,str,100000,0,0.0,Medium,Street address; missing values would prevent fine-grained spatial/geocoding analysis.
+Rndrng_Prvdr_State_FIPS,int64,100000,0,0.0,High,Federal Information Processing Standards code; essential for federal geographic joins.
+Rndrng_Prvdr_Zip5,int64,100000,0,0.0,High,Postal code; required for local market and demographic stratification.
+Rndrng_Prvdr_State_Abrvtn,str,100000,0,0.0,High,Primary state code; critical dimension for state-level utilization and payment comparisons.
+Rndrng_Prvdr_RUCA,float64,100000,155,0.155,Medium,Rural-Urban Commuting Area code; 155 missing values (0.155%) prevent urban/rural economic stratification unless mapped to an 'Unknown' dimension member.
+Rndrng_Prvdr_RUCA_Desc,str,100000,155,0.155,Medium,RUCA textual description; tracks with RUCA code. 155 missing values require explicit 'Unknown / Unclassified' dimension handling.
+DRG_Cd,int64,100000,0,0.0,High,Medicare Severity Diagnosis Related Group code; core clinical service key in fact table.
+DRG_Desc,str,100000,0,0.0,High,Clinical diagnosis description; required for clinical service hierarchy in dimensional model.
+Tot_Dschrgs,int64,100000,0,0.0,High,Total Medicare inpatient discharges; key quantitative volume metric in fact table.
+Avg_Submtd_Cvrd_Chrg,float64,100000,0,0.0,High,Average hospital chargemaster covered charge; key financial measure.
+Avg_Tot_Pymt_Amt,float64,100000,0,0.0,High,Average total payment received by hospital; primary target variable for prediction.
+Avg_Mdcr_Pymt_Amt,float64,100000,0,0.0,High,Average Medicare reimbursement amount; essential for Medicare vs patient liability analysis.
+ReportingYear,int64,100000,0,0.0,High,Temporal reporting year (2022-2024); essential for longitudinal trend analysis.

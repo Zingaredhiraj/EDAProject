@@ -1,0 +1,15 @@
+# Dependencies & build outputs
+node_modules/
+web/node_modules/
+web/dist/
+.vite/
+
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# OS / Editor
+.DS_Store
+*.log

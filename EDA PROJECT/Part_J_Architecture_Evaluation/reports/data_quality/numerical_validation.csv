@@ -1,0 +1,5 @@
+Metric_Name,Data_Type,Non_Numeric_Count,Total_Count,Min_Value,Max_Value,Mean_Value,Median_Value,Std_Deviation,Zero_Count,Zero_Percentage,Negative_Count,Negative_Percentage,Domain_Rule_Validation,Validation_Status
+Tot_Dschrgs,int64,0,100000,11.0,3400.0,34.33,20.0,54.55,0,0.0,0,0.0,CMS privacy threshold: discharges < 11 suppressed (0 violations found).,"Passed (No negative, zero, or non-numeric errors found)"
+Avg_Submtd_Cvrd_Chrg,float64,0,100000,3368.5,10418932.78,92118.76,59090.95,125154.51,0,0.0,0,0.0,Valid positive monetary charges.,"Passed (No negative, zero, or non-numeric errors found)"
+Avg_Tot_Pymt_Amt,float64,0,100000,2151.0,761738.78,18771.98,12933.69,21687.01,0,0.0,0,0.0,Total Payment > Submitted Charge check: 174 occurrences (0.174%).,"Passed (No negative, zero, or non-numeric errors found)"
+Avg_Mdcr_Pymt_Amt,float64,0,100000,144.5,751479.04,15567.89,10640.22,19078.3,0,0.0,0,0.0,Medicare Payment > Total Payment check: 0 violations.,"Passed (No negative, zero, or non-numeric errors found)"

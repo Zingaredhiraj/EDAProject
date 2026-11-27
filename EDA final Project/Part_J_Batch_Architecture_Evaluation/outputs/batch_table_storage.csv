@@ -1,0 +1,6 @@
+Table,Storage_Bytes,Storage_MB
+dw.fact_medicare,21970944,20.9531
+dw.dim_geography,1384448,1.3203
+dw.dim_provider,466944,0.4453
+dw.dim_drg,352256,0.3359
+dw.dim_year,40960,0.0391

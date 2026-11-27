@@ -1,0 +1,15 @@
+PART G - DISTRIBUTED REGRESSION ANALYSIS
+==================================================
+
+Dataset rows: 100000
+Training rows: 80000
+Testing rows: 20000
+Target: avg_total_payment
+Train/test split: 80/20
+Random state: 42
+
+                     Model          MAE          MSE         RMSE       R2
+  Simple Linear Regression 11452.951292 4.614803e+08 21482.092219 0.000514
+Multiple Linear Regression  3854.937885 6.994863e+07  8363.529815 0.848503
+
+Note: Random row splitting may place records from the same provider in both sets. Results represent held-out records, not necessarily unseen providers.

@@ -1,0 +1,11 @@
+PART H - ASSOCIATION RULE MINING
+==================================================
+
+Total transactions: 100000
+Transaction attributes: 4
+Unique items: 15
+Minimum support: 0.02
+Minimum confidence: 0.5
+Minimum lift: 1.0
+Frequent itemsets: 165
+Association rules: 49

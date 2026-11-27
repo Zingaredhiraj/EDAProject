@@ -1,0 +1,89 @@
+
+PART I - DISTRIBUTED DECISION TREE CLASSIFICATION
+=================================================
+
+Architecture: Citus PostgreSQL Distributed DW
+Database: medicare_distributed_dw
+
+FINAL MODEL
+-----------
+Tuned Decision Tree Classifier
+
+DATASET
+-------
+Total valid records: 100000
+Training records: 80000
+Testing records: 20000
+
+TARGET
+------
+payment_band
+
+FEATURES
+--------
+total_discharges, reporting_year, drg_code, state_abbreviation, provider_volume_band
+
+BEST HYPERPARAMETERS
+--------------------
+max_depth: None
+min_samples_split: 100
+min_samples_leaf: 5
+criterion: entropy
+class_weight: None
+random_state: 42
+
+FINAL MODEL RESULTS
+-------------------
+Training Accuracy: 0.8215
+Testing Accuracy: 0.7952
+Balanced Accuracy: 0.7893
+Weighted Precision: 0.7966
+Weighted Recall: 0.7952
+Weighted F1 Score: 0.7951
+Macro F1 Score: 0.7932
+
+CLASSIFICATION REPORT
+---------------------
+              precision    recall  f1-score   support
+
+         Low       0.77      0.81      0.79      5000
+      Medium       0.79      0.81      0.80     10000
+        High       0.84      0.75      0.79      5000
+
+    accuracy                           0.80     20000
+   macro avg       0.80      0.79      0.79     20000
+weighted avg       0.80      0.80      0.80     20000
+
+
+MODEL COMPARISON
+----------------
+                    Model  Testing Accuracy  Weighted F1
+   Original Decision Tree           0.56720     0.472877
+   Balanced Decision Tree           0.48725     0.488184
+Final Tuned Decision Tree           0.79515     0.795067
+
+VALIDATION NOTES
+----------------
+The hyperparameters were selected using
+3-fold cross-validation on the training data.
+
+The final evaluation uses a stratified
+80/20 random record-level split.
+
+Results should not be interpreted as
+performance on unseen hospitals or
+future reporting years without
+additional validation.
+
+OUTPUT FILES
+------------
+1. decision_tree_metrics.csv
+2. decision_tree_predictions.csv
+3. feature_importance.csv
+4. confusion_matrix.png
+5. feature_importance.png
+6. decision_tree_visualization.png
+7. actual_vs_predicted_bands.png
+8. model_comparison.csv
+9. model_comparison.png
+10. decision_tree_summary.txt

@@ -1,0 +1,37 @@
+
+PART I - DISTRIBUTED DECISION TREE ROC ANALYSIS
+================================================
+
+Model: Final Tuned Decision Tree
+
+Total Records: 100000
+Training Records: 80000
+Testing Records: 20000
+
+Testing Accuracy: 0.7952
+
+ROC AUC SCORES
+--------------
+    Payment Band  ROC AUC
+            High 0.940266
+             Low 0.941283
+          Medium 0.874195
+   Macro Average 0.918582
+Weighted Average 0.907485
+
+METHOD
+------
+Multiclass One-vs-Rest (OvR) ROC Analysis.
+
+Predicted class probabilities were obtained
+using the Decision Tree predict_proba method.
+
+The model was trained using the same
+hyperparameters and random train-test split
+as the final tuned classification experiment.
+
+OUTPUT FILES
+------------
+roc_curve_multiclass.png
+roc_auc_scores.csv
+roc_analysis_summary.txt

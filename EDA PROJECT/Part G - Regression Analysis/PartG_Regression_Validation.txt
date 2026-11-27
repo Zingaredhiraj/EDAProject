@@ -1,0 +1,38 @@
+PART G - REGRESSION VALIDATION FINDINGS
+
+Dataset:
+Total records: 100,000
+Training records: 66,667 (2022-2023)
+Testing records: 33,333 (2024)
+
+ORIGINAL MULTIPLE LINEAR REGRESSION:
+MAE: 3782.25
+RMSE: 8425.10
+R2: 0.8486
+
+SIMPLE LINEAR REGRESSION:
+MAE: 11168.87
+RMSE: 21651.16
+R2: 0.0000
+
+IMPROVED MULTIPLE REGRESSION:
+MAE: 5117.35
+RMSE: 21959.58
+R2: -0.0287
+
+DRG CATEGORY VALIDATION:
+Training DRG categories: 505
+Testing DRG categories: 464
+Unseen DRG categories: 31
+
+Seen DRG test records: 33168
+Seen DRG average absolute error: 3704.24
+
+Unseen DRG test records: 165
+Unseen DRG average absolute error: 19462.45
+
+CONCLUSION:
+The original multiple linear regression model achieved the
+best overall test performance. However, prediction errors
+were substantially higher for previously unseen DRG categories.
+This limitation should be considered when interpreting predictions.

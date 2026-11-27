@@ -1,0 +1,9 @@
+﻿metric,count
+Working records,100000
+Records with no source candidate,0
+Records with multiple source candidates,0
+Uniquely matched records,100000
+Exact CCN matches,100000
+Potential CCN leading-zero losses,0
+Exact ZIP5 matches,100000
+Potential ZIP5 leading-zero losses,0

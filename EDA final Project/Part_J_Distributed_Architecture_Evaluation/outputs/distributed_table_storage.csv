@@ -1,0 +1,6 @@
+dw.dim_provider,736 kB,1
+dw.dim_drg,576 kB,1
+dw.dim_year,48 kB,1
+dw.dim_geography,1328 kB,1
+dw.fact_medicare,19 MB,32
+dw.spark_provider_year_summary,1528 kB,32

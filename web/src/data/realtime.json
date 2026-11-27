@@ -1,0 +1,4468 @@
+{
+  "id": "realtime",
+  "name": "Real-Time Data Warehouse",
+  "tagline": "Kafka \u2192 Spark Structured Streaming \u2192 ClickHouse + Temporal 2024 Validation",
+  "color": "#f59e0b",
+  "stack": [
+    "Apache Kafka",
+    "Spark Structured Streaming",
+    "ClickHouse (realtime_dw)",
+    "Python Temporal ML",
+    "Power BI"
+  ],
+  "datasetSlice": {
+    "totalRows": 100000,
+    "trainRows": 66667,
+    "testRows": 33333,
+    "years": "Train: 2022\u20132023 | Test: 2024",
+    "splitMethod": "Temporal Out-of-Time Holdout Split",
+    "database": "realtime_dw.medicare_events (ClickHouse)"
+  },
+  "kpis": [
+    {
+      "label": "Total Discharges",
+      "value": "3,432,535",
+      "unit": "2022\u20132024",
+      "source": "EDA PROJECT/Part F - OLAP and Dashboard/PartF_10_Analytical_Findings.txt"
+    },
+    {
+      "label": "Temporal MLR R\u00b2",
+      "value": "0.8486",
+      "unit": "2024 Test",
+      "source": "EDA PROJECT/Part G - Regression Analysis/PartG_Regression_Validation.txt"
+    },
+    {
+      "label": "Seen DRG MAE",
+      "value": "$3,704",
+      "unit": "33,168 rows",
+      "source": "EDA PROJECT/Part G - Regression Analysis/PartG_Regression_Validation.txt"
+    },
+    {
+      "label": "Unseen DRG MAE",
+      "value": "$19,462",
+      "unit": "31 new DRGs",
+      "source": "EDA PROJECT/Part G - Regression Analysis/PartG_Regression_Validation.txt"
+    },
+    {
+      "label": "Temporal DT Acc",
+      "value": "64.15%",
+      "unit": "2024 Test",
+      "source": "EDA PROJECT/Part I - Decision Tree/Part_I_Decision_Tree/Decision_Tree_Metrics.json"
+    }
+  ],
+  "regression": {
+    "models": [
+      {
+        "name": "Simple Linear Regression",
+        "mae": 11168.87,
+        "mse": 468772517.07,
+        "rmse": 21651.16,
+        "r2": 3.4e-05,
+        "notes": "Temporal split: 2022\u20132023 train (66,667) \u2192 2024 test (33,333)",
+        "source": "EDA PROJECT/Part G - Regression Analysis/PartG_Results/Regression_Metrics.csv"
+      },
+      {
+        "name": "Multiple Linear Regression",
+        "mae": 3782.25,
+        "mse": 70982280.71,
+        "rmse": 8425.1,
+        "r2": 0.848584,
+        "notes": "Temporal split: 2022\u20132023 train (66,667) \u2192 2024 test (33,333)",
+        "source": "EDA PROJECT/Part G - Regression Analysis/PartG_Results/Regression_Metrics.csv"
+      },
+      {
+        "name": "Improved Multiple Regression (Experiment)",
+        "mae": 5117.35,
+        "mse": 482223357.28,
+        "rmse": 21959.58,
+        "r2": -0.028659,
+        "notes": "Overfit/unstable on 2024 temporal holdout (R\u00b2 = -0.0287)",
+        "source": "EDA PROJECT/Part G - Regression Analysis/PartG_Improved_Results/Regression_Metrics.csv"
+      }
+    ],
+    "coefficients": [
+      {
+        "feature": "categorical__DRG_Code_1",
+        "coefficient": 305527.7651,
+        "source": "EDA PROJECT/Part G - Regression Analysis/PartG_Results/Multiple_Regression_Coefficients.csv"
+      },
+      {
+        "feature": "categorical__DRG_Code_3",
+        "coefficient": 188794.4793,
+        "source": "EDA PROJECT/Part G - Regression Analysis/PartG_Results/Multiple_Regression_Coefficients.csv"
+      },
+      {
+        "feature": "categorical__DRG_Code_4",
+        "coefficient": 108094.038,
+        "source": "EDA PROJECT/Part G - Regression Analysis/PartG_Results/Multiple_Regression_Coefficients.csv"
+      },
+      {
+        "feature": "categorical__DRG_Code_5",
+        "coefficient": 130412.9459,
+        "source": "EDA PROJECT/Part G - Regression Analysis/PartG_Results/Multiple_Regression_Coefficients.csv"
+      },
+      {
+        "feature": "categorical__DRG_Code_6",
+        "coefficient": 35122.5956,
+        "source": "EDA PROJECT/Part G - Regression Analysis/PartG_Results/Multiple_Regression_Coefficients.csv"
+      },
+      {
+        "feature": "categorical__DRG_Code_7",
+        "coefficient": 140245.597,
+        "source": "EDA PROJECT/Part G - Regression Analysis/PartG_Results/Multiple_Regression_Coefficients.csv"
+      },
+      {
+        "feature": "categorical__DRG_Code_8",
+        "coefficient": 78998.8339,
+        "source": "EDA PROJECT/Part G - Regression Analysis/PartG_Results/Multiple_Regression_Coefficients.csv"
+      },
+      {
+        "feature": "categorical__DRG_Code_11",
+        "coefficient": 43425.7829,
+        "source": "EDA PROJECT/Part G - Regression Analysis/PartG_Results/Multiple_Regression_Coefficients.csv"
+      },
+      {
+        "feature": "categorical__DRG_Code_12",
+        "coefficient": 28247.4496,
+        "source": "EDA PROJECT/Part G - Regression Analysis/PartG_Results/Multiple_Regression_Coefficients.csv"
+      },
+      {
+        "feature": "categorical__DRG_Code_13",
+        "coefficient": 1035.4026,
+        "source": "EDA PROJECT/Part G - Regression Analysis/PartG_Results/Multiple_Regression_Coefficients.csv"
+      },
+      {
+        "feature": "categorical__DRG_Code_14",
+        "coefficient": 121230.0124,
+        "source": "EDA PROJECT/Part G - Regression Analysis/PartG_Results/Multiple_Regression_Coefficients.csv"
+      },
+      {
+        "feature": "categorical__DRG_Code_16",
+        "coefficient": 51871.774,
+        "source": "EDA PROJECT/Part G - Regression Analysis/PartG_Results/Multiple_Regression_Coefficients.csv"
+      },
+      {
+        "feature": "categorical__DRG_Code_18",
+        "coefficient": 390379.8667,
+        "source": "EDA PROJECT/Part G - Regression Analysis/PartG_Results/Multiple_Regression_Coefficients.csv"
+      },
+      {
+        "feature": "categorical__DRG_Code_20",
+        "coefficient": 86698.1119,
+        "source": "EDA PROJECT/Part G - Regression Analysis/PartG_Results/Multiple_Regression_Coefficients.csv"
+      },
+      {
+        "feature": "categorical__DRG_Code_23",
+        "coefficient": 28666.0854,
+        "source": "EDA PROJECT/Part G - Regression Analysis/PartG_Results/Multiple_Regression_Coefficients.csv"
+      },
+      {
+        "feature": "categorical__DRG_Code_24",
+        "coefficient": 9771.483,
+        "source": "EDA PROJECT/Part G - Regression Analysis/PartG_Results/Multiple_Regression_Coefficients.csv"
+      },
+      {
+        "feature": "categorical__DRG_Code_25",
+        "coefficient": 15524.2744,
+        "source": "EDA PROJECT/Part G - Regression Analysis/PartG_Results/Multiple_Regression_Coefficients.csv"
+      },
+      {
+        "feature": "categorical__DRG_Code_26",
+        "coefficient": 3940.388,
+        "source": "EDA PROJECT/Part G - Regression Analysis/PartG_Results/Multiple_Regression_Coefficients.csv"
+      },
+      {
+        "feature": "categorical__DRG_Code_27",
+        "coefficient": -1940.795,
+        "source": "EDA PROJECT/Part G - Regression Analysis/PartG_Results/Multiple_Regression_Coefficients.csv"
+      },
+      {
+        "feature": "categorical__DRG_Code_28",
+        "coefficient": 53979.753,
+        "source": "EDA PROJECT/Part G - Regression Analysis/PartG_Results/Multiple_Regression_Coefficients.csv"
+      },
+      {
+        "feature": "categorical__DRG_Code_29",
+        "coefficient": 12463.352,
+        "source": "EDA PROJECT/Part G - Regression Analysis/PartG_Results/Multiple_Regression_Coefficients.csv"
+      },
+      {
+        "feature": "categorical__DRG_Code_31",
+        "coefficient": 17259.3378,
+        "source": "EDA PROJECT/Part G - Regression Analysis/PartG_Results/Multiple_Regression_Coefficients.csv"
+      },
+      {
+        "feature": "categorical__DRG_Code_32",
+        "coefficient": -5005.9175,
+        "source": "EDA PROJECT/Part G - Regression Analysis/PartG_Results/Multiple_Regression_Coefficients.csv"
+      },
+      {
+        "feature": "categorical__DRG_Code_33",
+        "coefficient": -8706.7428,
+        "source": "EDA PROJECT/Part G - Regression Analysis/PartG_Results/Multiple_Regression_Coefficients.csv"
+      },
+      {
+        "feature": "categorical__DRG_Code_34",
+        "coefficient": 14523.9047,
+        "source": "EDA PROJECT/Part G - Regression Analysis/PartG_Results/Multiple_Regression_Coefficients.csv"
+      }
+    ],
+    "vif": [],
+    "residualStats": null,
+    "scatterSample": [
+      {
+        "actual": 18434.86,
+        "simplePred": 18599.94,
+        "multiplePred": 23873.87,
+        "simpleResid": -165.08,
+        "multipleResid": -5439.01
+      },
+      {
+        "actual": 28316.19,
+        "simplePred": 18599.94,
+        "multiplePred": 26510.74,
+        "simpleResid": 9716.25,
+        "multipleResid": 1805.46
+      },
+      {
+        "actual": 14939.94,
+        "simplePred": 18472.2,
+        "multiplePred": 16622.17,
+        "simpleResid": -3532.26,
+        "multipleResid": -1682.23
+      },
+      {
+        "actual": 29812.92,
+        "simplePred": 18304.54,
+        "multiplePred": 22166.49,
+        "simpleResid": 11508.37,
+        "multipleResid": 7646.42
+      },
+      {
+        "actual": 10816.06,
+        "simplePred": 18759.62,
+        "multiplePred": 14291.23,
+        "simpleResid": -7943.56,
+        "multipleResid": -3475.17
+      },
+      {
+        "actual": 61087.46,
+        "simplePred": 18607.93,
+        "multiplePred": 74191.53,
+        "simpleResid": 42479.53,
+        "multipleResid": -13104.07
+      },
+      {
+        "actual": 7725.23,
+        "simplePred": 18679.78,
+        "multiplePred": 6210.57,
+        "simpleResid": -10954.55,
+        "multipleResid": 1514.66
+      },
+      {
+        "actual": 7693.44,
+        "simplePred": 18312.53,
+        "multiplePred": 7937.23,
+        "simpleResid": -10619.08,
+        "multipleResid": -243.79
+      },
+      {
+        "actual": 12562.57,
+        "simplePred": 18408.33,
+        "multiplePred": 9003.64,
+        "simpleResid": -5845.77,
+        "multipleResid": 3558.92
+      },
+      {
+        "actual": 91065.97,
+        "simplePred": 18575.99,
+        "multiplePred": 61761.31,
+        "simpleResid": 72489.98,
+        "multipleResid": 29304.66
+      },
+      {
+        "actual": 8633.0,
+        "simplePred": 18799.54,
+        "multiplePred": 7644.62,
+        "simpleResid": -10166.54,
+        "multipleResid": 988.38
+      },
+      {
+        "actual": 7394.14,
+        "simplePred": 18775.59,
+        "multiplePred": 5391.48,
+        "simpleResid": -11381.44,
+        "multipleResid": 2002.66
+      },
+      {
+        "actual": 21425.15,
+        "simplePred": 18783.57,
+        "multiplePred": 17605.29,
+        "simpleResid": 2641.58,
+        "multipleResid": 3819.86
+      },
+      {
+        "actual": 7345.87,
+        "simplePred": 18456.24,
+        "multiplePred": 9332.18,
+        "simpleResid": -11110.37,
+        "multipleResid": -1986.31
+      },
+      {
+        "actual": 71901.71,
+        "simplePred": 18472.2,
+        "multiplePred": 58453.15,
+        "simpleResid": 53429.51,
+        "multipleResid": 13448.56
+      },
+      {
+        "actual": 11099.88,
+        "simplePred": 18751.64,
+        "multiplePred": 11697.4,
+        "simpleResid": -7651.75,
+        "multipleResid": -597.52
+      },
+      {
+        "actual": 12488.4,
+        "simplePred": 18392.37,
+        "multiplePred": 14183.51,
+        "simpleResid": -5903.96,
+        "multipleResid": -1695.11
+      },
+      {
+        "actual": 22814.35,
+        "simplePred": 18679.78,
+        "multiplePred": 16733.49,
+        "simpleResid": 4134.56,
+        "multipleResid": 6080.86
+      },
+      {
+        "actual": 12152.24,
+        "simplePred": 18751.64,
+        "multiplePred": 11080.35,
+        "simpleResid": -6599.4,
+        "multipleResid": 1071.89
+      },
+      {
+        "actual": 16222.49,
+        "simplePred": 18480.19,
+        "multiplePred": 16960.51,
+        "simpleResid": -2257.7,
+        "multipleResid": -738.02
+      },
+      {
+        "actual": 7719.57,
+        "simplePred": 18775.59,
+        "multiplePred": 6693.38,
+        "simpleResid": -11056.02,
+        "multipleResid": 1026.19
+      },
+      {
+        "actual": 15674.62,
+        "simplePred": 18655.83,
+        "multiplePred": 15761.43,
+        "simpleResid": -2981.21,
+        "multipleResid": -86.81
+      },
+      {
+        "actual": 29149.53,
+        "simplePred": 18767.6,
+        "multiplePred": 27159.31,
+        "simpleResid": 10381.93,
+        "multipleResid": 1990.22
+      },
+      {
+        "actual": 32531.19,
+        "simplePred": 18759.62,
+        "multiplePred": 27051.71,
+        "simpleResid": 13771.57,
+        "multipleResid": 5479.48
+      },
+      {
+        "actual": 18130.93,
+        "simplePred": 18655.83,
+        "multiplePred": 17750.17,
+        "simpleResid": -524.9,
+        "multipleResid": 380.76
+      },
+      {
+        "actual": 25160.45,
+        "simplePred": 18552.04,
+        "multiplePred": 20134.9,
+        "simpleResid": 6608.41,
+        "multipleResid": 5025.55
+      },
+      {
+        "actual": 6626.12,
+        "simplePred": 18488.17,
+        "multiplePred": 6643.42,
+        "simpleResid": -11862.05,
+        "multipleResid": -17.3
+      },
+      {
+        "actual": 7164.45,
+        "simplePred": 18711.72,
+        "multiplePred": 7533.71,
+        "simpleResid": -11547.26,
+        "multipleResid": -369.25
+      },
+      {
+        "actual": 9179.83,
+        "simplePred": 18791.55,
+        "multiplePred": 6366.06,
+        "simpleResid": -9611.72,
+        "multipleResid": 2813.77
+      },
+      {
+        "actual": 7363.9,
+        "simplePred": 18727.68,
+        "multiplePred": 6874.89,
+        "simpleResid": -11363.78,
+        "multipleResid": 489.01
+      },
+      {
+        "actual": 4347.58,
+        "simplePred": 18791.55,
+        "multiplePred": 2416.0,
+        "simpleResid": -14443.97,
+        "multipleResid": 1931.58
+      },
+      {
+        "actual": 34407.39,
+        "simplePred": 18703.73,
+        "multiplePred": 41154.06,
+        "simpleResid": 15703.66,
+        "multipleResid": -6746.67
+      },
+      {
+        "actual": 11648.63,
+        "simplePred": 18735.67,
+        "multiplePred": 15588.6,
+        "simpleResid": -7087.04,
+        "multipleResid": -3939.97
+      },
+      {
+        "actual": 80996.77,
+        "simplePred": 18783.57,
+        "multiplePred": 70190.86,
+        "simpleResid": 62213.2,
+        "multipleResid": 10805.9
+      },
+      {
+        "actual": 73145.08,
+        "simplePred": 18591.96,
+        "multiplePred": 60567.04,
+        "simpleResid": 54553.12,
+        "multipleResid": 12578.04
+      },
+      {
+        "actual": 9975.19,
+        "simplePred": 18671.8,
+        "multiplePred": 15112.81,
+        "simpleResid": -8696.61,
+        "multipleResid": -5137.63
+      },
+      {
+        "actual": 25267.71,
+        "simplePred": 18775.59,
+        "multiplePred": 27912.42,
+        "simpleResid": 6492.13,
+        "multipleResid": -2644.7
+      },
+      {
+        "actual": 5499.78,
+        "simplePred": 18408.33,
+        "multiplePred": 3578.23,
+        "simpleResid": -12908.55,
+        "multipleResid": 1921.55
+      },
+      {
+        "actual": 36379.05,
+        "simplePred": 18536.07,
+        "multiplePred": 30791.43,
+        "simpleResid": 17842.97,
+        "multipleResid": 5587.61
+      },
+      {
+        "actual": 31566.44,
+        "simplePred": 18743.65,
+        "multiplePred": 38278.55,
+        "simpleResid": 12822.79,
+        "multipleResid": -6712.11
+      },
+      {
+        "actual": 15559.71,
+        "simplePred": 18663.81,
+        "multiplePred": 19980.61,
+        "simpleResid": -3104.1,
+        "multipleResid": -4420.89
+      },
+      {
+        "actual": 12190.19,
+        "simplePred": 18759.62,
+        "multiplePred": 15248.87,
+        "simpleResid": -6569.43,
+        "multipleResid": -3058.68
+      },
+      {
+        "actual": 12672.36,
+        "simplePred": 18775.59,
+        "multiplePred": 12488.78,
+        "simpleResid": -6103.23,
+        "multipleResid": 183.57
+      },
+      {
+        "actual": 15273.08,
+        "simplePred": 18791.55,
+        "multiplePred": 16773.99,
+        "simpleResid": -3518.47,
+        "multipleResid": -1500.91
+      },
+      {
+        "actual": 12642.83,
+        "simplePred": 18695.75,
+        "multiplePred": 17438.62,
+        "simpleResid": -6052.92,
+        "multipleResid": -4795.79
+      },
+      {
+        "actual": 23658.73,
+        "simplePred": 18711.72,
+        "multiplePred": 19425.46,
+        "simpleResid": 4947.01,
+        "multipleResid": 4233.27
+      },
+      {
+        "actual": 14051.35,
+        "simplePred": 18751.64,
+        "multiplePred": 11247.2,
+        "simpleResid": -4700.28,
+        "multipleResid": 2804.16
+      },
+      {
+        "actual": 13066.33,
+        "simplePred": 18520.11,
+        "multiplePred": 13062.43,
+        "simpleResid": -5453.78,
+        "multipleResid": 3.89
+      },
+      {
+        "actual": 22509.15,
+        "simplePred": 18727.68,
+        "multiplePred": 10883.83,
+        "simpleResid": 3781.47,
+        "multipleResid": 11625.32
+      },
+      {
+        "actual": 7680.93,
+        "simplePred": 18456.24,
+        "multiplePred": 9629.05,
+        "simpleResid": -10775.31,
+        "multipleResid": -1948.13
+      },
+      {
+        "actual": 38058.38,
+        "simplePred": 18783.57,
+        "multiplePred": 37245.32,
+        "simpleResid": 19274.81,
+        "multipleResid": 813.06
+      },
+      {
+        "actual": 6842.12,
+        "simplePred": 18623.89,
+        "multiplePred": 11571.93,
+        "simpleResid": -11781.77,
+        "multipleResid": -4729.81
+      },
+      {
+        "actual": 48139.77,
+        "simplePred": 17570.04,
+        "multiplePred": 43401.94,
+        "simpleResid": 30569.73,
+        "multipleResid": 4737.83
+      },
+      {
+        "actual": 8391.47,
+        "simplePred": 18735.67,
+        "multiplePred": 7459.68,
+        "simpleResid": -10344.19,
+        "multipleResid": 931.79
+      },
+      {
+        "actual": 23839.28,
+        "simplePred": 18512.12,
+        "multiplePred": 17863.71,
+        "simpleResid": 5327.15,
+        "multipleResid": 5975.57
+      },
+      {
+        "actual": 19475.5,
+        "simplePred": 18727.68,
+        "multiplePred": 18959.1,
+        "simpleResid": 747.82,
+        "multipleResid": 516.4
+      },
+      {
+        "actual": 5934.38,
+        "simplePred": 18575.99,
+        "multiplePred": 7029.53,
+        "simpleResid": -12641.61,
+        "multipleResid": -1095.15
+      },
+      {
+        "actual": 16248.0,
+        "simplePred": 18719.7,
+        "multiplePred": 16650.55,
+        "simpleResid": -2471.7,
+        "multipleResid": -402.55
+      },
+      {
+        "actual": 10550.45,
+        "simplePred": 18799.54,
+        "multiplePred": 8461.34,
+        "simpleResid": -8249.08,
+        "multipleResid": 2089.11
+      },
+      {
+        "actual": 13154.18,
+        "simplePred": 18799.54,
+        "multiplePred": 13886.59,
+        "simpleResid": -5645.36,
+        "multipleResid": -732.41
+      },
+      {
+        "actual": 47630.09,
+        "simplePred": 18799.54,
+        "multiplePred": 47128.73,
+        "simpleResid": 28830.55,
+        "multipleResid": 501.36
+      },
+      {
+        "actual": 7235.27,
+        "simplePred": 18799.54,
+        "multiplePred": 8281.12,
+        "simpleResid": -11564.27,
+        "multipleResid": -1045.84
+      },
+      {
+        "actual": 19257.48,
+        "simplePred": 18719.7,
+        "multiplePred": 16525.8,
+        "simpleResid": 537.78,
+        "multipleResid": 2731.68
+      },
+      {
+        "actual": 30840.42,
+        "simplePred": 18791.55,
+        "multiplePred": 38306.59,
+        "simpleResid": 12048.86,
+        "multipleResid": -7466.18
+      },
+      {
+        "actual": 29666.06,
+        "simplePred": 18607.93,
+        "multiplePred": 38110.1,
+        "simpleResid": 11058.13,
+        "multipleResid": -8444.04
+      },
+      {
+        "actual": 28022.47,
+        "simplePred": 18767.6,
+        "multiplePred": 29010.67,
+        "simpleResid": 9254.86,
+        "multipleResid": -988.2
+      },
+      {
+        "actual": 20759.16,
+        "simplePred": 18735.67,
+        "multiplePred": 15556.99,
+        "simpleResid": 2023.49,
+        "multipleResid": 5202.16
+      },
+      {
+        "actual": 36682.34,
+        "simplePred": 18464.22,
+        "multiplePred": 41896.02,
+        "simpleResid": 18218.12,
+        "multipleResid": -5213.68
+      },
+      {
+        "actual": 20067.75,
+        "simplePred": 18791.55,
+        "multiplePred": 30027.39,
+        "simpleResid": 1276.2,
+        "multipleResid": -9959.64
+      },
+      {
+        "actual": 10647.31,
+        "simplePred": 18416.32,
+        "multiplePred": 5915.77,
+        "simpleResid": -7769.01,
+        "multipleResid": 4731.54
+      },
+      {
+        "actual": 27926.5,
+        "simplePred": 18775.59,
+        "multiplePred": 39252.14,
+        "simpleResid": 9150.91,
+        "multipleResid": -11325.64
+      },
+      {
+        "actual": 6506.27,
+        "simplePred": 18799.54,
+        "multiplePred": 7298.77,
+        "simpleResid": -12293.27,
+        "multipleResid": -792.5
+      },
+      {
+        "actual": 11776.0,
+        "simplePred": 18440.27,
+        "multiplePred": 16808.17,
+        "simpleResid": -6664.27,
+        "multipleResid": -5032.17
+      },
+      {
+        "actual": 9386.93,
+        "simplePred": 18208.74,
+        "multiplePred": 10137.27,
+        "simpleResid": -8821.81,
+        "multipleResid": -750.34
+      },
+      {
+        "actual": 6852.22,
+        "simplePred": 18743.65,
+        "multiplePred": 4777.37,
+        "simpleResid": -11891.43,
+        "multipleResid": 2074.86
+      },
+      {
+        "actual": 6398.5,
+        "simplePred": 18504.14,
+        "multiplePred": 5157.97,
+        "simpleResid": -12105.64,
+        "multipleResid": 1240.53
+      },
+      {
+        "actual": 10100.29,
+        "simplePred": 18607.93,
+        "multiplePred": 15626.37,
+        "simpleResid": -8507.64,
+        "multipleResid": -5526.09
+      },
+      {
+        "actual": 28233.6,
+        "simplePred": 18727.68,
+        "multiplePred": 24910.36,
+        "simpleResid": 9505.92,
+        "multipleResid": 3323.24
+      },
+      {
+        "actual": 12873.16,
+        "simplePred": 18288.58,
+        "multiplePred": 12828.65,
+        "simpleResid": -5415.42,
+        "multipleResid": 44.51
+      },
+      {
+        "actual": 34889.47,
+        "simplePred": 18767.6,
+        "multiplePred": 43902.71,
+        "simpleResid": 16121.86,
+        "multipleResid": -9013.24
+      },
+      {
+        "actual": 13135.12,
+        "simplePred": 15869.49,
+        "multiplePred": 13122.0,
+        "simpleResid": -2734.37,
+        "multipleResid": 13.12
+      },
+      {
+        "actual": 13034.21,
+        "simplePred": 17601.97,
+        "multiplePred": 13072.52,
+        "simpleResid": -4567.76,
+        "multipleResid": -38.31
+      },
+      {
+        "actual": 31097.64,
+        "simplePred": 18799.54,
+        "multiplePred": 16885.37,
+        "simpleResid": 12298.1,
+        "multipleResid": 14212.26
+      },
+      {
+        "actual": 28298.36,
+        "simplePred": 18799.54,
+        "multiplePred": 27916.32,
+        "simpleResid": 9498.83,
+        "multipleResid": 382.05
+      },
+      {
+        "actual": 9507.85,
+        "simplePred": 18615.91,
+        "multiplePred": 10667.62,
+        "simpleResid": -9108.06,
+        "multipleResid": -1159.76
+      },
+      {
+        "actual": 19361.43,
+        "simplePred": 18775.59,
+        "multiplePred": 22996.93,
+        "simpleResid": 585.84,
+        "multipleResid": -3635.5
+      },
+      {
+        "actual": 12225.9,
+        "simplePred": 18384.38,
+        "multiplePred": 11297.58,
+        "simpleResid": -6158.48,
+        "multipleResid": 928.32
+      },
+      {
+        "actual": 9517.33,
+        "simplePred": 18575.99,
+        "multiplePred": 10694.4,
+        "simpleResid": -9058.66,
+        "multipleResid": -1177.06
+      },
+      {
+        "actual": 30552.55,
+        "simplePred": 18496.15,
+        "multiplePred": 25517.28,
+        "simpleResid": 12056.4,
+        "multipleResid": 5035.27
+      },
+      {
+        "actual": 6251.8,
+        "simplePred": 18767.6,
+        "multiplePred": 4013.62,
+        "simpleResid": -12515.8,
+        "multipleResid": 2238.18
+      },
+      {
+        "actual": 6913.41,
+        "simplePred": 18711.72,
+        "multiplePred": 6066.88,
+        "simpleResid": -11798.31,
+        "multipleResid": 846.53
+      },
+      {
+        "actual": 16705.75,
+        "simplePred": 18727.68,
+        "multiplePred": 13966.12,
+        "simpleResid": -2021.93,
+        "multipleResid": 2739.63
+      },
+      {
+        "actual": 10495.52,
+        "simplePred": 18488.17,
+        "multiplePred": 12110.33,
+        "simpleResid": -7992.65,
+        "multipleResid": -1614.81
+      },
+      {
+        "actual": 9571.0,
+        "simplePred": 18799.54,
+        "multiplePred": 8990.37,
+        "simpleResid": -9228.54,
+        "multipleResid": 580.63
+      },
+      {
+        "actual": 13516.73,
+        "simplePred": 18767.6,
+        "multiplePred": 15088.33,
+        "simpleResid": -5250.87,
+        "multipleResid": -1571.6
+      },
+      {
+        "actual": 28826.75,
+        "simplePred": 18791.55,
+        "multiplePred": 39352.43,
+        "simpleResid": 10035.2,
+        "multipleResid": -10525.68
+      },
+      {
+        "actual": 12847.2,
+        "simplePred": 18727.68,
+        "multiplePred": 15393.5,
+        "simpleResid": -5880.48,
+        "multipleResid": -2546.3
+      },
+      {
+        "actual": 7655.69,
+        "simplePred": 18783.57,
+        "multiplePred": 13316.61,
+        "simpleResid": -11127.88,
+        "multipleResid": -5660.92
+      },
+      {
+        "actual": 25072.69,
+        "simplePred": 18783.57,
+        "multiplePred": 17613.73,
+        "simpleResid": 6289.12,
+        "multipleResid": 7458.97
+      },
+      {
+        "actual": 17082.38,
+        "simplePred": 18575.99,
+        "multiplePred": 16999.17,
+        "simpleResid": -1493.61,
+        "multipleResid": 83.21
+      },
+      {
+        "actual": 14994.81,
+        "simplePred": 18081.0,
+        "multiplePred": 13561.35,
+        "simpleResid": -3086.19,
+        "multipleResid": 1433.46
+      },
+      {
+        "actual": 14771.95,
+        "simplePred": 18727.68,
+        "multiplePred": 16486.96,
+        "simpleResid": -3955.73,
+        "multipleResid": -1715.01
+      },
+      {
+        "actual": 7768.79,
+        "simplePred": 18775.59,
+        "multiplePred": 6950.82,
+        "simpleResid": -11006.8,
+        "multipleResid": 817.97
+      },
+      {
+        "actual": 18357.39,
+        "simplePred": 18743.65,
+        "multiplePred": 22777.34,
+        "simpleResid": -386.26,
+        "multipleResid": -4419.95
+      },
+      {
+        "actual": 10096.07,
+        "simplePred": 18775.59,
+        "multiplePred": 10153.25,
+        "simpleResid": -8679.52,
+        "multipleResid": -57.17
+      },
+      {
+        "actual": 19430.54,
+        "simplePred": 18663.81,
+        "multiplePred": 16720.4,
+        "simpleResid": 766.72,
+        "multipleResid": 2710.13
+      },
+      {
+        "actual": 5946.2,
+        "simplePred": 17873.42,
+        "multiplePred": 5285.36,
+        "simpleResid": -11927.22,
+        "multipleResid": 660.85
+      },
+      {
+        "actual": 22892.67,
+        "simplePred": 18791.55,
+        "multiplePred": 29431.66,
+        "simpleResid": 4101.11,
+        "multipleResid": -6538.99
+      },
+      {
+        "actual": 5978.55,
+        "simplePred": 18623.89,
+        "multiplePred": 9643.3,
+        "simpleResid": -12645.35,
+        "multipleResid": -3664.75
+      },
+      {
+        "actual": 24701.68,
+        "simplePred": 18583.98,
+        "multiplePred": 11951.38,
+        "simpleResid": 6117.71,
+        "multipleResid": 12750.31
+      },
+      {
+        "actual": 4963.25,
+        "simplePred": 18695.75,
+        "multiplePred": 4968.69,
+        "simpleResid": -13732.5,
+        "multipleResid": -5.44
+      },
+      {
+        "actual": 9124.76,
+        "simplePred": 18623.89,
+        "multiplePred": 10108.23,
+        "simpleResid": -9499.14,
+        "multipleResid": -983.47
+      },
+      {
+        "actual": 46878.88,
+        "simplePred": 18440.27,
+        "multiplePred": 44894.02,
+        "simpleResid": 28438.61,
+        "multipleResid": 1984.86
+      },
+      {
+        "actual": 17691.66,
+        "simplePred": 18655.83,
+        "multiplePred": 23352.29,
+        "simpleResid": -964.17,
+        "multipleResid": -5660.63
+      },
+      {
+        "actual": 21787.82,
+        "simplePred": 18751.64,
+        "multiplePred": 26005.77,
+        "simpleResid": 3036.19,
+        "multipleResid": -4217.94
+      },
+      {
+        "actual": 24702.82,
+        "simplePred": 18751.64,
+        "multiplePred": 24712.79,
+        "simpleResid": 5951.19,
+        "multipleResid": -9.97
+      },
+      {
+        "actual": 5563.93,
+        "simplePred": 18536.07,
+        "multiplePred": 7027.63,
+        "simpleResid": -12972.14,
+        "multipleResid": -1463.7
+      },
+      {
+        "actual": 55121.44,
+        "simplePred": 18743.65,
+        "multiplePred": 45095.42,
+        "simpleResid": 36377.79,
+        "multipleResid": 10026.03
+      },
+      {
+        "actual": 9899.76,
+        "simplePred": 18360.43,
+        "multiplePred": 9048.01,
+        "simpleResid": -8460.67,
+        "multipleResid": 851.74
+      },
+      {
+        "actual": 10979.08,
+        "simplePred": 18120.92,
+        "multiplePred": 15070.24,
+        "simpleResid": -7141.83,
+        "multipleResid": -4091.16
+      },
+      {
+        "actual": 33146.82,
+        "simplePred": 18711.72,
+        "multiplePred": 33742.47,
+        "simpleResid": 14435.1,
+        "multipleResid": -595.65
+      },
+      {
+        "actual": 56413.58,
+        "simplePred": 18695.75,
+        "multiplePred": 55491.86,
+        "simpleResid": 37717.83,
+        "multipleResid": 921.72
+      },
+      {
+        "actual": 27269.5,
+        "simplePred": 18424.3,
+        "multiplePred": 31389.94,
+        "simpleResid": 8845.2,
+        "multipleResid": -4120.44
+      },
+      {
+        "actual": 5290.2,
+        "simplePred": 18767.6,
+        "multiplePred": 5800.79,
+        "simpleResid": -13477.4,
+        "multipleResid": -510.59
+      },
+      {
+        "actual": 8635.25,
+        "simplePred": 18344.46,
+        "multiplePred": 8759.84,
+        "simpleResid": -9709.21,
+        "multipleResid": -124.59
+      },
+      {
+        "actual": 6155.46,
+        "simplePred": 18783.57,
+        "multiplePred": 5087.84,
+        "simpleResid": -12628.11,
+        "multipleResid": 1067.62
+      },
+      {
+        "actual": 7058.76,
+        "simplePred": 18751.64,
+        "multiplePred": 4863.66,
+        "simpleResid": -11692.87,
+        "multipleResid": 2195.11
+      },
+      {
+        "actual": 15618.3,
+        "simplePred": 18544.06,
+        "multiplePred": 22092.74,
+        "simpleResid": -2925.75,
+        "multipleResid": -6474.44
+      },
+      {
+        "actual": 82758.04,
+        "simplePred": 18703.73,
+        "multiplePred": 60507.23,
+        "simpleResid": 64054.31,
+        "multipleResid": 22250.81
+      },
+      {
+        "actual": 9714.11,
+        "simplePred": 18663.81,
+        "multiplePred": 15233.86,
+        "simpleResid": -8949.71,
+        "multipleResid": -5519.75
+      },
+      {
+        "actual": 16333.93,
+        "simplePred": 18775.59,
+        "multiplePred": 11174.56,
+        "simpleResid": -2441.66,
+        "multipleResid": 5159.37
+      },
+      {
+        "actual": 9538.0,
+        "simplePred": 18631.88,
+        "multiplePred": 8917.62,
+        "simpleResid": -9093.88,
+        "multipleResid": 620.38
+      },
+      {
+        "actual": 16450.13,
+        "simplePred": 18767.6,
+        "multiplePred": 16477.77,
+        "simpleResid": -2317.47,
+        "multipleResid": -27.64
+      },
+      {
+        "actual": 6745.4,
+        "simplePred": 18647.85,
+        "multiplePred": 6600.45,
+        "simpleResid": -11902.45,
+        "multipleResid": 144.95
+      },
+      {
+        "actual": 12626.81,
+        "simplePred": 18344.46,
+        "multiplePred": 17634.03,
+        "simpleResid": -5717.65,
+        "multipleResid": -5007.22
+      },
+      {
+        "actual": 10365.27,
+        "simplePred": 18711.72,
+        "multiplePred": 9903.32,
+        "simpleResid": -8346.44,
+        "multipleResid": 461.95
+      },
+      {
+        "actual": 9781.38,
+        "simplePred": 18783.57,
+        "multiplePred": 9156.02,
+        "simpleResid": -9002.19,
+        "multipleResid": 625.37
+      },
+      {
+        "actual": 13415.25,
+        "simplePred": 18791.55,
+        "multiplePred": 13960.87,
+        "simpleResid": -5376.3,
+        "multipleResid": -545.62
+      },
+      {
+        "actual": 12717.0,
+        "simplePred": 18775.59,
+        "multiplePred": 20266.46,
+        "simpleResid": -6058.59,
+        "multipleResid": -7549.46
+      },
+      {
+        "actual": 42331.5,
+        "simplePred": 18727.68,
+        "multiplePred": 45222.68,
+        "simpleResid": 23603.82,
+        "multipleResid": -2891.18
+      },
+      {
+        "actual": 5483.22,
+        "simplePred": 18671.8,
+        "multiplePred": 6019.73,
+        "simpleResid": -13188.58,
+        "multipleResid": -536.51
+      },
+      {
+        "actual": 6029.69,
+        "simplePred": 18783.57,
+        "multiplePred": 3522.67,
+        "simpleResid": -12753.88,
+        "multipleResid": 2507.02
+      },
+      {
+        "actual": 10475.5,
+        "simplePred": 18791.55,
+        "multiplePred": 12542.89,
+        "simpleResid": -8316.05,
+        "multipleResid": -2067.39
+      },
+      {
+        "actual": 6220.54,
+        "simplePred": 18663.81,
+        "multiplePred": 8511.47,
+        "simpleResid": -12443.28,
+        "multipleResid": -2290.93
+      },
+      {
+        "actual": 7929.07,
+        "simplePred": 18775.59,
+        "multiplePred": 12203.59,
+        "simpleResid": -10846.52,
+        "multipleResid": -4274.52
+      },
+      {
+        "actual": 45437.62,
+        "simplePred": 18695.75,
+        "multiplePred": 47074.53,
+        "simpleResid": 26741.88,
+        "multipleResid": -1636.9
+      },
+      {
+        "actual": 15325.79,
+        "simplePred": 18544.06,
+        "multiplePred": 8432.32,
+        "simpleResid": -3218.27,
+        "multipleResid": 6893.47
+      },
+      {
+        "actual": 25188.06,
+        "simplePred": 18232.69,
+        "multiplePred": 26414.59,
+        "simpleResid": 6955.37,
+        "multipleResid": -1226.52
+      },
+      {
+        "actual": 21332.33,
+        "simplePred": 18743.65,
+        "multiplePred": 21060.27,
+        "simpleResid": 2588.68,
+        "multipleResid": 272.06
+      },
+      {
+        "actual": 8735.64,
+        "simplePred": 18775.59,
+        "multiplePred": 9595.68,
+        "simpleResid": -10039.94,
+        "multipleResid": -860.03
+      },
+      {
+        "actual": 23143.42,
+        "simplePred": 18791.55,
+        "multiplePred": 18337.12,
+        "simpleResid": 4351.86,
+        "multipleResid": 4806.29
+      },
+      {
+        "actual": 6258.83,
+        "simplePred": 18695.75,
+        "multiplePred": 3926.3,
+        "simpleResid": -12436.92,
+        "multipleResid": 2332.53
+      },
+      {
+        "actual": 18191.24,
+        "simplePred": 18719.7,
+        "multiplePred": 17862.45,
+        "simpleResid": -528.46,
+        "multipleResid": 328.79
+      },
+      {
+        "actual": 7506.3,
+        "simplePred": 18703.73,
+        "multiplePred": 7650.76,
+        "simpleResid": -11197.43,
+        "multipleResid": -144.46
+      },
+      {
+        "actual": 22102.59,
+        "simplePred": 18671.8,
+        "multiplePred": 12270.55,
+        "simpleResid": 3430.8,
+        "multipleResid": 9832.04
+      },
+      {
+        "actual": 32803.0,
+        "simplePred": 18663.81,
+        "multiplePred": 31225.18,
+        "simpleResid": 14139.19,
+        "multipleResid": 1577.82
+      },
+      {
+        "actual": 15097.89,
+        "simplePred": 18184.79,
+        "multiplePred": 13225.13,
+        "simpleResid": -3086.9,
+        "multipleResid": 1872.76
+      },
+      {
+        "actual": 10867.42,
+        "simplePred": 18184.79,
+        "multiplePred": 10676.77,
+        "simpleResid": -7317.37,
+        "multipleResid": 190.65
+      },
+      {
+        "actual": 15170.74,
+        "simplePred": 18735.67,
+        "multiplePred": 20601.8,
+        "simpleResid": -3564.93,
+        "multipleResid": -5431.06
+      },
+      {
+        "actual": 8422.91,
+        "simplePred": 18799.54,
+        "multiplePred": 12163.27,
+        "simpleResid": -10376.63,
+        "multipleResid": -3740.36
+      },
+      {
+        "actual": 10102.38,
+        "simplePred": 18783.57,
+        "multiplePred": 14121.91,
+        "simpleResid": -8681.19,
+        "multipleResid": -4019.53
+      },
+      {
+        "actual": 13308.18,
+        "simplePred": 17849.47,
+        "multiplePred": 12310.55,
+        "simpleResid": -4541.29,
+        "multipleResid": 997.63
+      },
+      {
+        "actual": 9115.69,
+        "simplePred": 17378.43,
+        "multiplePred": 9315.97,
+        "simpleResid": -8262.73,
+        "multipleResid": -200.27
+      },
+      {
+        "actual": 7568.84,
+        "simplePred": 18392.37,
+        "multiplePred": 7396.22,
+        "simpleResid": -10823.53,
+        "multipleResid": 172.62
+      },
+      {
+        "actual": 12518.26,
+        "simplePred": 18639.86,
+        "multiplePred": 11057.34,
+        "simpleResid": -6121.6,
+        "multipleResid": 1460.92
+      },
+      {
+        "actual": 12136.5,
+        "simplePred": 18727.68,
+        "multiplePred": 14915.96,
+        "simpleResid": -6591.18,
+        "multipleResid": -2779.46
+      },
+      {
+        "actual": 20915.36,
+        "simplePred": 18711.72,
+        "multiplePred": 17636.78,
+        "simpleResid": 2203.65,
+        "multipleResid": 3278.58
+      },
+      {
+        "actual": 25185.65,
+        "simplePred": 17953.26,
+        "multiplePred": 13828.97,
+        "simpleResid": 7232.39,
+        "multipleResid": 11356.68
+      },
+      {
+        "actual": 13450.78,
+        "simplePred": 18631.88,
+        "multiplePred": 11252.34,
+        "simpleResid": -5181.1,
+        "multipleResid": 2198.44
+      },
+      {
+        "actual": 15558.85,
+        "simplePred": 18783.57,
+        "multiplePred": 14411.02,
+        "simpleResid": -3224.72,
+        "multipleResid": 1147.83
+      },
+      {
+        "actual": 24002.45,
+        "simplePred": 18799.54,
+        "multiplePred": 27290.95,
+        "simpleResid": 5202.92,
+        "multipleResid": -3288.49
+      },
+      {
+        "actual": 10051.08,
+        "simplePred": 18791.55,
+        "multiplePred": 6739.23,
+        "simpleResid": -8740.47,
+        "multipleResid": 3311.85
+      },
+      {
+        "actual": 20960.79,
+        "simplePred": 18552.04,
+        "multiplePred": 22857.47,
+        "simpleResid": 2408.74,
+        "multipleResid": -1896.69
+      },
+      {
+        "actual": 5796.08,
+        "simplePred": 18695.75,
+        "multiplePred": 4808.89,
+        "simpleResid": -12899.67,
+        "multipleResid": 987.2
+      },
+      {
+        "actual": 45340.75,
+        "simplePred": 18791.55,
+        "multiplePred": 39941.58,
+        "simpleResid": 26549.2,
+        "multipleResid": 5399.17
+      },
+      {
+        "actual": 12885.32,
+        "simplePred": 18735.67,
+        "multiplePred": 11099.98,
+        "simpleResid": -5850.35,
+        "multipleResid": 1785.34
+      },
+      {
+        "actual": 25004.58,
+        "simplePred": 18528.09,
+        "multiplePred": 19161.77,
+        "simpleResid": 6476.49,
+        "multipleResid": 5842.81
+      },
+      {
+        "actual": 26968.6,
+        "simplePred": 18767.6,
+        "multiplePred": 32092.83,
+        "simpleResid": 8201.0,
+        "multipleResid": -5124.23
+      },
+      {
+        "actual": 14632.25,
+        "simplePred": 18759.62,
+        "multiplePred": 16062.03,
+        "simpleResid": -4127.37,
+        "multipleResid": -1429.78
+      },
+      {
+        "actual": 11994.21,
+        "simplePred": 18775.59,
+        "multiplePred": 15596.47,
+        "simpleResid": -6781.37,
+        "multipleResid": -3602.26
+      },
+      {
+        "actual": 5896.04,
+        "simplePred": 18703.73,
+        "multiplePred": 8381.18,
+        "simpleResid": -12807.69,
+        "multipleResid": -2485.14
+      },
+      {
+        "actual": 10275.75,
+        "simplePred": 18759.62,
+        "multiplePred": 15353.27,
+        "simpleResid": -8483.87,
+        "multipleResid": -5077.52
+      },
+      {
+        "actual": 36958.87,
+        "simplePred": 18767.6,
+        "multiplePred": 39422.21,
+        "simpleResid": 18191.26,
+        "multipleResid": -2463.34
+      },
+      {
+        "actual": 31707.06,
+        "simplePred": 18759.62,
+        "multiplePred": 39678.84,
+        "simpleResid": 12947.44,
+        "multipleResid": -7971.78
+      },
+      {
+        "actual": 7703.06,
+        "simplePred": 18759.62,
+        "multiplePred": 6075.87,
+        "simpleResid": -11056.56,
+        "multipleResid": 1627.19
+      },
+      {
+        "actual": 36009.81,
+        "simplePred": 18376.4,
+        "multiplePred": 42619.07,
+        "simpleResid": 17633.41,
+        "multipleResid": -6609.26
+      },
+      {
+        "actual": 15947.38,
+        "simplePred": 18759.62,
+        "multiplePred": 15781.94,
+        "simpleResid": -2812.24,
+        "multipleResid": 165.44
+      },
+      {
+        "actual": 9071.33,
+        "simplePred": 18767.6,
+        "multiplePred": 9420.6,
+        "simpleResid": -9696.27,
+        "multipleResid": -349.27
+      },
+      {
+        "actual": 12039.55,
+        "simplePred": 18799.54,
+        "multiplePred": 12880.99,
+        "simpleResid": -6759.99,
+        "multipleResid": -841.44
+      },
+      {
+        "actual": 17156.79,
+        "simplePred": 18775.59,
+        "multiplePred": 15813.06,
+        "simpleResid": -1618.8,
+        "multipleResid": 1343.73
+      },
+      {
+        "actual": 15948.54,
+        "simplePred": 18783.57,
+        "multiplePred": 13739.88,
+        "simpleResid": -2835.03,
+        "multipleResid": 2208.66
+      },
+      {
+        "actual": 14889.12,
+        "simplePred": 18759.62,
+        "multiplePred": 13260.06,
+        "simpleResid": -3870.49,
+        "multipleResid": 1629.07
+      },
+      {
+        "actual": 11337.14,
+        "simplePred": 18280.59,
+        "multiplePred": 15438.93,
+        "simpleResid": -6943.45,
+        "multipleResid": -4101.79
+      },
+      {
+        "actual": 15938.84,
+        "simplePred": 18528.09,
+        "multiplePred": 17031.57,
+        "simpleResid": -2589.24,
+        "multipleResid": -1092.73
+      },
+      {
+        "actual": 14938.17,
+        "simplePred": 18655.83,
+        "multiplePred": 20860.14,
+        "simpleResid": -3717.66,
+        "multipleResid": -5921.97
+      },
+      {
+        "actual": 13705.29,
+        "simplePred": 18775.59,
+        "multiplePred": 12035.74,
+        "simpleResid": -5070.3,
+        "multipleResid": 1669.55
+      },
+      {
+        "actual": 5209.89,
+        "simplePred": 18528.09,
+        "multiplePred": 5122.38,
+        "simpleResid": -13318.2,
+        "multipleResid": 87.51
+      },
+      {
+        "actual": 30943.62,
+        "simplePred": 18568.01,
+        "multiplePred": 16239.56,
+        "simpleResid": 12375.62,
+        "multipleResid": 14704.07
+      },
+      {
+        "actual": 26469.8,
+        "simplePred": 18767.6,
+        "multiplePred": 11516.15,
+        "simpleResid": 7702.2,
+        "multipleResid": 14953.65
+      },
+      {
+        "actual": 18648.84,
+        "simplePred": 18735.67,
+        "multiplePred": 17180.1,
+        "simpleResid": -86.83,
+        "multipleResid": 1468.74
+      },
+      {
+        "actual": 5874.14,
+        "simplePred": 18719.7,
+        "multiplePred": 3961.87,
+        "simpleResid": -12845.56,
+        "multipleResid": 1912.27
+      },
+      {
+        "actual": 6424.19,
+        "simplePred": 18671.8,
+        "multiplePred": 5822.43,
+        "simpleResid": -12247.61,
+        "multipleResid": 601.76
+      },
+      {
+        "actual": 13966.26,
+        "simplePred": 18735.67,
+        "multiplePred": 16741.52,
+        "simpleResid": -4769.4,
+        "multipleResid": -2775.26
+      },
+      {
+        "actual": 7726.42,
+        "simplePred": 18623.89,
+        "multiplePred": 6621.89,
+        "simpleResid": -10897.47,
+        "multipleResid": 1104.53
+      },
+      {
+        "actual": 150551.85,
+        "simplePred": 18727.68,
+        "multiplePred": 27134.47,
+        "simpleResid": 131824.17,
+        "multipleResid": 123417.38
+      },
+      {
+        "actual": 36177.31,
+        "simplePred": 18783.57,
+        "multiplePred": 38589.88,
+        "simpleResid": 17393.74,
+        "multipleResid": -2412.57
+      },
+      {
+        "actual": 15132.17,
+        "simplePred": 18464.22,
+        "multiplePred": 14068.9,
+        "simpleResid": -3332.05,
+        "multipleResid": 1063.27
+      },
+      {
+        "actual": 32554.42,
+        "simplePred": 18791.55,
+        "multiplePred": 32727.95,
+        "simpleResid": 13762.86,
+        "multipleResid": -173.53
+      },
+      {
+        "actual": 15585.67,
+        "simplePred": 18623.89,
+        "multiplePred": 17928.68,
+        "simpleResid": -3038.23,
+        "multipleResid": -2343.01
+      },
+      {
+        "actual": 83260.0,
+        "simplePred": 18416.32,
+        "multiplePred": 65335.03,
+        "simpleResid": 64843.68,
+        "multipleResid": 17924.97
+      },
+      {
+        "actual": 18815.64,
+        "simplePred": 18464.22,
+        "multiplePred": 20732.7,
+        "simpleResid": 351.42,
+        "multipleResid": -1917.06
+      },
+      {
+        "actual": 7381.18,
+        "simplePred": 18799.54,
+        "multiplePred": 7185.57,
+        "simpleResid": -11418.36,
+        "multipleResid": 195.61
+      },
+      {
+        "actual": 6940.44,
+        "simplePred": 18759.62,
+        "multiplePred": 5937.42,
+        "simpleResid": -11819.18,
+        "multipleResid": 1003.02
+      },
+      {
+        "actual": 18726.03,
+        "simplePred": 18647.85,
+        "multiplePred": 16017.3,
+        "simpleResid": 78.19,
+        "multipleResid": 2708.73
+      },
+      {
+        "actual": 19404.75,
+        "simplePred": 18791.55,
+        "multiplePred": 23136.71,
+        "simpleResid": 613.2,
+        "multipleResid": -3731.96
+      },
+      {
+        "actual": 21404.8,
+        "simplePred": 18448.25,
+        "multiplePred": 14430.89,
+        "simpleResid": 2956.55,
+        "multipleResid": 6973.91
+      },
+      {
+        "actual": 27365.32,
+        "simplePred": 18560.02,
+        "multiplePred": 25908.6,
+        "simpleResid": 8805.29,
+        "multipleResid": 1456.72
+      },
+      {
+        "actual": 8302.59,
+        "simplePred": 18336.48,
+        "multiplePred": 9494.96,
+        "simpleResid": -10033.88,
+        "multipleResid": -1192.36
+      },
+      {
+        "actual": 15229.38,
+        "simplePred": 18679.78,
+        "multiplePred": 18164.26,
+        "simpleResid": -3450.4,
+        "multipleResid": -2934.88
+      },
+      {
+        "actual": 6036.57,
+        "simplePred": 18663.81,
+        "multiplePred": 6053.14,
+        "simpleResid": -12627.24,
+        "multipleResid": -16.57
+      },
+      {
+        "actual": 8092.44,
+        "simplePred": 18384.38,
+        "multiplePred": 5372.21,
+        "simpleResid": -10291.94,
+        "multipleResid": 2720.23
+      },
+      {
+        "actual": 21388.38,
+        "simplePred": 18783.57,
+        "multiplePred": 16045.31,
+        "simpleResid": 2604.81,
+        "multipleResid": 5343.07
+      },
+      {
+        "actual": 16107.64,
+        "simplePred": 18687.76,
+        "multiplePred": 15846.77,
+        "simpleResid": -2580.12,
+        "multipleResid": 260.87
+      },
+      {
+        "actual": 20898.96,
+        "simplePred": 18703.73,
+        "multiplePred": 22716.54,
+        "simpleResid": 2195.22,
+        "multipleResid": -1817.59
+      },
+      {
+        "actual": 8396.43,
+        "simplePred": 18775.59,
+        "multiplePred": 11933.88,
+        "simpleResid": -10379.16,
+        "multipleResid": -3537.45
+      },
+      {
+        "actual": 20939.53,
+        "simplePred": 18735.67,
+        "multiplePred": 21656.43,
+        "simpleResid": 2203.86,
+        "multipleResid": -716.9
+      },
+      {
+        "actual": 13602.38,
+        "simplePred": 18783.57,
+        "multiplePred": 14109.89,
+        "simpleResid": -5181.19,
+        "multipleResid": -507.5
+      },
+      {
+        "actual": 10928.17,
+        "simplePred": 18791.55,
+        "multiplePred": 10070.62,
+        "simpleResid": -7863.39,
+        "multipleResid": 857.54
+      },
+      {
+        "actual": 29263.74,
+        "simplePred": 18703.73,
+        "multiplePred": 33080.76,
+        "simpleResid": 10560.01,
+        "multipleResid": -3817.02
+      },
+      {
+        "actual": 13280.6,
+        "simplePred": 18767.6,
+        "multiplePred": 13523.67,
+        "simpleResid": -5487.0,
+        "multipleResid": -243.07
+      },
+      {
+        "actual": 29275.38,
+        "simplePred": 18783.57,
+        "multiplePred": 23197.12,
+        "simpleResid": 10491.81,
+        "multipleResid": 6078.26
+      },
+      {
+        "actual": 13113.13,
+        "simplePred": 18464.22,
+        "multiplePred": 14284.83,
+        "simpleResid": -5351.09,
+        "multipleResid": -1171.7
+      },
+      {
+        "actual": 9849.08,
+        "simplePred": 18583.98,
+        "multiplePred": 7250.89,
+        "simpleResid": -8734.9,
+        "multipleResid": 2598.19
+      },
+      {
+        "actual": 4533.24,
+        "simplePred": 18560.02,
+        "multiplePred": 3101.92,
+        "simpleResid": -14026.78,
+        "multipleResid": 1431.32
+      },
+      {
+        "actual": 9198.86,
+        "simplePred": 18208.74,
+        "multiplePred": 11018.71,
+        "simpleResid": -9009.88,
+        "multipleResid": -1819.85
+      },
+      {
+        "actual": 16263.33,
+        "simplePred": 18767.6,
+        "multiplePred": 19638.89,
+        "simpleResid": -2504.27,
+        "multipleResid": -3375.56
+      },
+      {
+        "actual": 38858.81,
+        "simplePred": 18719.7,
+        "multiplePred": 46043.27,
+        "simpleResid": 20139.11,
+        "multipleResid": -7184.47
+      },
+      {
+        "actual": 7017.17,
+        "simplePred": 18791.55,
+        "multiplePred": 5143.44,
+        "simpleResid": -11774.39,
+        "multipleResid": 1873.72
+      },
+      {
+        "actual": 32574.38,
+        "simplePred": 18719.7,
+        "multiplePred": 18723.01,
+        "simpleResid": 13854.68,
+        "multipleResid": 13851.37
+      },
+      {
+        "actual": 18363.19,
+        "simplePred": 18759.62,
+        "multiplePred": 17487.67,
+        "simpleResid": -396.43,
+        "multipleResid": 875.52
+      },
+      {
+        "actual": 16308.86,
+        "simplePred": 18416.32,
+        "multiplePred": 16562.79,
+        "simpleResid": -2107.45,
+        "multipleResid": -253.93
+      },
+      {
+        "actual": 15347.45,
+        "simplePred": 18799.54,
+        "multiplePred": 17694.59,
+        "simpleResid": -3452.08,
+        "multipleResid": -2347.14
+      },
+      {
+        "actual": 7491.64,
+        "simplePred": 18623.89,
+        "multiplePred": 5524.23,
+        "simpleResid": -11132.26,
+        "multipleResid": 1967.41
+      },
+      {
+        "actual": 40035.74,
+        "simplePred": 18671.8,
+        "multiplePred": 41580.74,
+        "simpleResid": 21363.94,
+        "multipleResid": -1545.0
+      },
+      {
+        "actual": 15593.29,
+        "simplePred": 18496.15,
+        "multiplePred": 13374.17,
+        "simpleResid": -2902.87,
+        "multipleResid": 2219.12
+      },
+      {
+        "actual": 7292.18,
+        "simplePred": 18799.54,
+        "multiplePred": 7915.16,
+        "simpleResid": -11507.36,
+        "multipleResid": -622.98
+      },
+      {
+        "actual": 8547.96,
+        "simplePred": 18464.22,
+        "multiplePred": 8730.55,
+        "simpleResid": -9916.26,
+        "multipleResid": -182.59
+      },
+      {
+        "actual": 7096.77,
+        "simplePred": 18025.11,
+        "multiplePred": 5939.27,
+        "simpleResid": -10928.34,
+        "multipleResid": 1157.5
+      },
+      {
+        "actual": 21712.82,
+        "simplePred": 18528.09,
+        "multiplePred": 15080.73,
+        "simpleResid": 3184.73,
+        "multipleResid": 6632.1
+      },
+      {
+        "actual": 12478.0,
+        "simplePred": 18775.59,
+        "multiplePred": 7584.32,
+        "simpleResid": -6297.59,
+        "multipleResid": 4893.68
+      },
+      {
+        "actual": 11022.88,
+        "simplePred": 18695.75,
+        "multiplePred": 9814.9,
+        "simpleResid": -7672.87,
+        "multipleResid": 1207.97
+      },
+      {
+        "actual": 47846.5,
+        "simplePred": 18759.62,
+        "multiplePred": 42031.69,
+        "simpleResid": 29086.88,
+        "multipleResid": 5814.81
+      },
+      {
+        "actual": 28771.45,
+        "simplePred": 18799.54,
+        "multiplePred": 39023.42,
+        "simpleResid": 9971.92,
+        "multipleResid": -10251.97
+      },
+      {
+        "actual": 18973.75,
+        "simplePred": 18791.55,
+        "multiplePred": 23844.97,
+        "simpleResid": 182.2,
+        "multipleResid": -4871.22
+      },
+      {
+        "actual": 15766.08,
+        "simplePred": 18791.55,
+        "multiplePred": 24259.8,
+        "simpleResid": -3025.47,
+        "multipleResid": -8493.72
+      },
+      {
+        "actual": 313707.95,
+        "simplePred": 18568.01,
+        "multiplePred": 220708.26,
+        "simpleResid": 295139.94,
+        "multipleResid": 92999.69
+      },
+      {
+        "actual": 20325.7,
+        "simplePred": 18727.68,
+        "multiplePred": 28002.71,
+        "simpleResid": 1598.02,
+        "multipleResid": -7677.01
+      },
+      {
+        "actual": 9343.29,
+        "simplePred": 18775.59,
+        "multiplePred": 6162.89,
+        "simpleResid": -9432.3,
+        "multipleResid": 3180.4
+      },
+      {
+        "actual": 22923.91,
+        "simplePred": 18799.54,
+        "multiplePred": 21592.65,
+        "simpleResid": 4124.37,
+        "multipleResid": 1331.26
+      },
+      {
+        "actual": 6293.86,
+        "simplePred": 18296.56,
+        "multiplePred": 5838.48,
+        "simpleResid": -12002.7,
+        "multipleResid": 455.38
+      },
+      {
+        "actual": 6874.15,
+        "simplePred": 18671.8,
+        "multiplePred": 8115.12,
+        "simpleResid": -11797.65,
+        "multipleResid": -1240.97
+      },
+      {
+        "actual": 10746.6,
+        "simplePred": 18767.6,
+        "multiplePred": 13724.76,
+        "simpleResid": -8021.0,
+        "multipleResid": -2978.16
+      },
+      {
+        "actual": 41194.91,
+        "simplePred": 18799.54,
+        "multiplePred": 38480.08,
+        "simpleResid": 22395.37,
+        "multipleResid": 2714.83
+      },
+      {
+        "actual": 7497.59,
+        "simplePred": 18496.15,
+        "multiplePred": 4300.64,
+        "simpleResid": -10998.56,
+        "multipleResid": 3196.96
+      },
+      {
+        "actual": 6265.79,
+        "simplePred": 18735.67,
+        "multiplePred": 5554.02,
+        "simpleResid": -12469.88,
+        "multipleResid": 711.77
+      },
+      {
+        "actual": 23612.35,
+        "simplePred": 18703.73,
+        "multiplePred": 26420.08,
+        "simpleResid": 4908.62,
+        "multipleResid": -2807.73
+      },
+      {
+        "actual": 18886.58,
+        "simplePred": 18695.75,
+        "multiplePred": 16244.8,
+        "simpleResid": 190.83,
+        "multipleResid": 2641.78
+      },
+      {
+        "actual": 17809.21,
+        "simplePred": 18655.83,
+        "multiplePred": 14260.95,
+        "simpleResid": -846.62,
+        "multipleResid": 3548.26
+      },
+      {
+        "actual": 11398.6,
+        "simplePred": 18448.25,
+        "multiplePred": 12265.63,
+        "simpleResid": -7049.65,
+        "multipleResid": -867.03
+      },
+      {
+        "actual": 23422.93,
+        "simplePred": 18775.59,
+        "multiplePred": 23058.32,
+        "simpleResid": 4647.34,
+        "multipleResid": 364.61
+      },
+      {
+        "actual": 21610.14,
+        "simplePred": 18719.7,
+        "multiplePred": 19396.99,
+        "simpleResid": 2890.44,
+        "multipleResid": 2213.16
+      },
+      {
+        "actual": 11591.08,
+        "simplePred": 18783.57,
+        "multiplePred": 12606.27,
+        "simpleResid": -7192.49,
+        "multipleResid": -1015.19
+      },
+      {
+        "actual": 16288.12,
+        "simplePred": 18687.76,
+        "multiplePred": 11807.65,
+        "simpleResid": -2399.64,
+        "multipleResid": 4480.47
+      },
+      {
+        "actual": 8229.0,
+        "simplePred": 18679.78,
+        "multiplePred": 8394.9,
+        "simpleResid": -10450.78,
+        "multipleResid": -165.9
+      },
+      {
+        "actual": 12566.2,
+        "simplePred": 18767.6,
+        "multiplePred": 9840.23,
+        "simpleResid": -6201.4,
+        "multipleResid": 2725.97
+      },
+      {
+        "actual": 9848.24,
+        "simplePred": 18615.91,
+        "multiplePred": 7154.1,
+        "simpleResid": -8767.68,
+        "multipleResid": 2694.13
+      },
+      {
+        "actual": 26299.24,
+        "simplePred": 18480.19,
+        "multiplePred": 13131.91,
+        "simpleResid": 7819.05,
+        "multipleResid": 13167.32
+      },
+      {
+        "actual": 13069.82,
+        "simplePred": 18799.54,
+        "multiplePred": 14077.7,
+        "simpleResid": -5729.72,
+        "multipleResid": -1007.88
+      },
+      {
+        "actual": 6694.47,
+        "simplePred": 18767.6,
+        "multiplePred": 4186.23,
+        "simpleResid": -12073.14,
+        "multipleResid": 2508.23
+      },
+      {
+        "actual": 9163.32,
+        "simplePred": 18615.91,
+        "multiplePred": 9884.73,
+        "simpleResid": -9452.59,
+        "multipleResid": -721.4
+      },
+      {
+        "actual": 16767.0,
+        "simplePred": 18799.54,
+        "multiplePred": 19662.66,
+        "simpleResid": -2032.54,
+        "multipleResid": -2895.66
+      },
+      {
+        "actual": 8475.73,
+        "simplePred": 18679.78,
+        "multiplePred": 6790.32,
+        "simpleResid": -10204.05,
+        "multipleResid": 1685.41
+      },
+      {
+        "actual": 24350.86,
+        "simplePred": 18775.59,
+        "multiplePred": 22540.97,
+        "simpleResid": 5575.27,
+        "multipleResid": 1809.88
+      },
+      {
+        "actual": 10965.79,
+        "simplePred": 18775.59,
+        "multiplePred": 14375.08,
+        "simpleResid": -7809.8,
+        "multipleResid": -3409.3
+      },
+      {
+        "actual": 20412.92,
+        "simplePred": 18791.55,
+        "multiplePred": 12911.96,
+        "simpleResid": 1621.36,
+        "multipleResid": 7500.96
+      },
+      {
+        "actual": 7753.32,
+        "simplePred": 18687.76,
+        "multiplePred": 13367.88,
+        "simpleResid": -10934.44,
+        "multipleResid": -5614.56
+      },
+      {
+        "actual": 16867.27,
+        "simplePred": 18799.54,
+        "multiplePred": 20459.34,
+        "simpleResid": -1932.27,
+        "multipleResid": -3592.07
+      },
+      {
+        "actual": 17631.69,
+        "simplePred": 18783.57,
+        "multiplePred": 21189.05,
+        "simpleResid": -1151.88,
+        "multipleResid": -3557.36
+      },
+      {
+        "actual": 5836.06,
+        "simplePred": 18615.91,
+        "multiplePred": 5604.22,
+        "simpleResid": -12779.85,
+        "multipleResid": 231.84
+      },
+      {
+        "actual": 6930.59,
+        "simplePred": 18520.11,
+        "multiplePred": 5718.85,
+        "simpleResid": -11589.52,
+        "multipleResid": 1211.73
+      },
+      {
+        "actual": 8846.73,
+        "simplePred": 17777.61,
+        "multiplePred": 8223.48,
+        "simpleResid": -8930.88,
+        "multipleResid": 623.25
+      },
+      {
+        "actual": 5458.0,
+        "simplePred": 18775.59,
+        "multiplePred": 5530.25,
+        "simpleResid": -13317.59,
+        "multipleResid": -72.25
+      },
+      {
+        "actual": 7020.13,
+        "simplePred": 18647.85,
+        "multiplePred": 6536.66,
+        "simpleResid": -11627.71,
+        "multipleResid": 483.47
+      },
+      {
+        "actual": 29489.0,
+        "simplePred": 18799.54,
+        "multiplePred": 34994.79,
+        "simpleResid": 10689.46,
+        "multipleResid": -5505.79
+      },
+      {
+        "actual": 14690.5,
+        "simplePred": 18775.59,
+        "multiplePred": 15499.22,
+        "simpleResid": -4085.09,
+        "multipleResid": -808.72
+      },
+      {
+        "actual": 10784.81,
+        "simplePred": 18639.86,
+        "multiplePred": 7218.04,
+        "simpleResid": -7855.06,
+        "multipleResid": 3566.76
+      },
+      {
+        "actual": 35102.36,
+        "simplePred": 18152.85,
+        "multiplePred": 40001.92,
+        "simpleResid": 16949.51,
+        "multipleResid": -4899.56
+      },
+      {
+        "actual": 10391.22,
+        "simplePred": 18743.65,
+        "multiplePred": 17518.62,
+        "simpleResid": -8352.43,
+        "multipleResid": -7127.39
+      },
+      {
+        "actual": 14761.85,
+        "simplePred": 18464.22,
+        "multiplePred": 14406.87,
+        "simpleResid": -3702.37,
+        "multipleResid": 354.98
+      },
+      {
+        "actual": 8692.21,
+        "simplePred": 18775.59,
+        "multiplePred": 12443.83,
+        "simpleResid": -10083.37,
+        "multipleResid": -3751.62
+      },
+      {
+        "actual": 34172.65,
+        "simplePred": 18727.68,
+        "multiplePred": 44922.05,
+        "simpleResid": 15444.97,
+        "multipleResid": -10749.4
+      },
+      {
+        "actual": 13659.05,
+        "simplePred": 18735.67,
+        "multiplePred": 16461.31,
+        "simpleResid": -5076.61,
+        "multipleResid": -2802.25
+      },
+      {
+        "actual": 16854.71,
+        "simplePred": 18775.59,
+        "multiplePred": 17273.81,
+        "simpleResid": -1920.87,
+        "multipleResid": -419.1
+      },
+      {
+        "actual": 21457.15,
+        "simplePred": 18679.78,
+        "multiplePred": 16208.41,
+        "simpleResid": 2777.37,
+        "multipleResid": 5248.74
+      },
+      {
+        "actual": 23949.07,
+        "simplePred": 18767.6,
+        "multiplePred": 13083.77,
+        "simpleResid": 5181.46,
+        "multipleResid": 10865.29
+      },
+      {
+        "actual": 12203.49,
+        "simplePred": 18400.35,
+        "multiplePred": 9848.49,
+        "simpleResid": -6196.86,
+        "multipleResid": 2355.0
+      },
+      {
+        "actual": 8852.56,
+        "simplePred": 18743.65,
+        "multiplePred": 7953.54,
+        "simpleResid": -9891.1,
+        "multipleResid": 899.02
+      },
+      {
+        "actual": 9173.54,
+        "simplePred": 18783.57,
+        "multiplePred": 9943.09,
+        "simpleResid": -9610.03,
+        "multipleResid": -769.56
+      },
+      {
+        "actual": 7088.81,
+        "simplePred": 18679.78,
+        "multiplePred": 7571.39,
+        "simpleResid": -11590.97,
+        "multipleResid": -482.58
+      },
+      {
+        "actual": 5049.69,
+        "simplePred": 18783.57,
+        "multiplePred": 4939.98,
+        "simpleResid": -13733.88,
+        "multipleResid": 109.71
+      },
+      {
+        "actual": 20655.0,
+        "simplePred": 18759.62,
+        "multiplePred": 23604.25,
+        "simpleResid": 1895.38,
+        "multipleResid": -2949.25
+      },
+      {
+        "actual": 30253.38,
+        "simplePred": 18575.99,
+        "multiplePred": 40709.92,
+        "simpleResid": 11677.39,
+        "multipleResid": -10456.53
+      },
+      {
+        "actual": 7667.63,
+        "simplePred": 18735.67,
+        "multiplePred": 7092.27,
+        "simpleResid": -11068.04,
+        "multipleResid": 575.36
+      },
+      {
+        "actual": 7357.68,
+        "simplePred": 18536.07,
+        "multiplePred": 6669.93,
+        "simpleResid": -11178.39,
+        "multipleResid": 687.75
+      },
+      {
+        "actual": 42194.25,
+        "simplePred": 18791.55,
+        "multiplePred": 41952.85,
+        "simpleResid": 23402.7,
+        "multipleResid": 241.4
+      },
+      {
+        "actual": 13878.6,
+        "simplePred": 18408.33,
+        "multiplePred": 13354.05,
+        "simpleResid": -4529.73,
+        "multipleResid": 524.55
+      },
+      {
+        "actual": 58396.87,
+        "simplePred": 18767.6,
+        "multiplePred": 37155.51,
+        "simpleResid": 39629.26,
+        "multipleResid": 21241.36
+      },
+      {
+        "actual": 19351.47,
+        "simplePred": 18735.67,
+        "multiplePred": 16544.5,
+        "simpleResid": 615.81,
+        "multipleResid": 2806.97
+      },
+      {
+        "actual": 5523.12,
+        "simplePred": 18759.62,
+        "multiplePred": 11681.17,
+        "simpleResid": -13236.49,
+        "multipleResid": -6158.04
+      },
+      {
+        "actual": 13950.14,
+        "simplePred": 18775.59,
+        "multiplePred": 21863.62,
+        "simpleResid": -4825.44,
+        "multipleResid": -7913.48
+      },
+      {
+        "actual": 12469.48,
+        "simplePred": 18703.73,
+        "multiplePred": 5620.43,
+        "simpleResid": -6234.25,
+        "multipleResid": 6849.05
+      },
+      {
+        "actual": 12189.18,
+        "simplePred": 18663.81,
+        "multiplePred": 12666.45,
+        "simpleResid": -6474.64,
+        "multipleResid": -477.27
+      },
+      {
+        "actual": 5885.6,
+        "simplePred": 18727.68,
+        "multiplePred": 5147.04,
+        "simpleResid": -12842.08,
+        "multipleResid": 738.56
+      },
+      {
+        "actual": 6705.18,
+        "simplePred": 18751.64,
+        "multiplePred": 5122.34,
+        "simpleResid": -12046.46,
+        "multipleResid": 1582.83
+      },
+      {
+        "actual": 36574.17,
+        "simplePred": 18695.75,
+        "multiplePred": 43110.83,
+        "simpleResid": 17878.42,
+        "multipleResid": -6536.66
+      },
+      {
+        "actual": 24639.83,
+        "simplePred": 18599.94,
+        "multiplePred": 29207.03,
+        "simpleResid": 6039.89,
+        "multipleResid": -4567.19
+      },
+      {
+        "actual": 10672.55,
+        "simplePred": 18711.72,
+        "multiplePred": 11374.61,
+        "simpleResid": -8039.17,
+        "multipleResid": -702.07
+      },
+      {
+        "actual": 68831.14,
+        "simplePred": 18711.72,
+        "multiplePred": 34922.72,
+        "simpleResid": 50119.42,
+        "multipleResid": 33908.42
+      },
+      {
+        "actual": 16415.23,
+        "simplePred": 16923.35,
+        "multiplePred": 19260.59,
+        "simpleResid": -508.12,
+        "multipleResid": -2845.36
+      },
+      {
+        "actual": 8323.82,
+        "simplePred": 18448.25,
+        "multiplePred": 6965.37,
+        "simpleResid": -10124.43,
+        "multipleResid": 1358.45
+      },
+      {
+        "actual": 10369.64,
+        "simplePred": 18775.59,
+        "multiplePred": 5844.2,
+        "simpleResid": -8405.94,
+        "multipleResid": 4525.44
+      },
+      {
+        "actual": 7715.36,
+        "simplePred": 18775.59,
+        "multiplePred": 6555.28,
+        "simpleResid": -11060.23,
+        "multipleResid": 1160.08
+      },
+      {
+        "actual": 10394.54,
+        "simplePred": 18783.57,
+        "multiplePred": 12038.79,
+        "simpleResid": -8389.03,
+        "multipleResid": -1644.25
+      },
+      {
+        "actual": 9984.68,
+        "simplePred": 18615.91,
+        "multiplePred": 13461.13,
+        "simpleResid": -8631.23,
+        "multipleResid": -3476.46
+      },
+      {
+        "actual": 14711.62,
+        "simplePred": 18759.62,
+        "multiplePred": 17597.56,
+        "simpleResid": -4047.99,
+        "multipleResid": -2885.94
+      },
+      {
+        "actual": 9507.05,
+        "simplePred": 18711.72,
+        "multiplePred": 6669.56,
+        "simpleResid": -9204.67,
+        "multipleResid": 2837.49
+      },
+      {
+        "actual": 7966.42,
+        "simplePred": 18735.67,
+        "multiplePred": 9221.87,
+        "simpleResid": -10769.25,
+        "multipleResid": -1255.44
+      },
+      {
+        "actual": 70148.56,
+        "simplePred": 18544.06,
+        "multiplePred": 61226.79,
+        "simpleResid": 51604.5,
+        "multipleResid": 8921.77
+      },
+      {
+        "actual": 39099.34,
+        "simplePred": 18607.93,
+        "multiplePred": 43577.12,
+        "simpleResid": 20491.42,
+        "multipleResid": -4477.77
+      },
+      {
+        "actual": 7789.11,
+        "simplePred": 18328.5,
+        "multiplePred": 6300.5,
+        "simpleResid": -10539.38,
+        "multipleResid": 1488.62
+      },
+      {
+        "actual": 13685.42,
+        "simplePred": 18544.06,
+        "multiplePred": 8574.08,
+        "simpleResid": -4858.64,
+        "multipleResid": 5111.34
+      },
+      {
+        "actual": 7362.64,
+        "simplePred": 18711.72,
+        "multiplePred": 6176.71,
+        "simpleResid": -11349.08,
+        "multipleResid": 1185.93
+      },
+      {
+        "actual": 14088.43,
+        "simplePred": 18512.12,
+        "multiplePred": 12710.07,
+        "simpleResid": -4423.7,
+        "multipleResid": 1378.36
+      },
+      {
+        "actual": 7699.41,
+        "simplePred": 18615.91,
+        "multiplePred": 9003.73,
+        "simpleResid": -10916.5,
+        "multipleResid": -1304.31
+      },
+      {
+        "actual": 13900.64,
+        "simplePred": 18799.54,
+        "multiplePred": 10671.99,
+        "simpleResid": -4898.9,
+        "multipleResid": 3228.64
+      },
+      {
+        "actual": 12076.82,
+        "simplePred": 18799.54,
+        "multiplePred": 11347.35,
+        "simpleResid": -6722.72,
+        "multipleResid": 729.47
+      },
+      {
+        "actual": 6462.83,
+        "simplePred": 18791.55,
+        "multiplePred": 2141.4,
+        "simpleResid": -12328.72,
+        "multipleResid": 4321.43
+      },
+      {
+        "actual": 13551.25,
+        "simplePred": 18791.55,
+        "multiplePred": 18408.04,
+        "simpleResid": -5240.3,
+        "multipleResid": -4856.79
+      },
+      {
+        "actual": 14015.07,
+        "simplePred": 18671.8,
+        "multiplePred": 14505.76,
+        "simpleResid": -4656.72,
+        "multipleResid": -490.69
+      },
+      {
+        "actual": 9784.5,
+        "simplePred": 18791.55,
+        "multiplePred": 14646.26,
+        "simpleResid": -9007.05,
+        "multipleResid": -4861.76
+      },
+      {
+        "actual": 16619.36,
+        "simplePred": 18799.54,
+        "multiplePred": 19694.13,
+        "simpleResid": -2180.17,
+        "multipleResid": -3074.77
+      },
+      {
+        "actual": 11399.69,
+        "simplePred": 18679.78,
+        "multiplePred": 12042.25,
+        "simpleResid": -7280.09,
+        "multipleResid": -642.56
+      },
+      {
+        "actual": 14673.91,
+        "simplePred": 18799.54,
+        "multiplePred": 15243.51,
+        "simpleResid": -4125.63,
+        "multipleResid": -569.61
+      },
+      {
+        "actual": 13634.12,
+        "simplePred": 18687.76,
+        "multiplePred": 14829.9,
+        "simpleResid": -5053.64,
+        "multipleResid": -1195.78
+      },
+      {
+        "actual": 10080.85,
+        "simplePred": 18783.57,
+        "multiplePred": 12859.28,
+        "simpleResid": -8702.72,
+        "multipleResid": -2778.43
+      },
+      {
+        "actual": 14048.73,
+        "simplePred": 18472.2,
+        "multiplePred": 10906.87,
+        "simpleResid": -4423.47,
+        "multipleResid": 3141.86
+      },
+      {
+        "actual": 20175.06,
+        "simplePred": 18344.46,
+        "multiplePred": 13475.84,
+        "simpleResid": 1830.6,
+        "multipleResid": 6699.22
+      },
+      {
+        "actual": 6790.35,
+        "simplePred": 18727.68,
+        "multiplePred": 7948.5,
+        "simpleResid": -11937.33,
+        "multipleResid": -1158.15
+      },
+      {
+        "actual": 51599.5,
+        "simplePred": 18663.81,
+        "multiplePred": 54576.02,
+        "simpleResid": 32935.69,
+        "multipleResid": -2976.52
+      },
+      {
+        "actual": 32324.07,
+        "simplePred": 18456.24,
+        "multiplePred": 28107.36,
+        "simpleResid": 13867.84,
+        "multipleResid": 4216.71
+      },
+      {
+        "actual": 25054.47,
+        "simplePred": 18767.6,
+        "multiplePred": 23288.21,
+        "simpleResid": 6286.86,
+        "multipleResid": 1766.26
+      },
+      {
+        "actual": 18759.62,
+        "simplePred": 18591.96,
+        "multiplePred": 21888.84,
+        "simpleResid": 167.66,
+        "multipleResid": -3129.22
+      },
+      {
+        "actual": 10676.86,
+        "simplePred": 18544.06,
+        "multiplePred": 9577.3,
+        "simpleResid": -7867.2,
+        "multipleResid": 1099.56
+      },
+      {
+        "actual": 12143.52,
+        "simplePred": 18703.73,
+        "multiplePred": 13071.5,
+        "simpleResid": -6560.21,
+        "multipleResid": -927.98
+      },
+      {
+        "actual": 31848.0,
+        "simplePred": 18751.64,
+        "multiplePred": 22017.9,
+        "simpleResid": 13096.36,
+        "multipleResid": 9830.1
+      },
+      {
+        "actual": 13391.86,
+        "simplePred": 18496.15,
+        "multiplePred": 21094.61,
+        "simpleResid": -5104.3,
+        "multipleResid": -7702.75
+      },
+      {
+        "actual": 8996.66,
+        "simplePred": 18400.35,
+        "multiplePred": 7557.28,
+        "simpleResid": -9403.69,
+        "multipleResid": 1439.37
+      },
+      {
+        "actual": 6385.93,
+        "simplePred": 18767.6,
+        "multiplePred": 5646.06,
+        "simpleResid": -12381.67,
+        "multipleResid": 739.87
+      },
+      {
+        "actual": 9549.91,
+        "simplePred": 18703.73,
+        "multiplePred": 7555.2,
+        "simpleResid": -9153.82,
+        "multipleResid": 1994.72
+      },
+      {
+        "actual": 22046.52,
+        "simplePred": 18639.86,
+        "multiplePred": 21333.49,
+        "simpleResid": 3406.65,
+        "multipleResid": 713.02
+      },
+      {
+        "actual": 6624.73,
+        "simplePred": 18799.54,
+        "multiplePred": 7375.35,
+        "simpleResid": -12174.81,
+        "multipleResid": -750.62
+      },
+      {
+        "actual": 14306.0,
+        "simplePred": 18352.45,
+        "multiplePred": 7784.15,
+        "simpleResid": -4046.45,
+        "multipleResid": 6521.85
+      },
+      {
+        "actual": 9164.52,
+        "simplePred": 18703.73,
+        "multiplePred": 7622.77,
+        "simpleResid": -9539.21,
+        "multipleResid": 1541.75
+      },
+      {
+        "actual": 6386.33,
+        "simplePred": 18528.09,
+        "multiplePred": 6856.1,
+        "simpleResid": -12141.76,
+        "multipleResid": -469.76
+      },
+      {
+        "actual": 7502.43,
+        "simplePred": 18775.59,
+        "multiplePred": 6156.64,
+        "simpleResid": -11273.16,
+        "multipleResid": 1345.79
+      },
+      {
+        "actual": 58595.5,
+        "simplePred": 18743.65,
+        "multiplePred": 61986.99,
+        "simpleResid": 39851.85,
+        "multipleResid": -3391.49
+      },
+      {
+        "actual": 22785.56,
+        "simplePred": 18759.62,
+        "multiplePred": 32173.52,
+        "simpleResid": 4025.94,
+        "multipleResid": -9387.96
+      },
+      {
+        "actual": 8737.69,
+        "simplePred": 18480.19,
+        "multiplePred": 7963.15,
+        "simpleResid": -9742.5,
+        "multipleResid": 774.53
+      },
+      {
+        "actual": 9482.48,
+        "simplePred": 18671.8,
+        "multiplePred": 13253.57,
+        "simpleResid": -9189.32,
+        "multipleResid": -3771.09
+      },
+      {
+        "actual": 13678.5,
+        "simplePred": 18583.98,
+        "multiplePred": 16082.89,
+        "simpleResid": -4905.48,
+        "multipleResid": -2404.39
+      },
+      {
+        "actual": 17188.56,
+        "simplePred": 18615.91,
+        "multiplePred": 20085.38,
+        "simpleResid": -1427.35,
+        "multipleResid": -2896.82
+      },
+      {
+        "actual": 15448.37,
+        "simplePred": 18232.69,
+        "multiplePred": 18641.87,
+        "simpleResid": -2784.32,
+        "multipleResid": -3193.51
+      },
+      {
+        "actual": 65695.91,
+        "simplePred": 18711.72,
+        "multiplePred": 49210.81,
+        "simpleResid": 46984.19,
+        "multipleResid": 16485.1
+      },
+      {
+        "actual": 33479.12,
+        "simplePred": 18424.3,
+        "multiplePred": 40780.71,
+        "simpleResid": 15054.82,
+        "multipleResid": -7301.59
+      },
+      {
+        "actual": 8450.55,
+        "simplePred": 18799.54,
+        "multiplePred": 6688.19,
+        "simpleResid": -10348.99,
+        "multipleResid": 1762.35
+      },
+      {
+        "actual": 13710.39,
+        "simplePred": 18703.73,
+        "multiplePred": 14474.8,
+        "simpleResid": -4993.34,
+        "multipleResid": -764.41
+      },
+      {
+        "actual": 19404.45,
+        "simplePred": 18639.86,
+        "multiplePred": 20829.56,
+        "simpleResid": 764.59,
+        "multipleResid": -1425.1
+      },
+      {
+        "actual": 7739.71,
+        "simplePred": 18663.81,
+        "multiplePred": 10468.26,
+        "simpleResid": -10924.1,
+        "multipleResid": -2728.54
+      },
+      {
+        "actual": 6258.74,
+        "simplePred": 18735.67,
+        "multiplePred": 4394.7,
+        "simpleResid": -12476.93,
+        "multipleResid": 1864.03
+      },
+      {
+        "actual": 6993.24,
+        "simplePred": 18328.5,
+        "multiplePred": 6200.68,
+        "simpleResid": -11335.25,
+        "multipleResid": 792.56
+      },
+      {
+        "actual": 12925.07,
+        "simplePred": 18767.6,
+        "multiplePred": 14327.44,
+        "simpleResid": -5842.54,
+        "multipleResid": -1402.37
+      },
+      {
+        "actual": 12038.96,
+        "simplePred": 18703.73,
+        "multiplePred": 11497.28,
+        "simpleResid": -6664.78,
+        "multipleResid": 541.68
+      },
+      {
+        "actual": 8239.85,
+        "simplePred": 18727.68,
+        "multiplePred": 11080.33,
+        "simpleResid": -10487.83,
+        "multipleResid": -2840.48
+      },
+      {
+        "actual": 19116.67,
+        "simplePred": 18791.55,
+        "multiplePred": 16266.68,
+        "simpleResid": 325.11,
+        "multipleResid": 2849.99
+      },
+      {
+        "actual": 14613.08,
+        "simplePred": 18679.78,
+        "multiplePred": 13528.22,
+        "simpleResid": -4066.7,
+        "multipleResid": 1084.86
+      },
+      {
+        "actual": 17150.41,
+        "simplePred": 18711.72,
+        "multiplePred": 13326.6,
+        "simpleResid": -1561.31,
+        "multipleResid": 3823.81
+      },
+      {
+        "actual": 33316.16,
+        "simplePred": 18735.67,
+        "multiplePred": 29044.32,
+        "simpleResid": 14580.49,
+        "multipleResid": 4271.84
+      },
+      {
+        "actual": 15950.61,
+        "simplePred": 18639.86,
+        "multiplePred": 7927.16,
+        "simpleResid": -2689.25,
+        "multipleResid": 8023.45
+      },
+      {
+        "actual": 22621.31,
+        "simplePred": 18783.57,
+        "multiplePred": 20987.11,
+        "simpleResid": 3837.74,
+        "multipleResid": 1634.2
+      },
+      {
+        "actual": 8177.25,
+        "simplePred": 18791.55,
+        "multiplePred": 4319.6,
+        "simpleResid": -10614.3,
+        "multipleResid": 3857.65
+      },
+      {
+        "actual": 14417.56,
+        "simplePred": 18504.14,
+        "multiplePred": 8493.16,
+        "simpleResid": -4086.58,
+        "multipleResid": 5924.4
+      },
+      {
+        "actual": 14126.7,
+        "simplePred": 18703.73,
+        "multiplePred": 11288.3,
+        "simpleResid": -4577.04,
+        "multipleResid": 2838.39
+      },
+      {
+        "actual": 6109.58,
+        "simplePred": 18679.78,
+        "multiplePred": 4687.72,
+        "simpleResid": -12570.2,
+        "multipleResid": 1421.86
+      },
+      {
+        "actual": 11358.93,
+        "simplePred": 18216.72,
+        "multiplePred": 10117.9,
+        "simpleResid": -6857.79,
+        "multipleResid": 1241.03
+      },
+      {
+        "actual": 11103.67,
+        "simplePred": 18791.55,
+        "multiplePred": 9086.25,
+        "simpleResid": -7687.89,
+        "multipleResid": 2017.42
+      },
+      {
+        "actual": 20958.72,
+        "simplePred": 18599.94,
+        "multiplePred": 23273.78,
+        "simpleResid": 2358.78,
+        "multipleResid": -2315.06
+      },
+      {
+        "actual": 11811.67,
+        "simplePred": 18599.94,
+        "multiplePred": 12767.78,
+        "simpleResid": -6788.28,
+        "multipleResid": -956.12
+      },
+      {
+        "actual": 18032.92,
+        "simplePred": 18783.57,
+        "multiplePred": 21245.44,
+        "simpleResid": -750.65,
+        "multipleResid": -3212.51
+      },
+      {
+        "actual": 6408.62,
+        "simplePred": 18783.57,
+        "multiplePred": 7339.3,
+        "simpleResid": -12374.95,
+        "multipleResid": -930.69
+      },
+      {
+        "actual": 20635.26,
+        "simplePred": 18703.73,
+        "multiplePred": 22894.64,
+        "simpleResid": 1931.53,
+        "multipleResid": -2259.38
+      },
+      {
+        "actual": 20769.55,
+        "simplePred": 18711.72,
+        "multiplePred": 19393.94,
+        "simpleResid": 2057.83,
+        "multipleResid": 1375.6
+      },
+      {
+        "actual": 107427.36,
+        "simplePred": 17817.53,
+        "multiplePred": 61041.68,
+        "simpleResid": 89609.82,
+        "multipleResid": 46385.68
+      },
+      {
+        "actual": 6404.25,
+        "simplePred": 18727.68,
+        "multiplePred": 6146.36,
+        "simpleResid": -12323.43,
+        "multipleResid": 257.89
+      },
+      {
+        "actual": 7021.06,
+        "simplePred": 18743.65,
+        "multiplePred": 5084.69,
+        "simpleResid": -11722.6,
+        "multipleResid": 1936.36
+      },
+      {
+        "actual": 8018.83,
+        "simplePred": 18791.55,
+        "multiplePred": 4214.97,
+        "simpleResid": -10772.72,
+        "multipleResid": 3803.86
+      },
+      {
+        "actual": 12678.17,
+        "simplePred": 18791.55,
+        "multiplePred": 12893.86,
+        "simpleResid": -6113.39,
+        "multipleResid": -215.69
+      },
+      {
+        "actual": 17444.44,
+        "simplePred": 18743.65,
+        "multiplePred": 16311.81,
+        "simpleResid": -1299.21,
+        "multipleResid": 1132.64
+      },
+      {
+        "actual": 8166.15,
+        "simplePred": 18623.89,
+        "multiplePred": 7834.62,
+        "simpleResid": -10457.74,
+        "multipleResid": 331.53
+      },
+      {
+        "actual": 13995.08,
+        "simplePred": 15885.46,
+        "multiplePred": 15656.62,
+        "simpleResid": -1890.38,
+        "multipleResid": -1661.54
+      },
+      {
+        "actual": 16182.88,
+        "simplePred": 18751.64,
+        "multiplePred": 12477.56,
+        "simpleResid": -2568.75,
+        "multipleResid": 3705.32
+      },
+      {
+        "actual": 26878.0,
+        "simplePred": 18655.83,
+        "multiplePred": 26102.66,
+        "simpleResid": 8222.17,
+        "multipleResid": 775.34
+      },
+      {
+        "actual": 9130.41,
+        "simplePred": 18751.64,
+        "multiplePred": 7185.1,
+        "simpleResid": -9621.22,
+        "multipleResid": 1945.31
+      },
+      {
+        "actual": 5746.05,
+        "simplePred": 18727.68,
+        "multiplePred": 5384.92,
+        "simpleResid": -12981.63,
+        "multipleResid": 361.13
+      },
+      {
+        "actual": 21920.8,
+        "simplePred": 18767.6,
+        "multiplePred": 22197.99,
+        "simpleResid": 3153.2,
+        "multipleResid": -277.19
+      },
+      {
+        "actual": 11977.12,
+        "simplePred": 18759.62,
+        "multiplePred": 11952.73,
+        "simpleResid": -6782.49,
+        "multipleResid": 24.39
+      },
+      {
+        "actual": 9700.25,
+        "simplePred": 18224.71,
+        "multiplePred": 12297.0,
+        "simpleResid": -8524.45,
+        "multipleResid": -2596.75
+      },
+      {
+        "actual": 16889.0,
+        "simplePred": 18767.6,
+        "multiplePred": 20341.78,
+        "simpleResid": -1878.6,
+        "multipleResid": -3452.78
+      },
+      {
+        "actual": 14073.4,
+        "simplePred": 18184.79,
+        "multiplePred": 16473.3,
+        "simpleResid": -4111.39,
+        "multipleResid": -2399.91
+      },
+      {
+        "actual": 17914.55,
+        "simplePred": 18799.54,
+        "multiplePred": 16665.19,
+        "simpleResid": -884.99,
+        "multipleResid": 1249.35
+      },
+      {
+        "actual": 13331.81,
+        "simplePred": 18328.5,
+        "multiplePred": 12916.55,
+        "simpleResid": -4996.68,
+        "multipleResid": 415.27
+      },
+      {
+        "actual": 33786.0,
+        "simplePred": 18791.55,
+        "multiplePred": 37860.63,
+        "simpleResid": 14994.45,
+        "multipleResid": -4074.63
+      },
+      {
+        "actual": 12108.08,
+        "simplePred": 18312.53,
+        "multiplePred": 14130.38,
+        "simpleResid": -6204.44,
+        "multipleResid": -2022.3
+      },
+      {
+        "actual": 6773.56,
+        "simplePred": 18743.65,
+        "multiplePred": 8493.73,
+        "simpleResid": -11970.1,
+        "multipleResid": -1720.18
+      },
+      {
+        "actual": 16431.64,
+        "simplePred": 18440.27,
+        "multiplePred": 14238.44,
+        "simpleResid": -2008.63,
+        "multipleResid": 2193.21
+      },
+      {
+        "actual": 16266.28,
+        "simplePred": 18599.94,
+        "multiplePred": 9883.44,
+        "simpleResid": -2333.67,
+        "multipleResid": 6382.84
+      },
+      {
+        "actual": 46135.52,
+        "simplePred": 18440.27,
+        "multiplePred": 41810.31,
+        "simpleResid": 27695.25,
+        "multipleResid": 4325.21
+      },
+      {
+        "actual": 30150.33,
+        "simplePred": 18791.55,
+        "multiplePred": 25084.4,
+        "simpleResid": 11358.78,
+        "multipleResid": 5065.94
+      },
+      {
+        "actual": 7468.5,
+        "simplePred": 18791.55,
+        "multiplePred": 8820.74,
+        "simpleResid": -11323.05,
+        "multipleResid": -1352.24
+      },
+      {
+        "actual": 28083.26,
+        "simplePred": 18671.8,
+        "multiplePred": 27365.3,
+        "simpleResid": 9411.46,
+        "multipleResid": 717.96
+      },
+      {
+        "actual": 12409.12,
+        "simplePred": 18631.88,
+        "multiplePred": 13757.87,
+        "simpleResid": -6222.75,
+        "multipleResid": -1348.75
+      },
+      {
+        "actual": 14536.92,
+        "simplePred": 18687.76,
+        "multiplePred": 13467.03,
+        "simpleResid": -4150.84,
+        "multipleResid": 1069.89
+      },
+      {
+        "actual": 57467.2,
+        "simplePred": 18687.76,
+        "multiplePred": 47602.45,
+        "simpleResid": 38779.44,
+        "multipleResid": 9864.75
+      },
+      {
+        "actual": 22442.59,
+        "simplePred": 18655.83,
+        "multiplePred": 22562.93,
+        "simpleResid": 3786.76,
+        "multipleResid": -120.35
+      },
+      {
+        "actual": 7688.0,
+        "simplePred": 18775.59,
+        "multiplePred": 7344.35,
+        "simpleResid": -11087.59,
+        "multipleResid": 343.65
+      },
+      {
+        "actual": 10381.52,
+        "simplePred": 18336.48,
+        "multiplePred": 8403.88,
+        "simpleResid": -7954.96,
+        "multipleResid": 1977.64
+      },
+      {
+        "actual": 93206.55,
+        "simplePred": 18623.89,
+        "multiplePred": 74182.98,
+        "simpleResid": 74582.65,
+        "multipleResid": 19023.56
+      },
+      {
+        "actual": 7820.56,
+        "simplePred": 18248.66,
+        "multiplePred": 5189.08,
+        "simpleResid": -10428.09,
+        "multipleResid": 2631.48
+      },
+      {
+        "actual": 8513.75,
+        "simplePred": 18791.55,
+        "multiplePred": 8023.41,
+        "simpleResid": -10277.8,
+        "multipleResid": 490.34
+      },
+      {
+        "actual": 8153.67,
+        "simplePred": 18647.85,
+        "multiplePred": 7422.03,
+        "simpleResid": -10494.18,
+        "multipleResid": 731.63
+      },
+      {
+        "actual": 9294.63,
+        "simplePred": 18560.02,
+        "multiplePred": 9903.39,
+        "simpleResid": -9265.39,
+        "multipleResid": -608.76
+      },
+      {
+        "actual": 68846.19,
+        "simplePred": 18759.62,
+        "multiplePred": 38888.91,
+        "simpleResid": 50086.57,
+        "multipleResid": 29957.28
+      },
+      {
+        "actual": 19456.6,
+        "simplePred": 18647.85,
+        "multiplePred": 25966.09,
+        "simpleResid": 808.75,
+        "multipleResid": -6509.49
+      },
+      {
+        "actual": 7471.91,
+        "simplePred": 18544.06,
+        "multiplePred": 10413.73,
+        "simpleResid": -11072.15,
+        "multipleResid": -2941.82
+      },
+      {
+        "actual": 46985.48,
+        "simplePred": 18703.73,
+        "multiplePred": 30462.46,
+        "simpleResid": 28281.75,
+        "multipleResid": 16523.02
+      },
+      {
+        "actual": 7500.78,
+        "simplePred": 18703.73,
+        "multiplePred": 9020.23,
+        "simpleResid": -11202.95,
+        "multipleResid": -1519.45
+      },
+      {
+        "actual": 15855.0,
+        "simplePred": 18679.78,
+        "multiplePred": 14966.83,
+        "simpleResid": -2824.78,
+        "multipleResid": 888.17
+      },
+      {
+        "actual": 14214.24,
+        "simplePred": 17945.27,
+        "multiplePred": 18773.02,
+        "simpleResid": -3731.04,
+        "multipleResid": -4558.78
+      },
+      {
+        "actual": 52303.64,
+        "simplePred": 18799.54,
+        "multiplePred": 51796.75,
+        "simpleResid": 33504.1,
+        "multipleResid": 506.89
+      },
+      {
+        "actual": 56343.73,
+        "simplePred": 18799.54,
+        "multiplePred": 57485.87,
+        "simpleResid": 37544.19,
+        "multipleResid": -1142.14
+      },
+      {
+        "actual": 14277.82,
+        "simplePred": 18304.54,
+        "multiplePred": 15522.78,
+        "simpleResid": -4026.72,
+        "multipleResid": -1244.96
+      },
+      {
+        "actual": 18371.0,
+        "simplePred": 18783.57,
+        "multiplePred": 18963.5,
+        "simpleResid": -412.57,
+        "multipleResid": -592.5
+      },
+      {
+        "actual": 21028.62,
+        "simplePred": 17354.47,
+        "multiplePred": 24520.91,
+        "simpleResid": 3674.15,
+        "multipleResid": -3492.28
+      },
+      {
+        "actual": 11612.21,
+        "simplePred": 18440.27,
+        "multiplePred": 12100.47,
+        "simpleResid": -6828.05,
+        "multipleResid": -488.26
+      },
+      {
+        "actual": 13355.5,
+        "simplePred": 16707.79,
+        "multiplePred": 15891.8,
+        "simpleResid": -3352.29,
+        "multipleResid": -2536.3
+      },
+      {
+        "actual": 7868.38,
+        "simplePred": 18528.09,
+        "multiplePred": 6707.1,
+        "simpleResid": -10659.71,
+        "multipleResid": 1161.28
+      },
+      {
+        "actual": 12344.67,
+        "simplePred": 18719.7,
+        "multiplePred": 14357.35,
+        "simpleResid": -6375.03,
+        "multipleResid": -2012.68
+      },
+      {
+        "actual": 9799.25,
+        "simplePred": 18759.62,
+        "multiplePred": 7620.86,
+        "simpleResid": -8960.37,
+        "multipleResid": 2178.39
+      },
+      {
+        "actual": 67374.21,
+        "simplePred": 18695.75,
+        "multiplePred": 60327.58,
+        "simpleResid": 48678.46,
+        "multipleResid": 7046.62
+      },
+      {
+        "actual": 12750.35,
+        "simplePred": 18456.24,
+        "multiplePred": 13993.01,
+        "simpleResid": -5705.88,
+        "multipleResid": -1242.66
+      },
+      {
+        "actual": 8145.42,
+        "simplePred": 18623.89,
+        "multiplePred": 4825.87,
+        "simpleResid": -10478.47,
+        "multipleResid": 3319.55
+      },
+      {
+        "actual": 11354.55,
+        "simplePred": 18799.54,
+        "multiplePred": 8439.96,
+        "simpleResid": -7444.99,
+        "multipleResid": 2914.59
+      },
+      {
+        "actual": 22563.73,
+        "simplePred": 18799.54,
+        "multiplePred": 28029.59,
+        "simpleResid": 3764.19,
+        "multipleResid": -5465.87
+      },
+      {
+        "actual": 28002.36,
+        "simplePred": 18775.59,
+        "multiplePred": 32784.17,
+        "simpleResid": 9226.77,
+        "multipleResid": -4781.81
+      },
+      {
+        "actual": 18533.67,
+        "simplePred": 18791.55,
+        "multiplePred": 17935.53,
+        "simpleResid": -257.89,
+        "multipleResid": 598.14
+      },
+      {
+        "actual": 8148.96,
+        "simplePred": 18663.81,
+        "multiplePred": 9526.3,
+        "simpleResid": -10514.85,
+        "multipleResid": -1377.34
+      },
+      {
+        "actual": 8416.23,
+        "simplePred": 18783.57,
+        "multiplePred": 4700.53,
+        "simpleResid": -10367.34,
+        "multipleResid": 3715.7
+      },
+      {
+        "actual": 24350.41,
+        "simplePred": 18560.02,
+        "multiplePred": 24496.55,
+        "simpleResid": 5790.39,
+        "multipleResid": -146.13
+      },
+      {
+        "actual": 11094.56,
+        "simplePred": 18200.75,
+        "multiplePred": 13692.59,
+        "simpleResid": -7106.2,
+        "multipleResid": -2598.03
+      },
+      {
+        "actual": 6830.62,
+        "simplePred": 18552.04,
+        "multiplePred": 7695.89,
+        "simpleResid": -11721.42,
+        "multipleResid": -865.27
+      },
+      {
+        "actual": 12750.38,
+        "simplePred": 18783.57,
+        "multiplePred": 10964.67,
+        "simpleResid": -6033.19,
+        "multipleResid": 1785.71
+      },
+      {
+        "actual": 15376.0,
+        "simplePred": 18791.55,
+        "multiplePred": 12753.49,
+        "simpleResid": -3415.55,
+        "multipleResid": 2622.51
+      },
+      {
+        "actual": 24438.24,
+        "simplePred": 18591.96,
+        "multiplePred": 24084.32,
+        "simpleResid": 5846.28,
+        "multipleResid": 353.92
+      },
+      {
+        "actual": 20019.2,
+        "simplePred": 18160.84,
+        "multiplePred": 24701.79,
+        "simpleResid": 1858.36,
+        "multipleResid": -4682.59
+      },
+      {
+        "actual": 15557.38,
+        "simplePred": 18783.57,
+        "multiplePred": 16600.95,
+        "simpleResid": -3226.19,
+        "multipleResid": -1043.57
+      },
+      {
+        "actual": 46130.69,
+        "simplePred": 18783.57,
+        "multiplePred": 15165.06,
+        "simpleResid": 27347.12,
+        "multipleResid": 30965.64
+      },
+      {
+        "actual": 5539.17,
+        "simplePred": 18703.73,
+        "multiplePred": 3493.54,
+        "simpleResid": -13164.56,
+        "multipleResid": 2045.64
+      },
+      {
+        "actual": 43026.99,
+        "simplePred": 18248.66,
+        "multiplePred": 52679.06,
+        "simpleResid": 24778.33,
+        "multipleResid": -9652.07
+      },
+      {
+        "actual": 18110.33,
+        "simplePred": 18695.75,
+        "multiplePred": 19218.86,
+        "simpleResid": -585.42,
+        "multipleResid": -1108.52
+      },
+      {
+        "actual": 22641.13,
+        "simplePred": 17905.35,
+        "multiplePred": 18514.37,
+        "simpleResid": 4735.78,
+        "multipleResid": 4126.76
+      },
+      {
+        "actual": 49615.91,
+        "simplePred": 18799.54,
+        "multiplePred": 17079.55,
+        "simpleResid": 30816.37,
+        "multipleResid": 32536.36
+      },
+      {
+        "actual": 20736.63,
+        "simplePred": 18081.0,
+        "multiplePred": 14986.65,
+        "simpleResid": 2655.64,
+        "multipleResid": 5749.99
+      },
+      {
+        "actual": 4165.19,
+        "simplePred": 18759.62,
+        "multiplePred": 3583.94,
+        "simpleResid": -14594.43,
+        "multipleResid": 581.24
+      },
+      {
+        "actual": 7217.64,
+        "simplePred": 18799.54,
+        "multiplePred": 3859.91,
+        "simpleResid": -11581.9,
+        "multipleResid": 3357.73
+      },
+      {
+        "actual": 10219.82,
+        "simplePred": 18392.37,
+        "multiplePred": 8407.76,
+        "simpleResid": -8172.54,
+        "multipleResid": 1812.07
+      },
+      {
+        "actual": 5615.58,
+        "simplePred": 18791.55,
+        "multiplePred": 6665.29,
+        "simpleResid": -13175.97,
+        "multipleResid": -1049.71
+      },
+      {
+        "actual": 19149.91,
+        "simplePred": 18799.54,
+        "multiplePred": 23524.1,
+        "simpleResid": 350.37,
+        "multipleResid": -4374.19
+      },
+      {
+        "actual": 19080.89,
+        "simplePred": 18536.07,
+        "multiplePred": 23185.29,
+        "simpleResid": 544.81,
+        "multipleResid": -4104.4
+      },
+      {
+        "actual": 7408.56,
+        "simplePred": 18488.17,
+        "multiplePred": 7402.56,
+        "simpleResid": -11079.61,
+        "multipleResid": 6.0
+      },
+      {
+        "actual": 7299.0,
+        "simplePred": 18759.62,
+        "multiplePred": 8059.75,
+        "simpleResid": -11460.62,
+        "multipleResid": -760.75
+      },
+      {
+        "actual": 27365.6,
+        "simplePred": 18767.6,
+        "multiplePred": 25336.93,
+        "simpleResid": 8598.0,
+        "multipleResid": 2028.67
+      }
+    ],
+    "seenVsUnseenDrg": {
+      "trainDrgCount": 505,
+      "testDrgCount": 464,
+      "unseenDrgCount": 31,
+      "seenRecords": 33168,
+      "seenMae": 3704.24,
+      "unseenRecords": 165,
+      "unseenMae": 19462.45,
+      "source": "EDA PROJECT/Part G - Regression Analysis/PartG_Regression_Validation.txt"
+    },
+    "notes": "Evaluated on future year (2024) holdout. Overall R\u00b2 = 0.8486, but MAE spikes 5.25x ($3,704 \u2192 $19,462) on 31 previously unseen DRG categories."
+  },
+  "rules": {
+    "algorithms": [
+      "Apriori"
+    ],
+    "params": {
+      "minSupport": 0.02,
+      "minConfidence": 0.5,
+      "minLift": 1.0
+    },
+    "apriori": {
+      "itemsetsCount": 165,
+      "rulesCount": 49,
+      "rules": [
+        {
+          "antecedents": "DISCHARGE:High, PAYMENT:High",
+          "consequents": "PROVIDER:VeryHigh",
+          "support": 0.03914,
+          "confidence": 0.7654,
+          "lift": 1.4973,
+          "leverage": 0.013,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "PAYMENT:High, REGION:Northeast",
+          "consequents": "PROVIDER:VeryHigh",
+          "support": 0.04108,
+          "confidence": 0.737,
+          "lift": 1.4419,
+          "leverage": 0.01259,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "DISCHARGE:Medium, PAYMENT:High, REGION:Northeast",
+          "consequents": "PROVIDER:VeryHigh",
+          "support": 0.02023,
+          "confidence": 0.7306,
+          "lift": 1.4293,
+          "leverage": 0.00608,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "DISCHARGE:High, REGION:Northeast",
+          "consequents": "PROVIDER:VeryHigh",
+          "support": 0.03541,
+          "confidence": 0.6931,
+          "lift": 1.356,
+          "leverage": 0.0093,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "PAYMENT:High, REGION:South",
+          "consequents": "PROVIDER:VeryHigh",
+          "support": 0.05849,
+          "confidence": 0.6643,
+          "lift": 1.2996,
+          "leverage": 0.01348,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "DISCHARGE:Medium, PAYMENT:High, REGION:South",
+          "consequents": "PROVIDER:VeryHigh",
+          "support": 0.02891,
+          "confidence": 0.6631,
+          "lift": 1.2972,
+          "leverage": 0.00662,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "PAYMENT:High, REGION:Midwest",
+          "consequents": "PROVIDER:VeryHigh",
+          "support": 0.03197,
+          "confidence": 0.6608,
+          "lift": 1.2928,
+          "leverage": 0.00724,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "DISCHARGE:High, PAYMENT:Low",
+          "consequents": "REGION:South",
+          "support": 0.02847,
+          "confidence": 0.5136,
+          "lift": 1.2638,
+          "leverage": 0.00594,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "DISCHARGE:High, REGION:South",
+          "consequents": "PROVIDER:VeryHigh",
+          "support": 0.06572,
+          "confidence": 0.6453,
+          "lift": 1.2624,
+          "leverage": 0.01366,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "PAYMENT:High",
+          "consequents": "PROVIDER:VeryHigh",
+          "support": 0.16098,
+          "confidence": 0.6439,
+          "lift": 1.2598,
+          "leverage": 0.0332,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "DISCHARGE:Medium, PAYMENT:High",
+          "consequents": "PROVIDER:VeryHigh",
+          "support": 0.0803,
+          "confidence": 0.6425,
+          "lift": 1.2569,
+          "leverage": 0.01641,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "DISCHARGE:High",
+          "consequents": "PROVIDER:VeryHigh",
+          "support": 0.15491,
+          "confidence": 0.6321,
+          "lift": 1.2367,
+          "leverage": 0.02965,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "PAYMENT:Low, PROVIDER:VeryHigh",
+          "consequents": "REGION:South",
+          "support": 0.05077,
+          "confidence": 0.5018,
+          "lift": 1.2346,
+          "leverage": 0.00965,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "DISCHARGE:High, REGION:West",
+          "consequents": "PAYMENT:Medium",
+          "support": 0.02423,
+          "confidence": 0.6142,
+          "lift": 1.2284,
+          "leverage": 0.00451,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "DISCHARGE:High, PAYMENT:Low",
+          "consequents": "PROVIDER:VeryHigh",
+          "support": 0.0344,
+          "confidence": 0.6206,
+          "lift": 1.2142,
+          "leverage": 0.00607,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "PAYMENT:Low, PROVIDER:Medium",
+          "consequents": "DISCHARGE:Medium",
+          "support": 0.02705,
+          "confidence": 0.5806,
+          "lift": 1.2054,
+          "leverage": 0.00461,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "DISCHARGE:High, REGION:Midwest",
+          "consequents": "PROVIDER:VeryHigh",
+          "support": 0.03199,
+          "confidence": 0.6074,
+          "lift": 1.1883,
+          "leverage": 0.00507,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "DISCHARGE:High, PAYMENT:Medium, REGION:South",
+          "consequents": "PROVIDER:VeryHigh",
+          "support": 0.03344,
+          "confidence": 0.6025,
+          "lift": 1.1788,
+          "leverage": 0.00507,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "DISCHARGE:High, PROVIDER:High",
+          "consequents": "PAYMENT:Medium",
+          "support": 0.03248,
+          "confidence": 0.5817,
+          "lift": 1.1633,
+          "leverage": 0.00456,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "DISCHARGE:High, PAYMENT:Medium",
+          "consequents": "PROVIDER:VeryHigh",
+          "support": 0.08137,
+          "confidence": 0.5876,
+          "lift": 1.1495,
+          "leverage": 0.01058,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "DISCHARGE:High, REGION:Northeast",
+          "consequents": "PAYMENT:Medium",
+          "support": 0.02923,
+          "confidence": 0.5721,
+          "lift": 1.1443,
+          "leverage": 0.00368,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "REGION:Northeast",
+          "consequents": "PROVIDER:VeryHigh",
+          "support": 0.11103,
+          "confidence": 0.5791,
+          "lift": 1.1329,
+          "leverage": 0.01303,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "DISCHARGE:High",
+          "consequents": "PAYMENT:Medium",
+          "support": 0.13849,
+          "confidence": 0.5651,
+          "lift": 1.1303,
+          "leverage": 0.01596,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "DISCHARGE:High, REGION:Midwest",
+          "consequents": "PAYMENT:Medium",
+          "support": 0.02953,
+          "confidence": 0.5607,
+          "lift": 1.1213,
+          "leverage": 0.00319,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "PAYMENT:Medium, REGION:Northeast",
+          "consequents": "PROVIDER:VeryHigh",
+          "support": 0.0545,
+          "confidence": 0.5639,
+          "lift": 1.1033,
+          "leverage": 0.0051,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "DISCHARGE:Low, PAYMENT:High",
+          "consequents": "PROVIDER:VeryHigh",
+          "support": 0.04154,
+          "confidence": 0.5623,
+          "lift": 1.1002,
+          "leverage": 0.00378,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "PROVIDER:Low",
+          "consequents": "PAYMENT:Medium",
+          "support": 0.03886,
+          "confidence": 0.5483,
+          "lift": 1.0965,
+          "leverage": 0.00342,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "PROVIDER:Medium, REGION:South",
+          "consequents": "DISCHARGE:Medium",
+          "support": 0.02941,
+          "confidence": 0.5274,
+          "lift": 1.095,
+          "leverage": 0.00255,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "DISCHARGE:Medium, REGION:Northeast",
+          "consequents": "PROVIDER:VeryHigh",
+          "support": 0.05112,
+          "confidence": 0.5594,
+          "lift": 1.0945,
+          "leverage": 0.00441,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "PROVIDER:Medium",
+          "consequents": "DISCHARGE:Medium",
+          "support": 0.07377,
+          "confidence": 0.5251,
+          "lift": 1.0902,
+          "leverage": 0.0061,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "DISCHARGE:High, REGION:South",
+          "consequents": "PAYMENT:Medium",
+          "support": 0.0555,
+          "confidence": 0.5449,
+          "lift": 1.0898,
+          "leverage": 0.00458,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "DISCHARGE:High, REGION:West",
+          "consequents": "PROVIDER:VeryHigh",
+          "support": 0.02179,
+          "confidence": 0.5523,
+          "lift": 1.0806,
+          "leverage": 0.00163,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "PAYMENT:Low, PROVIDER:High",
+          "consequents": "DISCHARGE:Medium",
+          "support": 0.0377,
+          "confidence": 0.5194,
+          "lift": 1.0782,
+          "leverage": 0.00273,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "PAYMENT:Low, REGION:Midwest",
+          "consequents": "DISCHARGE:Medium",
+          "support": 0.03364,
+          "confidence": 0.5139,
+          "lift": 1.0669,
+          "leverage": 0.00211,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "PAYMENT:High, PROVIDER:High",
+          "consequents": "DISCHARGE:Medium",
+          "support": 0.02769,
+          "confidence": 0.5126,
+          "lift": 1.0642,
+          "leverage": 0.00167,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "DISCHARGE:Medium, PAYMENT:Medium, REGION:Northeast",
+          "consequents": "PROVIDER:VeryHigh",
+          "support": 0.02385,
+          "confidence": 0.5437,
+          "lift": 1.0636,
+          "leverage": 0.00143,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "PROVIDER:High, REGION:Northeast",
+          "consequents": "PAYMENT:Medium",
+          "support": 0.02319,
+          "confidence": 0.5255,
+          "lift": 1.051,
+          "leverage": 0.00112,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "PAYMENT:High, REGION:Midwest",
+          "consequents": "DISCHARGE:Medium",
+          "support": 0.02449,
+          "confidence": 0.5062,
+          "lift": 1.0509,
+          "leverage": 0.00119,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "REGION:West",
+          "consequents": "PAYMENT:Medium",
+          "support": 0.09417,
+          "confidence": 0.5254,
+          "lift": 1.0509,
+          "leverage": 0.00456,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "DISCHARGE:High, PROVIDER:VeryHigh",
+          "consequents": "PAYMENT:Medium",
+          "support": 0.08137,
+          "confidence": 0.5253,
+          "lift": 1.0505,
+          "leverage": 0.00392,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "PAYMENT:High, REGION:West",
+          "consequents": "DISCHARGE:Medium",
+          "support": 0.02921,
+          "confidence": 0.5051,
+          "lift": 1.0486,
+          "leverage": 0.00135,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "PAYMENT:Low",
+          "consequents": "DISCHARGE:Medium",
+          "support": 0.12593,
+          "confidence": 0.5037,
+          "lift": 1.0458,
+          "leverage": 0.00551,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "PROVIDER:High, REGION:West",
+          "consequents": "PAYMENT:Medium",
+          "support": 0.02715,
+          "confidence": 0.5161,
+          "lift": 1.0321,
+          "leverage": 0.00085,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "PROVIDER:Medium",
+          "consequents": "PAYMENT:Medium",
+          "support": 0.07217,
+          "confidence": 0.5137,
+          "lift": 1.0275,
+          "leverage": 0.00193,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "REGION:South",
+          "consequents": "PROVIDER:VeryHigh",
+          "support": 0.21295,
+          "confidence": 0.524,
+          "lift": 1.0251,
+          "leverage": 0.00521,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "DISCHARGE:High, PROVIDER:VeryHigh, REGION:South",
+          "consequents": "PAYMENT:Medium",
+          "support": 0.03344,
+          "confidence": 0.5088,
+          "lift": 1.0177,
+          "leverage": 0.00058,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "PAYMENT:Medium, REGION:South",
+          "consequents": "PROVIDER:VeryHigh",
+          "support": 0.10369,
+          "confidence": 0.5174,
+          "lift": 1.0123,
+          "leverage": 0.00126,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "REGION:Northeast",
+          "consequents": "PAYMENT:Medium",
+          "support": 0.09664,
+          "confidence": 0.504,
+          "lift": 1.0081,
+          "leverage": 0.00077,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        },
+        {
+          "antecedents": "DISCHARGE:Medium, REGION:West",
+          "consequents": "PAYMENT:Medium",
+          "support": 0.04345,
+          "confidence": 0.501,
+          "lift": 1.002,
+          "leverage": 9e-05,
+          "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Association_Rules.csv"
+        }
+      ]
+    }
+  },
+  "classification": {
+    "target": "HighPaymentFlag / PaymentBand (2024 Temporal Test)",
+    "evolution": [
+      {
+        "stage": "Temporal 2024 Holdout DT",
+        "accuracy": 0.6415,
+        "f1": 0.5964
+      }
+    ],
+    "metrics": {
+      "trainAccuracy": null,
+      "testAccuracy": 0.6415,
+      "balancedAccuracy": null,
+      "weightedPrecision": 0.906,
+      "weightedRecall": 0.4445,
+      "weightedF1": 0.5964,
+      "macroF1": 0.5964,
+      "macroRocAuc": 0.7381,
+      "weightedRocAuc": 0.7381,
+      "treeDepth": 12,
+      "leaves": 141,
+      "features": 563
+    },
+    "rocByClass": [],
+    "perClass": [],
+    "featureImportance": [
+      {
+        "feature": "Rndrng_Prvdr_State_Abrvtn_CA",
+        "importance": 0.31007
+      },
+      {
+        "feature": "Rndrng_Prvdr_State_Abrvtn_NY",
+        "importance": 0.14831
+      },
+      {
+        "feature": "Rndrng_Prvdr_State_Abrvtn_MD",
+        "importance": 0.10927
+      },
+      {
+        "feature": "Rndrng_Prvdr_State_Abrvtn_MA",
+        "importance": 0.05704
+      },
+      {
+        "feature": "Rndrng_Prvdr_State_Abrvtn_NJ",
+        "importance": 0.05569
+      },
+      {
+        "feature": "Rndrng_Prvdr_State_Abrvtn_CT",
+        "importance": 0.05419
+      },
+      {
+        "feature": "Rndrng_Prvdr_State_Abrvtn_WA",
+        "importance": 0.04732
+      },
+      {
+        "feature": "ProviderVolumeBand_VeryHigh",
+        "importance": 0.03919
+      },
+      {
+        "feature": "Rndrng_Prvdr_State_Abrvtn_OR",
+        "importance": 0.03755
+      },
+      {
+        "feature": "Rndrng_Prvdr_State_Abrvtn_PA",
+        "importance": 0.03347
+      },
+      {
+        "feature": "Rndrng_Prvdr_State_Abrvtn_FL",
+        "importance": 0.02528
+      },
+      {
+        "feature": "Tot_Dschrgs",
+        "importance": 0.01782
+      },
+      {
+        "feature": "Rndrng_Prvdr_State_Abrvtn_AK",
+        "importance": 0.0138
+      },
+      {
+        "feature": "Rndrng_Prvdr_State_Abrvtn_MS",
+        "importance": 0.01286
+      },
+      {
+        "feature": "Rndrng_Prvdr_State_Abrvtn_TX",
+        "importance": 0.01135
+      }
+    ],
+    "source": "EDA PROJECT/Part I - Decision Tree/Part_I_Decision_Tree/Decision_Tree_Metrics.json"
+  },
+  "benchmark": {
+    "available": false,
+    "hardware": "Kafka Producer \u2192 Spark Structured Streaming \u2192 ClickHouse",
+    "method": "Live streaming ingestion & ClickHouse OLAP verification (no SQL EXPLAIN benchmark in this module).",
+    "storageMB": null,
+    "queries": [],
+    "shards": null,
+    "caveats": [
+      "Not part of this module: Real-Time DW focuses on streaming ingestion latency and ClickHouse OLAP rather than PostgreSQL EXPLAIN ANALYZE benchmarks."
+    ],
+    "source": "EDA PROJECT/Part E -  Real-Time Data Warehouse/PART E - REAL-TIME DATA WAREHOUSE IMPLEMENTATION.pdf"
+  },
+  "charts": [
+    {
+      "name": "Part_F_OLAP_Rollup.png.png",
+      "url": "assets/charts/realtime/Part_F_OLAP_Rollup.png.png",
+      "caption": "Real-Time Streaming Snap: Part_F_OLAP_Rollup.png",
+      "source": "EDA PROJECT/Part E -  Real-Time Data Warehouse/Real Time Data Warehouse Snaps/Part_F_OLAP_Rollup.png.png",
+      "module": "realtime"
+    },
+    {
+      "name": "Screenshot 2026-11-19 163033.png",
+      "url": "assets/charts/realtime/Screenshot_2026-11-19_163033.png",
+      "caption": "Real-Time Streaming Snap: Screenshot 2026-11-19 163033",
+      "source": "EDA PROJECT/Part E -  Real-Time Data Warehouse/Real Time Data Warehouse Snaps/Screenshot 2026-11-19 163033.png",
+      "module": "realtime"
+    },
+    {
+      "name": "Screenshot 2026-11-19 163038.png",
+      "url": "assets/charts/realtime/Screenshot_2026-11-19_163038.png",
+      "caption": "Real-Time Streaming Snap: Screenshot 2026-11-19 163038",
+      "source": "EDA PROJECT/Part E -  Real-Time Data Warehouse/Real Time Data Warehouse Snaps/Screenshot 2026-11-19 163038.png",
+      "module": "realtime"
+    },
+    {
+      "name": "Screenshot 2026-11-19 163046.png",
+      "url": "assets/charts/realtime/Screenshot_2026-11-19_163046.png",
+      "caption": "Real-Time Streaming Snap: Screenshot 2026-11-19 163046",
+      "source": "EDA PROJECT/Part E -  Real-Time Data Warehouse/Real Time Data Warehouse Snaps/Screenshot 2026-11-19 163046.png",
+      "module": "realtime"
+    },
+    {
+      "name": "Actual_vs_Predicted.png",
+      "url": "assets/charts/realtime/Actual_vs_Predicted.png",
+      "caption": "Temporal Regression: Actual vs Predicted",
+      "source": "EDA PROJECT/Part G - Regression Analysis/PartG_Results/Actual_vs_Predicted.png",
+      "module": "realtime"
+    },
+    {
+      "name": "Model_Comparison.png",
+      "url": "assets/charts/realtime/Model_Comparison.png",
+      "caption": "Temporal Regression: Model Comparison",
+      "source": "EDA PROJECT/Part G - Regression Analysis/PartG_Results/Model_Comparison.png",
+      "module": "realtime"
+    },
+    {
+      "name": "Residual_Plot.png",
+      "url": "assets/charts/realtime/Residual_Plot.png",
+      "caption": "Temporal Regression: Residual Plot",
+      "source": "EDA PROJECT/Part G - Regression Analysis/PartG_Results/Residual_Plot.png",
+      "module": "realtime"
+    },
+    {
+      "name": "Support_vs_Confidence.png",
+      "url": "assets/charts/realtime/Support_vs_Confidence.png",
+      "caption": "Real-Time Association Rules: Support vs Confidence",
+      "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Support_vs_Confidence.png",
+      "module": "realtime"
+    },
+    {
+      "name": "Top_Association_Rules_by_Lift.png",
+      "url": "assets/charts/realtime/Top_Association_Rules_by_Lift.png",
+      "caption": "Real-Time Association Rules: Top Association Rules by Lift",
+      "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Top_Association_Rules_by_Lift.png",
+      "module": "realtime"
+    },
+    {
+      "name": "Top_Frequent_Itemsets.png",
+      "url": "assets/charts/realtime/Top_Frequent_Itemsets.png",
+      "caption": "Real-Time Association Rules: Top Frequent Itemsets",
+      "source": "EDA PROJECT/Part H - Association Rule Mining/Part_H_Association_Rule_Mining/PartH_Results/Top_Frequent_Itemsets.png",
+      "module": "realtime"
+    },
+    {
+      "name": "Confusion_Matrix.png",
+      "url": "assets/charts/realtime/Confusion_Matrix.png",
+      "caption": "Temporal Decision Tree: Confusion Matrix",
+      "source": "EDA PROJECT/Part I - Decision Tree/Part_I_Decision_Tree/visualizations/Confusion_Matrix.png",
+      "module": "realtime"
+    },
+    {
+      "name": "Decision_Tree_Structure.png",
+      "url": "assets/charts/realtime/Decision_Tree_Structure.png",
+      "caption": "Temporal Decision Tree: Decision Tree Structure",
+      "source": "EDA PROJECT/Part I - Decision Tree/Part_I_Decision_Tree/visualizations/Decision_Tree_Structure.png",
+      "module": "realtime"
+    },
+    {
+      "name": "Feature_Importance.png",
+      "url": "assets/charts/realtime/Feature_Importance.png",
+      "caption": "Temporal Decision Tree: Feature Importance",
+      "source": "EDA PROJECT/Part I - Decision Tree/Part_I_Decision_Tree/visualizations/Feature_Importance.png",
+      "module": "realtime"
+    },
+    {
+      "name": "ROC_Curve.png",
+      "url": "assets/charts/realtime/ROC_Curve.png",
+      "caption": "Temporal Decision Tree: ROC Curve",
+      "source": "EDA PROJECT/Part I - Decision Tree/Part_I_Decision_Tree/visualizations/ROC_Curve.png",
+      "module": "realtime"
+    },
+    {
+      "name": "Screenshot 2026-11-22 144647.png",
+      "url": "assets/charts/realtime/Screenshot_2026-11-22_144647.png",
+      "caption": "Live Streaming Evidence: Screenshot 2026-11-22 144647",
+      "source": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/live_streaming/evidence/Screenshot 2026-11-22 144647.png",
+      "module": "realtime"
+    },
+    {
+      "name": "Screenshot 2026-11-22 144659.png",
+      "url": "assets/charts/realtime/Screenshot_2026-11-22_144659.png",
+      "caption": "Live Streaming Evidence: Screenshot 2026-11-22 144659",
+      "source": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/live_streaming/evidence/Screenshot 2026-11-22 144659.png",
+      "module": "realtime"
+    },
+    {
+      "name": "box_Avg_Mdcr_Pymt_Amt.png",
+      "url": "assets/charts/realtime/box_Avg_Mdcr_Pymt_Amt.png",
+      "caption": "EDA Distribution: box Avg Mdcr Pymt Amt",
+      "source": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/eda/charts/box_Avg_Mdcr_Pymt_Amt.png",
+      "module": "realtime"
+    },
+    {
+      "name": "box_Avg_Submtd_Cvrd_Chrg.png",
+      "url": "assets/charts/realtime/box_Avg_Submtd_Cvrd_Chrg.png",
+      "caption": "EDA Distribution: box Avg Submtd Cvrd Chrg",
+      "source": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/eda/charts/box_Avg_Submtd_Cvrd_Chrg.png",
+      "module": "realtime"
+    },
+    {
+      "name": "box_Avg_Tot_Pymt_Amt.png",
+      "url": "assets/charts/realtime/box_Avg_Tot_Pymt_Amt.png",
+      "caption": "EDA Distribution: box Avg Tot Pymt Amt",
+      "source": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/eda/charts/box_Avg_Tot_Pymt_Amt.png",
+      "module": "realtime"
+    },
+    {
+      "name": "box_ChargeToPaymentRatio.png",
+      "url": "assets/charts/realtime/box_ChargeToPaymentRatio.png",
+      "caption": "EDA Distribution: box ChargeToPaymentRatio",
+      "source": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/eda/charts/box_ChargeToPaymentRatio.png",
+      "module": "realtime"
+    },
+    {
+      "name": "box_Tot_Dschrgs.png",
+      "url": "assets/charts/realtime/box_Tot_Dschrgs.png",
+      "caption": "EDA Distribution: box Tot Dschrgs",
+      "source": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/eda/charts/box_Tot_Dschrgs.png",
+      "module": "realtime"
+    },
+    {
+      "name": "hist_Avg_Mdcr_Pymt_Amt.png",
+      "url": "assets/charts/realtime/hist_Avg_Mdcr_Pymt_Amt.png",
+      "caption": "EDA Distribution: hist Avg Mdcr Pymt Amt",
+      "source": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/eda/charts/hist_Avg_Mdcr_Pymt_Amt.png",
+      "module": "realtime"
+    },
+    {
+      "name": "hist_Avg_Submtd_Cvrd_Chrg.png",
+      "url": "assets/charts/realtime/hist_Avg_Submtd_Cvrd_Chrg.png",
+      "caption": "EDA Distribution: hist Avg Submtd Cvrd Chrg",
+      "source": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/eda/charts/hist_Avg_Submtd_Cvrd_Chrg.png",
+      "module": "realtime"
+    },
+    {
+      "name": "hist_Avg_Tot_Pymt_Amt.png",
+      "url": "assets/charts/realtime/hist_Avg_Tot_Pymt_Amt.png",
+      "caption": "EDA Distribution: hist Avg Tot Pymt Amt",
+      "source": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/eda/charts/hist_Avg_Tot_Pymt_Amt.png",
+      "module": "realtime"
+    },
+    {
+      "name": "hist_ChargeToPaymentRatio.png",
+      "url": "assets/charts/realtime/hist_ChargeToPaymentRatio.png",
+      "caption": "EDA Distribution: hist ChargeToPaymentRatio",
+      "source": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/eda/charts/hist_ChargeToPaymentRatio.png",
+      "module": "realtime"
+    },
+    {
+      "name": "hist_Tot_Dschrgs.png",
+      "url": "assets/charts/realtime/hist_Tot_Dschrgs.png",
+      "caption": "EDA Distribution: hist Tot Dschrgs",
+      "source": "EDA PROJECT/Part_J_Architecture_Evaluation/reports/eda/charts/hist_Tot_Dschrgs.png",
+      "module": "realtime"
+    }
+  ]
+}

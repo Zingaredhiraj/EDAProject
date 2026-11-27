@@ -1,0 +1,9 @@
+Categorical_Attribute,Data_Type,Distinct_Values,Missing_Count,Missing_Percentage,Blank_Whitespace_Only_Count,Unstripped_Whitespace_Count,Casing_Format,Domain_Validation_Notes,Quality_Assessment
+Rndrng_Prvdr_State_Abrvtn,str,51,0,0.0,0,0,Standardized Uppercase,51 unique jurisdictions (50 US States + DC). All standard USPS 2-letter codes.,High Integrity (Format clean; minor unmapped RUCA handled via dimension Unknown)
+Rndrng_Prvdr_City,str,1783,0,0.0,0,0,Mixed / Sentence Case,Consistent character strings without empty blanks or unstripped whitespace.,High Integrity (Format clean; minor unmapped RUCA handled via dimension Unknown)
+Rndrng_Prvdr_Org_Name,str,3053,0,0.0,0,0,Mixed / Sentence Case,Consistent character strings without empty blanks or unstripped whitespace.,High Integrity (Format clean; minor unmapped RUCA handled via dimension Unknown)
+DRG_Cd,int64,536,0,0.0,0,0,Numeric / Categorical Code,536 distinct MS-DRG clinical codes ranging from 1 to 988.,High Integrity (Format clean; minor unmapped RUCA handled via dimension Unknown)
+DRG_Desc,str,530,0,0.0,0,0,Standardized Uppercase,Consistent character strings without empty blanks or unstripped whitespace.,High Integrity (Format clean; minor unmapped RUCA handled via dimension Unknown)
+Rndrng_Prvdr_RUCA,float64,19,155,0.155,0,0,Numeric / Categorical Code,"19 distinct RUCA codes (1.0 to 10.3) plus 99.0 ('Unknown', 341 rows) and 155 NaNs.",High Integrity (Format clean; minor unmapped RUCA handled via dimension Unknown)
+Rndrng_Prvdr_RUCA_Desc,str,15,155,0.155,0,0,Mixed / Sentence Case,16 distinct USDA classification descriptions matching RUCA codes.,High Integrity (Format clean; minor unmapped RUCA handled via dimension Unknown)
+ReportingYear,int64,3,0,0.0,0,0,Numeric / Categorical Code,"3 discrete annual releases: 2022 (33,333), 2023 (33,334), 2024 (33,333).",High Integrity (Format clean; minor unmapped RUCA handled via dimension Unknown)
