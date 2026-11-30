@@ -4724,41 +4724,6 @@
   },
   "charts": [
     {
-      "name": "Distributed_DRG_wise_Discharge_and_Submitted_C_arges_Analysis.png",
-      "url": "assets/charts/distributed/Distributed_DRG_wise_Discharge_and_Submitted_C_arges_Analysis.png",
-      "caption": "Distributed OLAP Cube: Distributed DRG wise Discharge and Submitted C arges Analysis",
-      "source": "EDA final Project/Part_F_OLAP_Dashboard/OlapCube_Charts/Distributed_DRG_wise_Discharge_and_Submitted_C_arges_Analysis.png",
-      "module": "distributed"
-    },
-    {
-      "name": "Distributed_Stat_wise_Medicare_Payment_and_Discharge_Analysis.png",
-      "url": "assets/charts/distributed/Distributed_Stat_wise_Medicare_Payment_and_Discharge_Analysis.png",
-      "caption": "Distributed OLAP Cube: Distributed Stat wise Medicare Payment and Discharge Analysis",
-      "source": "EDA final Project/Part_F_OLAP_Dashboard/OlapCube_Charts/Distributed_Stat_wise_Medicare_Payment_and_Discharge_Analysis.png",
-      "module": "distributed"
-    },
-    {
-      "name": "Maximum_Recorded_Average_Med_care_Payment_by_State.png",
-      "url": "assets/charts/distributed/Maximum_Recorded_Average_Med_care_Payment_by_State.png",
-      "caption": "Distributed OLAP Cube: Maximum Recorded Average Med care Payment by State",
-      "source": "EDA final Project/Part_F_OLAP_Dashboard/OlapCube_Charts/Maximum_Recorded_Average_Med_care_Payment_by_State.png",
-      "module": "distributed"
-    },
-    {
-      "name": "Total_Discharges_by_Provider.png",
-      "url": "assets/charts/distributed/Total_Discharges_by_Provider.png",
-      "caption": "Distributed OLAP Cube: Total Discharges by Provider",
-      "source": "EDA final Project/Part_F_OLAP_Dashboard/OlapCube_Charts/Total_Discharges_by_Provider.png",
-      "module": "distributed"
-    },
-    {
-      "name": "Total_Discharges_by_Reporting_Year.png",
-      "url": "assets/charts/distributed/Total_Discharges_by_Reporting_Year.png",
-      "caption": "Distributed OLAP Cube: Total Discharges by Reporting Year",
-      "source": "EDA final Project/Part_F_OLAP_Dashboard/OlapCube_Charts/Total_Discharges_by_Reporting_Year.png",
-      "module": "distributed"
-    },
-    {
       "name": "Distributed_Medicare_PowerBI_Dashboard.png",
       "url": "assets/charts/distributed/Distributed_Medicare_PowerBI_Dashboard.png",
       "caption": "Distributed Power BI Dashboard",
