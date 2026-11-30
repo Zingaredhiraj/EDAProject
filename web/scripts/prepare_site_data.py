@@ -376,6 +376,8 @@ def build_batch_module() -> Dict[str, Any]:
     for p in sorted((olap_dir / "Part_F_OLAP_SQL_Evidence").glob("*.png")):
         add_chart(p, f"OLAP SQL Evidence: {p.stem.replace('_', ' ')}")
     for p in sorted((olap_dir / "OlapCube_Charts").glob("*.png")):
+        if "distributed" in p.name.lower():
+            continue
         add_chart(p, f"OLAP Cube: {p.stem.replace('_', ' ')}")
     for p in sorted(reg_dir.glob("*.png")):
         add_chart(p, f"Batch Regression: {p.stem.replace('_', ' ')}")
@@ -560,6 +562,10 @@ def build_distributed_module() -> Dict[str, Any]:
             charts.append(res)
 
     charts = []
+    olap_charts_dir = BATCH_DIST_ROOT / "Part_F_OLAP_Dashboard" / "OlapCube_Charts"
+    for p in sorted(olap_charts_dir.glob("*.png")):
+        if "distributed" in p.name.lower():
+            add_chart(p, f"Distributed OLAP Cube: {p.stem.replace('_', ' ')}")
     dist_pb = BATCH_DIST_ROOT / "Part_F_OLAP_Dashboard" / "Distributed_Medicare_PowerBI_Dashboard.png"
     if dist_pb.exists():
         add_chart(dist_pb, "Distributed Power BI Dashboard")

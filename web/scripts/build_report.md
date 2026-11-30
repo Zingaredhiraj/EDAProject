@@ -1,7 +1,7 @@
 # Build Report — `prepare_site_data.py`
 
 - **Total source files discovered:** 328
-- **Charts copied:** Batch=22, Distributed=18, Real-Time=26
+- **Charts copied:** Batch=20, Distributed=20, Real-Time=26
 - **Reports copied:** 25
 
 ## Validation Assertions

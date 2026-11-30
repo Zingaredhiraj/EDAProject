@@ -6027,20 +6027,6 @@
       "module": "batch"
     },
     {
-      "name": "Distributed_DRG_wise_Discharge_and_Submitted_C_arges_Analysis.png",
-      "url": "assets/charts/batch/Distributed_DRG_wise_Discharge_and_Submitted_C_arges_Analysis.png",
-      "caption": "OLAP Cube: Distributed DRG wise Discharge and Submitted C arges Analysis",
-      "source": "EDA final Project/Part_F_OLAP_Dashboard/OlapCube_Charts/Distributed_DRG_wise_Discharge_and_Submitted_C_arges_Analysis.png",
-      "module": "batch"
-    },
-    {
-      "name": "Distributed_Stat_wise_Medicare_Payment_and_Discharge_Analysis.png",
-      "url": "assets/charts/batch/Distributed_Stat_wise_Medicare_Payment_and_Discharge_Analysis.png",
-      "caption": "OLAP Cube: Distributed Stat wise Medicare Payment and Discharge Analysis",
-      "source": "EDA final Project/Part_F_OLAP_Dashboard/OlapCube_Charts/Distributed_Stat_wise_Medicare_Payment_and_Discharge_Analysis.png",
-      "module": "batch"
-    },
-    {
       "name": "Maximum_Recorded_Average_Med_care_Payment_by_State.png",
       "url": "assets/charts/batch/Maximum_Recorded_Average_Med_care_Payment_by_State.png",
       "caption": "OLAP Cube: Maximum Recorded Average Med care Payment by State",
