@@ -753,6 +753,9 @@ def build_realtime_module() -> Dict[str, Any]:
             charts.append(res)
 
     charts = []
+    part_f_dir = REALTIME_ROOT / "Part F - OLAP and Dashboard"
+    for p in sorted(list(part_f_dir.glob("*.png")) + list(part_f_dir.glob("*.jpg"))):
+        add_chart(p, f"Real-Time OLAP Power BI Dashboard: {p.stem.replace('_', ' ')}")
     snaps_dir = REALTIME_ROOT / "Part E -  Real-Time Data Warehouse" / "Real Time Data Warehouse Snaps"
     for p in sorted(snaps_dir.glob("*.png")):
         add_chart(p, f"Real-Time Streaming Snap: {p.stem}")

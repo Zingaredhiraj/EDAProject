@@ -4283,6 +4283,13 @@
   },
   "charts": [
     {
+      "name": "Medicare_RealTime_Analytics_Dashboard.jpg",
+      "url": "assets/charts/realtime/Medicare_RealTime_Analytics_Dashboard.jpg",
+      "caption": "Real-Time OLAP Power BI Dashboard: Medicare RealTime Analytics Dashboard",
+      "source": "EDA PROJECT/Part F - OLAP and Dashboard/Medicare_RealTime_Analytics_Dashboard.jpg",
+      "module": "realtime"
+    },
+    {
       "name": "Part_F_OLAP_Rollup.png.png",
       "url": "assets/charts/realtime/Part_F_OLAP_Rollup.png.png",
       "caption": "Real-Time Streaming Snap: Part_F_OLAP_Rollup.png",
