@@ -370,6 +370,8 @@ def build_batch_module() -> Dict[str, Any]:
     charts = []
     olap_dir = BATCH_DIST_ROOT / "Part_F_OLAP_Dashboard"
     for p in sorted(olap_dir.glob("*.png")):
+        if "distributed" in p.name.lower():
+            continue
         add_chart(p, f"OLAP Dashboard: {p.stem.replace('_', ' ')}")
     for p in sorted((olap_dir / "Part_F_OLAP_SQL_Evidence").glob("*.png")):
         add_chart(p, f"OLAP SQL Evidence: {p.stem.replace('_', ' ')}")

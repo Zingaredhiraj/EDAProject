@@ -6027,13 +6027,6 @@
       "module": "batch"
     },
     {
-      "name": "Distributed_Medicare_PowerBI_Dashboard.png",
-      "url": "assets/charts/batch/Distributed_Medicare_PowerBI_Dashboard.png",
-      "caption": "OLAP Dashboard: Distributed Medicare PowerBI Dashboard",
-      "source": "EDA final Project/Part_F_OLAP_Dashboard/Distributed_Medicare_PowerBI_Dashboard.png",
-      "module": "batch"
-    },
-    {
       "name": "actual_vs_predicted.png",
       "url": "assets/charts/batch/actual_vs_predicted.png",
       "caption": "Batch Regression: actual vs predicted",
